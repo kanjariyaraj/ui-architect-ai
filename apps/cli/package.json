@@ -1,0 +1,26 @@
+{
+  "name": "@ui-architect/cli",
+  "version": "1.0.0",
+  "description": "Terminal-based design intelligence for developers.",
+  "main": "dist/index.js",
+  "bin": {
+    "uia": "dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts"
+  },
+  "dependencies": {
+    "@ui-architect/core": "*",
+    "@ui-architect/recommendation-engine": "*",
+    "commander": "^12.0.0",
+    "chalk": "^4.1.2",
+    "ora": "^5.4.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.3.0",
+    "tsx": "^4.7.0"
+  }
+}
