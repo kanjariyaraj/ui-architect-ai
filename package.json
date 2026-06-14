@@ -1,0 +1,20 @@
+{
+  "name": "ui-architect-ai",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "npm run build --workspaces --if-present",
+    "test": "npm run test --workspaces --if-present",
+    "lint": "npm run lint --workspaces --if-present",
+    "clean": "./scripts/clean.sh",
+    "bootstrap": "./scripts/bootstrap.sh"
+  },
+  "devDependencies": {
+    "@types/node": "^25.9.3",
+    "tsx": "^4.7.0",
+    "typescript": "^5.3.0"
+  }
+}

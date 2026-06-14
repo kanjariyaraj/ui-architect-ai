@@ -1,0 +1,51 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Build outputs
+dist/
+out/
+.next/
+build/
+*.tsbuildinfo
+
+# Environment variables (CRITICAL: Do not upload secrets)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.env
+
+# IDE / Editor folders
+.vscode/*
+!.vscode/extensions.json
+!.vscode/launch.json
+!.vscode/settings.json
+.idea/
+*.swp
+*.swo
+
+# OS specific files
+.DS_Store
+Thumbs.db
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+logs/
+*.log
+
+# Databases / Prisma
+/packages/database/prisma/dev.db
+/packages/database/prisma/dev.db-journal
+
+# Testing
+coverage/
+test-results/
+
+# Research Agent outputs (If you want to keep repo clean)
+apps/research-agent/reports/
+apps/research-agent/test-reports/
+apps/auto-discovery/reports/
