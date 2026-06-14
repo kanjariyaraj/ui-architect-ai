@@ -1,0 +1,69 @@
+{
+  "name": "ui-architect-vscode",
+  "displayName": "UI Architect AI",
+  "description": "Design Intelligence for modern web developers.",
+  "version": "1.0.0",
+  "publisher": "ui-architect",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Programming Languages",
+    "Snippets",
+    "Other"
+  ],
+  "activationEvents": [],
+  "main": "./dist/extension.js",
+  "contributes": {
+    "viewsContainers": {
+      "activitybar": [
+        {
+          "id": "ui-architect-explorer",
+          "title": "UI Architect",
+          "icon": "$(layout-sidebar-left-off)"
+        }
+      ]
+    },
+    "views": {
+      "ui-architect-explorer": [
+        {
+          "type": "webview",
+          "id": "ui-architect-sidebar",
+          "name": "Design Intelligence"
+        }
+      ]
+    },
+    "commands": [
+      {
+        "command": "ui-architect.recommend",
+        "title": "UI Architect: Get Design Recommendations",
+        "category": "UI Architect"
+      },
+      {
+        "command": "ui-architect.search",
+        "title": "UI Architect: Search Components",
+        "category": "UI Architect"
+      }
+    ]
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "pretest": "npm run compile && npm run lint",
+    "lint": "echo skipping lint...",
+    "test": "node ./out/test/runTest.js"
+  },
+  "dependencies": {
+    "@ui-architect/core": "*",
+    "@ui-architect/recommendation-engine": "*"
+  },
+  "devDependencies": {
+    "@types/node": "20.x",
+    "@types/vscode": "^1.85.0",
+    "@typescript-eslint/eslint-plugin": "^8.61.0",
+    "@typescript-eslint/parser": "^8.61.0",
+    "eslint": "^8.56.0",
+    "typescript": "^5.3.3"
+  }
+}
