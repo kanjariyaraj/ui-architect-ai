@@ -1,0 +1,115 @@
+erDiagram
+    Resource ||--|| Component : "has extension component"
+    Resource ||--|| Library : "has extension library"
+    Resource ||--|| Animation : "has extension animation"
+    Resource ||--|| Icon : "has extension icon"
+    Resource ||--|| Typography : "has extension typography"
+    Resource ||--|| ColorPalette : "has extension colorPalette"
+    Resource ||--|| MobileUI : "has extension mobileUI"
+    Resource ||--|| Inspiration : "has extension inspiration"
+    
+    Category ||--o{ Resource : "categorizes"
+    Resource }o--o{ Tag : "tagged with"
+
+    Resource {
+        string id PK
+        string name
+        string description
+        string url
+        float popularity
+        float score
+        string_array useCases
+        string categoryId FK
+        datetime createdAt
+        datetime updatedAt
+    }
+
+    Category {
+        string id PK
+        string name UK
+        string description
+    }
+
+    Tag {
+        string id PK
+        string name UK
+    }
+
+    Component {
+        string id PK
+        string resourceId FK, UK
+        string_array frameworks
+        boolean isResponsive
+        boolean isAccessible
+        boolean hasPlayground
+        string codeSnippet
+        string playgroundUrl
+        string_array dependencies
+    }
+
+    Library {
+        string id PK
+        string resourceId FK, UK
+        string packageManager
+        string installCommand
+        string license
+        int githubStars
+        float bundleSizeKb
+        string repoUrl
+    }
+
+    Animation {
+        string id PK
+        string resourceId FK, UK
+        string engine
+        boolean isPhysicsBased
+        string triggerType
+        int durationMs
+        string easing
+    }
+
+    Icon {
+        string id PK
+        string resourceId FK, UK
+        string_array formats
+        int iconCount
+        string_array styles
+        boolean isCustomizable
+    }
+
+    Typography {
+        string id PK
+        string resourceId FK, UK
+        string fontType
+        string designer
+        boolean isVariable
+        string licensing
+        boolean isSelfHosted
+    }
+
+    ColorPalette {
+        string id PK
+        string resourceId FK, UK
+        string_array hexCodes
+        float contrastRatio
+        boolean isWCAGCompliant
+        string paletteType
+    }
+
+    MobileUI {
+        string id PK
+        string resourceId FK, UK
+        string_array platforms
+        string screenType
+        string deviceMockUrl
+        string_array userFlowSteps
+    }
+
+    Inspiration {
+        string id PK
+        string resourceId FK, UK
+        string submittedBy
+        string inspirationUrl
+        string screenshotUrl
+        string_array stylesDetected
+    }
