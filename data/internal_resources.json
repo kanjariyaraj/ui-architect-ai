@@ -1,0 +1,2240 @@
+[
+  {
+    "name": "3Dicons",
+    "website": "https://3dicons.co",
+    "description": "An open-source library of high-quality 3D icons available in PNG and GLB formats.",
+    "category": "3D & WebGL Resources"
+  },
+  {
+    "name": "A-Frame",
+    "website": "https://aframe.io",
+    "description": "A powerful web framework for building virtual reality experiences using declarative HTML.",
+    "category": "3D & WebGL Resources"
+  },
+  {
+    "name": "Babylon.js",
+    "website": "https://www.babylonjs.com/",
+    "description": "A powerful, open-source 3D engine for building interactive web experiences.",
+    "category": "3D & WebGL Resources"
+  },
+  {
+    "name": "Model Viewer",
+    "website": "https://modelviewer.dev/",
+    "description": "A web component for easily displaying interactive 3D models on the web using a single tag.",
+    "category": "3D & WebGL Resources"
+  },
+  {
+    "name": "OGL",
+    "website": "https://github.com/oframe/ogl",
+    "description": "A minimal WebGL library for high-performance 3D rendering.",
+    "category": "3D & WebGL Resources"
+  },
+  {
+    "name": "Oimo.js / Cannon-es",
+    "website": "https://github.com/pmndrs/cannon-es",
+    "description": "Robust 3D physics engines for JavaScript, enabling realistic physical simulations in the browser.",
+    "category": "3D & WebGL Resources"
+  },
+  {
+    "name": "Poly Haven",
+    "website": "https://polyhaven.com/",
+    "description": "A public asset library providing high-quality HDRIs, textures, and 3D models for free.",
+    "category": "3D & WebGL Resources"
+  },
+  {
+    "name": "Poly Pizza",
+    "website": "https://poly.pizza/",
+    "description": "A search engine for finding thousands of free low-poly 3D models for creative projects.",
+    "category": "3D & WebGL Resources"
+  },
+  {
+    "name": "Quixel Megascans",
+    "website": "https://quixel.com/megascans/",
+    "description": "The world's largest library of photorealistic 3D scans, available for free with Unreal Engine.",
+    "category": "3D & WebGL Resources"
+  },
+  {
+    "name": "React Three Fiber",
+    "website": "https://docs.pmnd.rs/react-three-fiber",
+    "description": "A powerful React renderer for Three.js, enabling declarative and component-based 3D scene creation.",
+    "category": "3D & WebGL Resources"
+  },
+  {
+    "name": "Ready Player Me",
+    "website": "https://readyplayer.me",
+    "description": "A cross-game avatar platform for builders, creators, and users to create high-quality 3D avatars.",
+    "category": "3D & WebGL Resources"
+  },
+  {
+    "name": "Saly",
+    "website": "https://www.figma.com/community/file/899212065285742915",
+    "description": "A collection of beautiful 3D illustrations for modern design projects, available as a Figma pack.",
+    "category": "3D & WebGL Resources"
+  },
+  {
+    "name": "Shapefest",
+    "website": "https://www.shapefest.com",
+    "description": "A massive library of free 3D shapes for UI design, presentations, and creative projects.",
+    "category": "3D & WebGL Resources"
+  },
+  {
+    "name": "Sketchfab",
+    "website": "https://sketchfab.com",
+    "description": "A premier platform to publish, share, and discover interactive 3D content online.",
+    "category": "3D & WebGL Resources"
+  },
+  {
+    "name": "Spline",
+    "website": "https://spline.design/",
+    "description": "A collaborative 3D design tool for creating and embedding interactive 3D experiences in the browser.",
+    "category": "3D & WebGL Resources"
+  },
+  {
+    "name": "Three.js",
+    "website": "https://threejs.org/",
+    "description": "The standard JavaScript library used to create and display animated 3D graphics in a web browser.",
+    "category": "3D & WebGL Resources"
+  },
+  {
+    "name": "Vectary",
+    "website": "https://www.vectary.com",
+    "description": "A collaborative 3D design and publishing tool for creating and embedding 3D models into websites.",
+    "category": "3D & WebGL Resources"
+  },
+  {
+    "name": "WebGi",
+    "website": "https://webgi.xyz/",
+    "description": "A high-performance 3D framework and viewer optimized for e-commerce and web applications.",
+    "category": "3D & WebGL Resources"
+  },
+  {
+    "name": "Zdog",
+    "website": "https://zzz.dog",
+    "description": "A designer-friendly, round, and flat 3D engine for JavaScript that makes creating 3D illustrations easy.",
+    "category": "3D & WebGL Resources"
+  },
+  {
+    "name": "Anima",
+    "website": "https://www.animaapp.com/",
+    "description": "A platform that converts Figma, Adobe XD, and Sketch designs into high-quality code.",
+    "category": "AI Design & Development Tools"
+  },
+  {
+    "name": "aura.build",
+    "website": "https://aura.build/",
+    "description": "An AI-powered website builder that transforms design concepts into functional sites.",
+    "category": "AI Design & Development Tools"
+  },
+  {
+    "name": "Bezi",
+    "website": "https://www.bezi.com/",
+    "description": "A collaborative 3D design tool for building interactive prototypes and scenes.",
+    "category": "AI Design & Development Tools"
+  },
+  {
+    "name": "Builder.io",
+    "website": "https://www.builder.io/",
+    "description": "A drag-and-drop visual CMS and page builder that integrates with any tech stack.",
+    "category": "AI Design & Development Tools"
+  },
+  {
+    "name": "Dora AI",
+    "website": "https://www.dora.run/",
+    "description": "An AI-driven web design platform for creating stunning 3D and animated websites.",
+    "category": "AI Design & Development Tools"
+  },
+  {
+    "name": "Framer",
+    "website": "https://www.framer.com/",
+    "description": "A professional design and publishing platform for building interactive and high-performance websites.",
+    "category": "AI Design & Development Tools"
+  },
+  {
+    "name": "Galileo AI",
+    "website": "https://www.usegalileo.ai/",
+    "description": "An AI tool that generates editable UI designs from simple text descriptions.",
+    "category": "AI Design & Development Tools"
+  },
+  {
+    "name": "Hydra",
+    "website": "https://hydra.ojack.xyz",
+    "description": "A set of tools for live-coding networked visuals, inspired by analog modular synthesizers.",
+    "category": "AI Design & Development Tools"
+  },
+  {
+    "name": "Locofy",
+    "website": "https://www.locofy.ai/",
+    "description": "A low-code tool that turns designs into production-ready frontend code for web and mobile.",
+    "category": "AI Design & Development Tools"
+  },
+  {
+    "name": "MathArt",
+    "website": "https://mathart.xyz",
+    "description": "A parametric design playground for exploring the intersection of mathematics and visual art.",
+    "category": "AI Design & Development Tools"
+  },
+  {
+    "name": "Matter.js",
+    "website": "https://brm.io/matter-js/",
+    "description": "A 2D rigid body physics engine for the web, designed for simplicity and ease of use in games and interactive apps.",
+    "category": "AI Design & Development Tools"
+  },
+  {
+    "name": "p5.js",
+    "website": "https://p5js.org",
+    "description": "A JavaScript library for creative coding, with a focus on making coding accessible and inclusive for artists and designers.",
+    "category": "AI Design & Development Tools"
+  },
+  {
+    "name": "Paper.js",
+    "website": "https://paperjs.org",
+    "description": "An open-source vector graphics scripting framework that runs on top of the HTML5 Canvas.",
+    "category": "AI Design & Development Tools"
+  },
+  {
+    "name": "Processing",
+    "website": "https://processing.org",
+    "description": "A flexible software sketchbook and a language for learning how to code within the context of the visual arts.",
+    "category": "AI Design & Development Tools"
+  },
+  {
+    "name": "Quest AI",
+    "website": "https://www.quest.ai/",
+    "description": "A platform that automates the conversion of Figma designs into clean, responsive React code.",
+    "category": "AI Design & Development Tools"
+  },
+  {
+    "name": "TeleportHQ",
+    "website": "https://teleporthq.io/",
+    "description": "A low-code platform for building and publishing high-performance websites and applications.",
+    "category": "AI Design & Development Tools"
+  },
+  {
+    "name": "TouchDesigner",
+    "website": "https://derivative.ca",
+    "description": "A node-based visual programming language for real-time interactive multimedia content and generative art.",
+    "category": "AI Design & Development Tools"
+  },
+  {
+    "name": "Two.js",
+    "website": "https://two.js.org",
+    "description": "A two-dimensional drawing API geared towards modern web browsers, supporting SVG, Canvas, and WebGL.",
+    "category": "AI Design & Development Tools"
+  },
+  {
+    "name": "Uizard",
+    "website": "https://uizard.io/",
+    "description": "An AI-powered design tool for rapid wireframing, prototyping, and iterating on UI designs.",
+    "category": "AI Design & Development Tools"
+  },
+  {
+    "name": "v0.dev",
+    "website": "https://v0.dev/",
+    "description": "A generative UI system by Vercel that creates React components from text prompts.",
+    "category": "AI Design & Development Tools"
+  },
+  {
+    "name": "Bolt.new",
+    "website": "https://bolt.new/",
+    "description": "An AI-powered full-stack web development environment in the browser.",
+    "category": "AI-Powered Development"
+  },
+  {
+    "name": "Fastest Growing Category",
+    "website": "https://www.futurepedia.io/",
+    "description": "A comprehensive directory of the fastest-growing AI tools and technologies.",
+    "category": "AI-Powered Development"
+  },
+  {
+    "name": "Lovable",
+    "website": "https://lovable.dev/",
+    "description": "An AI-driven platform for building and launching web applications quickly.",
+    "category": "AI-Powered Development"
+  },
+  {
+    "name": "Tempo Labs",
+    "website": "https://www.tempolabs.ai/",
+    "description": "An AI platform for generating and refining React components and layouts.",
+    "category": "AI-Powered Development"
+  },
+  {
+    "name": "Accessibility Insights",
+    "website": "https://accessibilityinsights.io/",
+    "description": "A set of tools from Microsoft to help developers find and fix accessibility issues.",
+    "category": "Accessibility Tools"
+  },
+  {
+    "name": "Accessibility Scanner (Android)",
+    "website": "https://play.google.com/store/apps/details?id=com.google.android.apps.accessibility.auditor",
+    "description": "An official Google tool for Android that scans your app and provides suggestions for accessibility improvements.",
+    "category": "Accessibility Tools"
+  },
+  {
+    "name": "Axe DevTools (browser extension)",
+    "website": "https://www.deque.com/axe/devtools/",
+    "description": "A professional browser extension for automated and manual accessibility testing.",
+    "category": "Accessibility Tools"
+  },
+  {
+    "name": "Axe DevTools Mobile",
+    "website": "https://www.deque.com/axe/mobile/",
+    "description": "An automated accessibility testing tool for mobile applications to ensure compliance with WCAG standards.",
+    "category": "Accessibility Tools"
+  },
+  {
+    "name": "Contrast",
+    "website": "https://getcontrast.io",
+    "description": "A simple and elegant WCAG color contrast checker for designers to ensure their interfaces are accessible.",
+    "category": "Accessibility Tools"
+  },
+  {
+    "name": "Contrast Checker (WebAIM)",
+    "website": "https://webaim.org/resources/contrastchecker/",
+    "description": "A tool for checking color contrast according to WCAG guidelines.",
+    "category": "Accessibility Tools"
+  },
+  {
+    "name": "Lighthouse Accessibility Audit",
+    "website": "https://developers.google.com/web/tools/lighthouse#accessibility",
+    "description": "An automated accessibility auditing tool integrated into Google Lighthouse.",
+    "category": "Accessibility Tools"
+  },
+  {
+    "name": "Lookback",
+    "website": "https://lookback.com",
+    "description": "A tool for recording and analyzing mobile usability sessions and gathering user feedback.",
+    "category": "Accessibility Tools"
+  },
+  {
+    "name": "Pa11y",
+    "website": "https://pa11y.org/",
+    "description": "A collection of free and open-source tools for automated accessibility testing.",
+    "category": "Accessibility Tools"
+  },
+  {
+    "name": "Stark",
+    "website": "https://www.getstark.co",
+    "description": "A suite of accessibility tools integrated directly into popular design platforms like Figma and Sketch.",
+    "category": "Accessibility Tools"
+  },
+  {
+    "name": "UserTesting",
+    "website": "https://www.usertesting.com",
+    "description": "A platform for conducting remote user research and usability testing on mobile apps and websites.",
+    "category": "Accessibility Tools"
+  },
+  {
+    "name": "WAVE",
+    "website": "https://wave.webaim.org/",
+    "description": "A suite of evaluation tools that helps authors make their web content more accessible.",
+    "category": "Accessibility Tools"
+  },
+  {
+    "name": "WhoCanUse",
+    "website": "https://www.whocanuse.com/",
+    "description": "A tool that helps designers understand how color contrast affects people with different vision impairments.",
+    "category": "Accessibility Tools"
+  },
+  {
+    "name": "AOS",
+    "website": "https://michalsnik.github.io/aos/",
+    "description": "A library for creating scroll-triggered animations in web projects.",
+    "category": "Animation & Motion"
+  },
+  {
+    "name": "Barba.js",
+    "website": "https://barba.js.org/",
+    "description": "A library for creating fluid and smooth transitions between website pages.",
+    "category": "Animation & Motion"
+  },
+  {
+    "name": "GSAP",
+    "website": "https://gsap.com/",
+    "description": "A professional-grade JavaScript animation library for high-performance web animations.",
+    "category": "Animation & Motion"
+  },
+  {
+    "name": "Interactive Experiences",
+    "website": "https://www.active-theory.com/",
+    "description": "A showcase of high-end interactive digital experiences and creative technology.",
+    "category": "Animation & Motion"
+  },
+  {
+    "name": "Jitter provides ready-made animated UI templates and motion assets.",
+    "website": "https://jitter.video/templates/",
+    "description": "Professional animated UI templates and motion assets for modern design projects.",
+    "category": "Animation & Motion"
+  },
+  {
+    "name": "Lenis",
+    "website": "https://lenis.darkroom.engineering/",
+    "description": "A lightweight and smooth scroll library for modern web experiences.",
+    "category": "Animation & Motion"
+  },
+  {
+    "name": "React Spring",
+    "website": "https://react-spring.io/",
+    "description": "A spring-physics based animation library for React applications.",
+    "category": "Animation & Motion"
+  },
+  {
+    "name": "Scroll & Motion",
+    "website": "https://locomotivemtl.github.io/locomotive-scroll/",
+    "description": "A smooth scroll library with support for scroll-triggered animations.",
+    "category": "Animation & Motion"
+  },
+  {
+    "name": "animejs.com",
+    "website": "https://animejs.com/",
+    "description": "A lightweight JavaScript animation library with a simple, yet powerful API.",
+    "category": "Animation & Motion Libraries"
+  },
+  {
+    "name": "AutoAnimate",
+    "website": "https://auto-animate.formkit.com/",
+    "description": "A zero-config, drop-in animation utility for adding smooth transitions to web applications.",
+    "category": "Animation & Motion Libraries"
+  },
+  {
+    "name": "DrawSVG",
+    "website": "https://greensock.com/docs/v3/Plugins/DrawSVGPlugin",
+    "description": "A specialized tool for drawing SVG strokes, often used with animation engines like GSAP.",
+    "category": "Animation & Motion Libraries"
+  },
+  {
+    "name": "Framer Motion",
+    "website": "https://www.framer.com/motion/",
+    "description": "A production-ready animation and gesture library for React applications.",
+    "category": "Animation & Motion Libraries"
+  },
+  {
+    "name": "GSAP (GreenSock)",
+    "website": "https://greensock.com/gsap/",
+    "description": "The industry-standard, ultra-performant JavaScript animation library for the modern web.",
+    "category": "Animation & Motion Libraries"
+  },
+  {
+    "name": "Haiku Animator",
+    "website": "https://www.haiku.ai/",
+    "description": "A design-to-code tool for building interactive UI components and animations.",
+    "category": "Animation & Motion Libraries"
+  },
+  {
+    "name": "jitter.video",
+    "website": "https://jitter.video/",
+    "description": "A motion design tool for creating professional animations for video and user interfaces.",
+    "category": "Animation & Motion Libraries"
+  },
+  {
+    "name": "Keyshape",
+    "website": "https://www.keyshapeapp.com/",
+    "description": "Professional 2D vector animation software for Mac, optimized for web export.",
+    "category": "Animation & Motion Libraries"
+  },
+  {
+    "name": "Kute.js",
+    "website": "https://thednp.github.io/kute.js/",
+    "description": "A modern JavaScript animation engine with native support for SVG, CSS, and attributes.",
+    "category": "Animation & Motion Libraries"
+  },
+  {
+    "name": "Lazy Line Painter",
+    "website": "https://lazylinepainter.akzidenz.ec/",
+    "description": "A modern SVG path animation library for complex line art and illustrations.",
+    "category": "Animation & Motion Libraries"
+  },
+  {
+    "name": "LottieFiles + bodymovin",
+    "website": "https://lottiefiles.com/",
+    "description": "Platform for discovering, testing, and sharing Lottie animations across web and mobile.",
+    "category": "Animation & Motion Libraries"
+  },
+  {
+    "name": "LottieFiles Editor",
+    "website": "https://lottiefiles.com/lottie-editor",
+    "description": "An online editor to customize and refine Lottie animations directly in the browser.",
+    "category": "Animation & Motion Libraries"
+  },
+  {
+    "name": "Motion One",
+    "website": "https://motion.dev/",
+    "description": "A small, fast, and feature-rich animation library built on the Web Animations API.",
+    "category": "Animation & Motion Libraries"
+  },
+  {
+    "name": "Popmotion",
+    "website": "https://popmotion.io/",
+    "description": "A functional, reactive animation library for JavaScript.",
+    "category": "Animation & Motion Libraries"
+  },
+  {
+    "name": "Pts.js",
+    "website": "https://ptsjs.org/",
+    "description": "A lightweight library for creative coding, visualization, and interactive design.",
+    "category": "Animation & Motion Libraries"
+  },
+  {
+    "name": "Rive",
+    "website": "https://rive.app/",
+    "description": "Real-time interactive design and animation tool for the web and mobile applications.",
+    "category": "Animation & Motion Libraries"
+  },
+  {
+    "name": "SVG Artista",
+    "website": "https://svgartista.net/",
+    "description": "A tool to quickly animate SVG strokes and fills using CSS code.",
+    "category": "Animation & Motion Libraries"
+  },
+  {
+    "name": "svgator.com",
+    "website": "https://www.svgator.com/",
+    "description": "An online tool to animate SVG graphics without writing code.",
+    "category": "Animation & Motion Libraries"
+  },
+  {
+    "name": "Theatre.js",
+    "website": "https://www.theatrejs.com/",
+    "description": "Motion design toolset for the web with a professional visual timeline editor.",
+    "category": "Animation & Motion Libraries"
+  },
+  {
+    "name": "Typed.js",
+    "website": "https://mattboldt.com/demos/typed-js/",
+    "description": "A JavaScript library that types out any string with a customizable typewriter effect.",
+    "category": "Animation & Motion Libraries"
+  },
+  {
+    "name": "Vanta.js",
+    "website": "https://www.vantajs.com/",
+    "description": "Animated 3D backgrounds for websites that can be implemented with a few lines of code.",
+    "category": "Animation & Motion Libraries"
+  },
+  {
+    "name": "Vivus.js",
+    "website": "https://maxwellito.github.io/vivus/",
+    "description": "A JavaScript library that allows you to animate SVGs, giving them a hand-drawn appearance.",
+    "category": "Animation & Motion Libraries"
+  },
+  {
+    "name": "App Icon Generator (appicon.build)",
+    "website": "https://appicon.build",
+    "description": "A drag-and-drop converter for generating app icons for iOS, Android, and macOS.",
+    "category": "Asset Generation & Publishing"
+  },
+  {
+    "name": "AppIcon.co",
+    "website": "https://appicon.co",
+    "description": "A simple web tool to generate all required icon sizes for iOS, Android, and watchOS apps.",
+    "category": "Asset Generation & Publishing"
+  },
+  {
+    "name": "AppLaunchpad",
+    "website": "https://theapplaunchpad.com",
+    "description": "A comprehensive platform for building App Store and Google Play screenshot templates.",
+    "category": "Asset Generation & Publishing"
+  },
+  {
+    "name": "AppStore Screenshot Builder (Previewed)",
+    "website": "https://previewed.app",
+    "description": "A professional tool for creating animated and static screenshots for the App Store and Play Store.",
+    "category": "Asset Generation & Publishing"
+  },
+  {
+    "name": "Hotpot",
+    "website": "https://hotpot.ai",
+    "description": "An AI-powered platform for creating app icons, screenshots, and other marketing assets.",
+    "category": "Asset Generation & Publishing"
+  },
+  {
+    "name": "MakeAppIcon",
+    "website": "https://makeappicon.com",
+    "description": "A specialized tool to resize and export app icons for all mobile and desktop platforms.",
+    "category": "Asset Generation & Publishing"
+  },
+  {
+    "name": "Screenshot.rocks",
+    "website": "https://screenshot.rocks",
+    "description": "A tool for generating beautiful, customizable screenshots for your apps and websites.",
+    "category": "Asset Generation & Publishing"
+  },
+  {
+    "name": "CSS Grid Generator",
+    "website": "https://cssgrid-generator.netlify.app/",
+    "description": "A visual tool for generating complex CSS Grid layouts.",
+    "category": "CSS & Layout Tools"
+  },
+  {
+    "name": "CSS Layout Generator (by Taufik Nurrohman)",
+    "website": "https://taufik-nurrohman.js.org/css-layout-generator/",
+    "description": "A utility for generating common web layouts using CSS.",
+    "category": "CSS & Layout Tools"
+  },
+  {
+    "name": "Flexbox Froggy",
+    "website": "https://flexboxfroggy.com/",
+    "description": "An educational game for learning the fundamentals of CSS Flexbox.",
+    "category": "CSS & Layout Tools"
+  },
+  {
+    "name": "Flexbox Playground",
+    "website": "https://flexbox.help/",
+    "description": "An interactive tool for testing and visualizing CSS Flexbox properties.",
+    "category": "CSS & Layout Tools"
+  },
+  {
+    "name": "Layoutit Grid",
+    "website": "https://grid.layoutit.com/",
+    "description": "An interactive builder for creating and experimenting with CSS Grid layouts.",
+    "category": "CSS & Layout Tools"
+  },
+  {
+    "name": "Shape Divider App",
+    "website": "https://www.shapedivider.app/",
+    "description": "A tool for creating custom SVG section dividers for modern web design.",
+    "category": "CSS & Layout Tools"
+  },
+  {
+    "name": "Animate.css",
+    "website": "https://animate.style",
+    "description": "A cross-browser library of ready-to-use CSS animations for adding motion to your web projects.",
+    "category": "CSS Libraries & Effects"
+  },
+  {
+    "name": "CSS Wand",
+    "website": "https://www.csswand.dev",
+    "description": "A gallery of copy-paste CSS animations and effects for buttons, loaders, and more.",
+    "category": "CSS Libraries & Effects"
+  },
+  {
+    "name": "CSSFX",
+    "website": "https://cssfx.netlify.app",
+    "description": "A collection of beautiful, click-to-copy CSS effects designed for modern web applications.",
+    "category": "CSS Libraries & Effects"
+  },
+  {
+    "name": "Hover.css",
+    "website": "https://ianlunn.github.io/Hover",
+    "description": "A collection of CSS3 powered hover effects to be applied to links, buttons, logos, and more.",
+    "category": "CSS Libraries & Effects"
+  },
+  {
+    "name": "Magic Effects",
+    "website": "https://www.minimamente.com/project/magic",
+    "description": "A library of unique and impactful CSS animations to enhance the visual appeal of web elements.",
+    "category": "CSS Libraries & Effects"
+  },
+  {
+    "name": "Adobe Color",
+    "website": "https://color.adobe.com",
+    "description": "A professional color wheel and harmony tool to create and explore unique color schemes.",
+    "category": "Color & Gradient Tools"
+  },
+  {
+    "name": "Color Hunt",
+    "website": "https://colorhunt.co",
+    "description": "A free and open platform for color inspiration with thousands of trendy, hand-picked palettes.",
+    "category": "Color & Gradient Tools"
+  },
+  {
+    "name": "Grabient",
+    "website": "https://www.grabient.com",
+    "description": "A beautiful and simple UI for exploring and customizing web gradients for your projects.",
+    "category": "Color & Gradient Tools"
+  },
+  {
+    "name": "Gradient Hunt",
+    "website": "https://gradienthunt.com",
+    "description": "A free and open platform for color gradient inspiration, featuring thousands of trendy gradients.",
+    "category": "Color & Gradient Tools"
+  },
+  {
+    "name": "Huetone",
+    "website": "https://huetone.ardov.me",
+    "description": "An advanced tool for creating accessible and perceptually uniform color systems.",
+    "category": "Color & Gradient Tools"
+  },
+  {
+    "name": "Pigment",
+    "website": "https://pigment.shapefactory.co",
+    "description": "A unique color palette generator that uses lighting and pigment to create beautiful combinations.",
+    "category": "Color & Gradient Tools"
+  },
+  {
+    "name": "Realtime Colors",
+    "website": "https://realtimecolors.com",
+    "description": "A tool that allows you to visualize your color palettes on a real UI layout in real-time.",
+    "category": "Color & Gradient Tools"
+  },
+  {
+    "name": "UI Colors",
+    "website": "https://uicolors.app",
+    "description": "A powerful color palette generator specifically designed for Tailwind CSS projects.",
+    "category": "Color & Gradient Tools"
+  },
+  {
+    "name": "Craftwork",
+    "website": "https://craftwork.design",
+    "description": "A marketplace offering high-end illustrations, UI kits, and assets for professional designers.",
+    "category": "Design Assets & Community"
+  },
+  {
+    "name": "Illustration Kit (by Icons8)",
+    "website": "https://icons8.com/illustrations",
+    "description": "A diverse collection of high-quality illustrations, including the Ouch! and Moose libraries.",
+    "category": "Design Assets & Community"
+  },
+  {
+    "name": "Mixkit Art",
+    "website": "https://mixkit.co/free-stock-art",
+    "description": "A collection of high-quality free art, patterns, and illustrations for creative projects.",
+    "category": "Design Assets & Community"
+  },
+  {
+    "name": "Advanced",
+    "website": "https://www.frontendmasters.com/",
+    "description": "High-quality video courses for professional web developers.",
+    "category": "Design Education"
+  },
+  {
+    "name": "Beginner Friendly",
+    "website": "https://www.freecodecamp.org/",
+    "description": "A non-profit community that helps people learn to code for free.",
+    "category": "Design Education"
+  },
+  {
+    "name": "Admire The Web",
+    "website": "https://www.admiretheweb.com/",
+    "description": "A highly curated selection of inspirational and well-designed websites.",
+    "category": "Design Inspiration & Galleries"
+  },
+  {
+    "name": "Awwwards",
+    "website": "https://www.awwwards.com",
+    "description": "A prestigious platform that recognizes and promotes the best innovations in professional web design.",
+    "category": "Design Inspiration & Galleries"
+  },
+  {
+    "name": "Behance",
+    "website": "https://www.behance.net",
+    "description": "Adobe's social media platform for creative professionals to showcase and discover creative portfolios.",
+    "category": "Design Inspiration & Galleries"
+  },
+  {
+    "name": "BentoGrids",
+    "website": "https://bentogrids.com/",
+    "description": "A collection of design inspiration specifically focused on bento-style layouts.",
+    "category": "Design Inspiration & Galleries"
+  },
+  {
+    "name": "Best Website Gallery",
+    "website": "https://bestwebsite.gallery/",
+    "description": "A curated gallery of the most beautiful and innovative website designs.",
+    "category": "Design Inspiration & Galleries"
+  },
+  {
+    "name": "Calltoidea",
+    "website": "https://www.calltoidea.com",
+    "description": "A handy tool for designers providing UI patterns and components across various categories.",
+    "category": "Design Inspiration & Galleries"
+  },
+  {
+    "name": "Collect UI",
+    "website": "https://collectui.com",
+    "description": "A platform providing daily UI inspiration categorized by specific design challenges and patterns.",
+    "category": "Design Inspiration & Galleries"
+  },
+  {
+    "name": "CSS Design Awards",
+    "website": "https://www.cssdesignawards.com",
+    "description": "A platform for recognizing and awarding the most creative and innovative websites on the web.",
+    "category": "Design Inspiration & Galleries"
+  },
+  {
+    "name": "Curated by Cloud Four (explore)",
+    "website": "https://cloudfour.com/curated/",
+    "description": "A collection of web design and development resources curated by the Cloud Four team.",
+    "category": "Design Inspiration & Galleries"
+  },
+  {
+    "name": "Design Inspiration",
+    "website": "https://www.designspiration.com/",
+    "description": "A high-quality image gallery for designers to find and save inspiration.",
+    "category": "Design Inspiration & Galleries"
+  },
+  {
+    "name": "Dribbble",
+    "website": "https://dribbble.com",
+    "description": "The leading destination for creative professionals to showcase their work and discover design inspiration.",
+    "category": "Design Inspiration & Galleries"
+  },
+  {
+    "name": "Godly.website",
+    "website": "https://godly.website",
+    "description": "A curated gallery showcasing the most creatively designed websites on the internet.",
+    "category": "Design Inspiration & Galleries"
+  },
+  {
+    "name": "Httpster",
+    "website": "https://httpster.net",
+    "description": "An inspiration resource showcasing creative and trendy website designs from around the world.",
+    "category": "Design Inspiration & Galleries"
+  },
+  {
+    "name": "Land-book",
+    "website": "https://land-book.com/",
+    "description": "A design gallery showcasing the finest landing pages and website examples.",
+    "category": "Design Inspiration & Galleries"
+  },
+  {
+    "name": "Landingfolio",
+    "website": "https://www.landingfolio.com",
+    "description": "A gallery featuring the best landing page designs, templates, and UI components from across the web.",
+    "category": "Design Inspiration & Galleries"
+  },
+  {
+    "name": "Lapa.ninja",
+    "website": "https://www.lapa.ninja",
+    "description": "A gallery of high-quality landing page inspiration for designers looking for creative ideas.",
+    "category": "Design Inspiration & Galleries"
+  },
+  {
+    "name": "Layers",
+    "website": "https://layers.to/",
+    "description": "A platform for sharing and discovering high-quality design work.",
+    "category": "Design Inspiration & Galleries"
+  },
+  {
+    "name": "MaxiBestOf",
+    "website": "https://maxibestof.one/",
+    "description": "A showcase of top-tier web design and digital experiences.",
+    "category": "Design Inspiration & Galleries"
+  },
+  {
+    "name": "Minimal Gallery",
+    "website": "https://minimal.gallery/",
+    "description": "A curated collection of clean and minimalist website designs for creative inspiration.",
+    "category": "Design Inspiration & Galleries"
+  },
+  {
+    "name": "Mobbin",
+    "website": "https://mobbin.com",
+    "description": "A comprehensive library of real-world mobile app screens and user flows for UI/UX research.",
+    "category": "Design Inspiration & Galleries"
+  },
+  {
+    "name": "Nicelydone",
+    "website": "https://nicelydone.club",
+    "description": "A curated collection of mobile-focused UI kits, landing pages, and product design inspiration.",
+    "category": "Design Inspiration & Galleries"
+  },
+  {
+    "name": "One Page Love",
+    "website": "https://onepagelove.com",
+    "description": "The ultimate showcase for beautiful one-page websites, templates, and resources.",
+    "category": "Design Inspiration & Galleries"
+  },
+  {
+    "name": "Pageflows",
+    "website": "https://pageflows.com",
+    "description": "A library of user journey videos and screenshots to help designers understand and build better user flows.",
+    "category": "Design Inspiration & Galleries"
+  },
+  {
+    "name": "Pttrns",
+    "website": "https://www.pttrns.com",
+    "description": "A curated gallery of mobile design patterns and interface inspiration from real-world apps.",
+    "category": "Design Inspiration & Galleries"
+  },
+  {
+    "name": "Refero",
+    "website": "https://refero.design",
+    "description": "A design inspiration tool that allows users to search for real-world web and mobile app features.",
+    "category": "Design Inspiration & Galleries"
+  },
+  {
+    "name": "SaaS Landing Page",
+    "website": "https://saaspages.xyz/",
+    "description": "A curated directory of the best SaaS landing pages and UI components.",
+    "category": "Design Inspiration & Galleries"
+  },
+  {
+    "name": "SaaS Landing Page Inspiration",
+    "website": "https://saaslandingpage.com/",
+    "description": "A collection of the best SaaS landing page examples for design inspiration.",
+    "category": "Design Inspiration & Galleries"
+  },
+  {
+    "name": "Saaspo",
+    "website": "https://saaspo.com",
+    "description": "A showcase of the best SaaS landing pages, including many optimized mobile web views.",
+    "category": "Design Inspiration & Galleries"
+  },
+  {
+    "name": "Screenlane",
+    "website": "https://screenlane.com",
+    "description": "A library of the latest mobile UI design examples and inspiration for designers and developers.",
+    "category": "Design Inspiration & Galleries"
+  },
+  {
+    "name": "SiteInspire",
+    "website": "https://www.siteinspire.com",
+    "description": "A showcase of the best web and interactive design, curated by style, type, and platform.",
+    "category": "Design Inspiration & Galleries"
+  },
+  {
+    "name": "UI Garage",
+    "website": "https://uigarage.net",
+    "description": "A daily handpicked gallery of mobile and web UI design patterns and inspiration.",
+    "category": "Design Inspiration & Galleries"
+  },
+  {
+    "name": "UI Sources",
+    "website": "https://www.uisources.com",
+    "description": "A curated repository of micro-interactions and design patterns from top-performing mobile applications.",
+    "category": "Design Inspiration & Galleries"
+  },
+  {
+    "name": "Awesome UI (GitHub)",
+    "website": "https://github.com/vaxiz/awesome-ui",
+    "description": "A curated list of awesome UI frameworks, resources, and libraries for web and mobile development.",
+    "category": "Design Resource Directories"
+  },
+  {
+    "name": "Design Resources",
+    "website": "https://designresourc.es",
+    "description": "An all-in-one curated list of the best design resources for designers and developers.",
+    "category": "Design Resource Directories"
+  },
+  {
+    "name": "Mobile App Design",
+    "website": "https://www.mobileappdesign.com",
+    "description": "A specialized directory of mobile app design resources categorized by use case and platform.",
+    "category": "Design Resource Directories"
+  },
+  {
+    "name": "Speckyboy Design Mag",
+    "website": "https://speckyboy.com",
+    "description": "A design magazine that provides weekly updates on the best resources, tools, and tutorials for designers.",
+    "category": "Design Resource Directories"
+  },
+  {
+    "name": "Stackshare",
+    "website": "https://stackshare.io",
+    "description": "A platform that allows you to see the technology stacks used by top companies and discover new tools.",
+    "category": "Design Resource Directories"
+  },
+  {
+    "name": "Tweak Library",
+    "website": "https://tweaklibrary.com",
+    "description": "A library of free UI kits, icons, and design assets to speed up your creative workflow.",
+    "category": "Design Resource Directories"
+  },
+  {
+    "name": "Most Used",
+    "website": "https://www.producthunt.com/",
+    "description": "A platform for discovering the latest and most popular digital products.",
+    "category": "Design Resource Hubs"
+  },
+  {
+    "name": "UI/UX Design Resources",
+    "website": "https://www.uxtools.co/",
+    "description": "A curated list of tools and resources for UI/UX designers and researchers.",
+    "category": "Design Resource Hubs"
+  },
+  {
+    "name": "Ant Design System",
+    "website": "https://ant.design",
+    "description": "An enterprise-level UI design language and React UI library from Alibaba.",
+    "category": "Design Systems & Style Guides"
+  },
+  {
+    "name": "Atlassian Design",
+    "website": "https://atlassian.design",
+    "description": "Guidelines and components used to create high-quality, collaborative software experiences at Atlassian.",
+    "category": "Design Systems & Style Guides"
+  },
+  {
+    "name": "Audi UI",
+    "website": "https://www.audi.com/ci/en/guides/user-interface/introduction.html",
+    "description": "The official user interface guidelines for Audi, focusing on automotive digital brand identity.",
+    "category": "Design Systems & Style Guides"
+  },
+  {
+    "name": "Carbon (IBM)",
+    "website": "https://carbondesignsystem.com",
+    "description": "IBM's open-source design system for products and digital experiences.",
+    "category": "Design Systems & Style Guides"
+  },
+  {
+    "name": "Dribbble Resources",
+    "website": "https://dribbble.com/resources",
+    "description": "A curated collection of high-quality mobile UI templates and design assets from the Dribbble community.",
+    "category": "Design Systems & Style Guides"
+  },
+  {
+    "name": "Envato Elements",
+    "website": "https://elements.envato.com",
+    "description": "A vast subscription-based library of professional UI kits, mobile templates, and creative assets.",
+    "category": "Design Systems & Style Guides"
+  },
+  {
+    "name": "Fluent Design",
+    "website": "https://www.microsoft.com/design/fluent",
+    "description": "Microsoft's design system for creating cross-platform experiences that feel natural on every device.",
+    "category": "Design Systems & Style Guides"
+  },
+  {
+    "name": "Human Interface Guidelines (Apple)",
+    "website": "https://developer.apple.com/design/human-interface-guidelines",
+    "description": "Apple's authoritative guide for creating exceptional user experiences on iOS, macOS, and more.",
+    "category": "Design Systems & Style Guides"
+  },
+  {
+    "name": "iOS Design Kit (Apple)",
+    "website": "https://developer.apple.com/design/resources/",
+    "description": "Official design resources from Apple, including SF Symbols, templates, and libraries for iOS and iPadOS.",
+    "category": "Design Systems & Style Guides"
+  },
+  {
+    "name": "Material Design 3",
+    "website": "https://m3.material.io",
+    "description": "Google's latest evolution of Material Design, offering comprehensive guidelines for modern interfaces.",
+    "category": "Design Systems & Style Guides"
+  },
+  {
+    "name": "Material Design Kit",
+    "website": "https://m3.material.io/resources",
+    "description": "The official Figma library for Google's Material 3 design system, featuring comprehensive components and styles.",
+    "category": "Design Systems & Style Guides"
+  },
+  {
+    "name": "Nowa",
+    "website": "https://nowa.dev",
+    "description": "A mobile-focused design and development platform that streamlines the transition from Figma to Flutter.",
+    "category": "Design Systems & Style Guides"
+  },
+  {
+    "name": "Pixsellz Material X",
+    "website": "https://pixsellz.io",
+    "description": "Premium UI kits for Flutter and React, designed to accelerate the development of high-quality mobile applications.",
+    "category": "Design Systems & Style Guides"
+  },
+  {
+    "name": "Polaris (Shopify)",
+    "website": "https://polaris.shopify.com",
+    "description": "Shopify's design system and component library for building consistent commerce experiences.",
+    "category": "Design Systems & Style Guides"
+  },
+  {
+    "name": "Reshaped",
+    "website": "https://reshaped.so",
+    "description": "A professionally crafted design system for React, focused on accessibility and developer experience.",
+    "category": "Design Systems & Style Guides"
+  },
+  {
+    "name": "Tetrisly",
+    "website": "https://tetrisly.com",
+    "description": "A massive design system for mobile and web, offering a comprehensive library of components for Figma and React.",
+    "category": "Design Systems & Style Guides"
+  },
+  {
+    "name": "UI Prep",
+    "website": "https://www.uiprep.com",
+    "description": "Real-world UI kits and design systems built for Figma to help designers work faster and more efficiently.",
+    "category": "Design Systems & Style Guides"
+  },
+  {
+    "name": "UpLabs",
+    "website": "https://www.uplabs.com",
+    "description": "A marketplace for designers and developers to find and share high-quality, free mobile UI kits and resources.",
+    "category": "Design Systems & Style Guides"
+  },
+  {
+    "name": "Blobmaker",
+    "website": "https://www.blobmaker.app",
+    "description": "A simple tool to quickly generate unique, organic SVG shapes for use in designs and websites.",
+    "category": "Design Utilities"
+  },
+  {
+    "name": "CSS Gradient",
+    "website": "https://cssgradient.io",
+    "description": "A comprehensive tool for creating and discovering beautiful CSS gradients for your web projects.",
+    "category": "Design Utilities"
+  },
+  {
+    "name": "Fancy Border Radius",
+    "website": "https://9elements.github.io/fancy-border-radius",
+    "description": "A visual tool to generate unique, organic shapes using advanced CSS border-radius values.",
+    "category": "Design Utilities"
+  },
+  {
+    "name": "Get Waves",
+    "website": "https://getwaves.io",
+    "description": "A tool for generating customizable SVG wave patterns to add visual flair to sections of your website.",
+    "category": "Design Utilities"
+  },
+  {
+    "name": "Glassmorphism",
+    "website": "https://glassmorphism.com",
+    "description": "A CSS generator for creating the trendy frosted glass effect for modern user interfaces.",
+    "category": "Design Utilities"
+  },
+  {
+    "name": "Haikei",
+    "website": "https://haikei.app",
+    "description": "A web-based tool to generate unique SVG shapes, backgrounds, and patterns for design projects.",
+    "category": "Design Utilities"
+  },
+  {
+    "name": "Neumorphism.io",
+    "website": "https://neumorphism.io",
+    "description": "A generator tool that helps designers create soft UI shadows and neumorphic design elements.",
+    "category": "Design Utilities"
+  },
+  {
+    "name": "CSS Hat",
+    "website": "https://csshat.com/",
+    "description": "A Sketch plugin that instantly turns design layers into CSS code.",
+    "category": "Design-to-Code Handoff"
+  },
+  {
+    "name": "InVision Inspect",
+    "website": "https://www.invisionapp.com/feature/inspect",
+    "description": "A tool for translating designs into specifications and assets, now part of InVision Freehand.",
+    "category": "Design-to-Code Handoff"
+  },
+  {
+    "name": "Angle",
+    "website": "https://angle.sh",
+    "description": "A collection of premium vector device mockups for iPhone and Android, optimized for Figma and Sketch.",
+    "category": "Device Mockups & Rendering"
+  },
+  {
+    "name": "AppMockUp",
+    "website": "https://app-mockup.com",
+    "description": "A tool for creating short video app previews and screenshots within professional device frames.",
+    "category": "Device Mockups & Rendering"
+  },
+  {
+    "name": "Device Shots",
+    "website": "https://deviceshots.com",
+    "description": "A fast and easy web tool to place your screenshots into high-quality device frames instantly.",
+    "category": "Device Mockups & Rendering"
+  },
+  {
+    "name": "ls.graphics",
+    "website": "https://ls.graphics",
+    "description": "A provider of high-quality 3D device mockups and scene creators for professional presentations.",
+    "category": "Device Mockups & Rendering"
+  },
+  {
+    "name": "Mockuper",
+    "website": "https://mockuper.net",
+    "description": "A free web-based tool for creating device mockups for various platforms and screen sizes.",
+    "category": "Device Mockups & Rendering"
+  },
+  {
+    "name": "Mockuuups Studio",
+    "website": "https://mockuuups.studio",
+    "description": "A drag-and-drop device mockup generator with a vast library of high-quality frames and scenes.",
+    "category": "Device Mockups & Rendering"
+  },
+  {
+    "name": "Rotato",
+    "website": "https://www.rotato.app",
+    "description": "A professional tool for creating 3D device mockups and cinematic demo videos for your apps.",
+    "category": "Device Mockups & Rendering"
+  },
+  {
+    "name": "Avocode (now part of Crello)",
+    "website": "https://avocode.com",
+    "description": "A design handoff and inspection tool that allows developers to export assets and code from design files.",
+    "category": "Handoff & Inspection"
+  },
+  {
+    "name": "Figma Dev Mode",
+    "website": "https://www.figma.com/dev-mode/",
+    "description": "A dedicated space in Figma for developers to inspect designs and generate code snippets for iOS and Android.",
+    "category": "Handoff & Inspection"
+  },
+  {
+    "name": "Sympli",
+    "website": "https://sympli.io",
+    "description": "A design-to-code platform that streamlines the handoff process with automated specs and assets.",
+    "category": "Handoff & Inspection"
+  },
+  {
+    "name": "Zeplin",
+    "website": "https://zeplin.io",
+    "description": "A design handoff tool that provides developers with accurate specs, assets, and code snippets for mobile.",
+    "category": "Handoff & Inspection"
+  },
+  {
+    "name": "Background Generators",
+    "website": "https://heropatterns.com/",
+    "description": "A collection of repeatable SVG background patterns for web projects.",
+    "category": "Icon Libraries"
+  },
+  {
+    "name": "BGJar",
+    "website": "https://bgjar.com/",
+    "description": "A free SVG background generator for websites and applications.",
+    "category": "Icon Libraries"
+  },
+  {
+    "name": "Boxicons",
+    "website": "https://boxicons.com/",
+    "description": "High-quality, web-friendly icons designed for modern user interfaces.",
+    "category": "Icon Libraries"
+  },
+  {
+    "name": "Designership",
+    "website": "https://www.designership.com/",
+    "description": "A platform offering premium Figma templates and design systems.",
+    "category": "Icon Libraries"
+  },
+  {
+    "name": "Figma Templates",
+    "website": "https://www.figma.com/community/",
+    "description": "A platform for the Figma community to share templates, plugins, and widgets.",
+    "category": "Icon Libraries"
+  },
+  {
+    "name": "Flaticon",
+    "website": "https://www.flaticon.com/",
+    "description": "A massive database of free icons available in various formats and styles.",
+    "category": "Icon Libraries"
+  },
+  {
+    "name": "Font Awesome",
+    "website": "https://fontawesome.com/",
+    "description": "The world's most popular icon set and toolkit for web developers and designers.",
+    "category": "Icon Libraries"
+  },
+  {
+    "name": "Heroicons",
+    "website": "https://heroicons.com/",
+    "description": "Beautifully handcrafted SVG icons created by the makers of Tailwind CSS.",
+    "category": "Icon Libraries"
+  },
+  {
+    "name": "Hugeicons",
+    "website": "https://hugeicons.com/",
+    "description": "An ultra-minimal collection of over 36,000 icons with both free and premium options.",
+    "category": "Icon Libraries"
+  },
+  {
+    "name": "iconsax.io",
+    "website": "https://iconsax.io/",
+    "description": "An extensive collection of over 6,000 customizable icons available in six unique styles.",
+    "category": "Icon Libraries"
+  },
+  {
+    "name": "Ionicons",
+    "website": "https://ionicons.com/",
+    "description": "Premium open-source icons for use in web, iOS, Android, and desktop apps.",
+    "category": "Icon Libraries"
+  },
+  {
+    "name": "Lucide",
+    "website": "https://lucide.dev/",
+    "description": "An open-source icon library derived from Feather, maintained by a vibrant community.",
+    "category": "Icon Libraries"
+  },
+  {
+    "name": "Majesticons",
+    "website": "https://majesticons.com/",
+    "description": "Handcrafted, expressive icons designed for modern and professional interfaces.",
+    "category": "Icon Libraries"
+  },
+  {
+    "name": "Material Icons",
+    "website": "https://fonts.google.com/icons",
+    "description": "Google's library of simple and delightful symbols for common actions and items.",
+    "category": "Icon Libraries"
+  },
+  {
+    "name": "Mesh Gradient",
+    "website": "https://meshgradient.com/",
+    "description": "A tool for creating and generating beautiful mesh gradients.",
+    "category": "Icon Libraries"
+  },
+  {
+    "name": "Phosphor Icons",
+    "website": "https://phosphoricons.com/",
+    "description": "A flexible and consistent icon family designed for interfaces and presentations.",
+    "category": "Icon Libraries"
+  },
+  {
+    "name": "Remix Icon",
+    "website": "https://remixicon.com/",
+    "description": "An open-source neutral style icon system for designers and developers.",
+    "category": "Icon Libraries"
+  },
+  {
+    "name": "SVG Repo",
+    "website": "https://www.svgrepo.com/",
+    "description": "A searchable collection of free SVG vectors and icons for commercial use.",
+    "category": "Icon Libraries"
+  },
+  {
+    "name": "Tabler Icons",
+    "website": "https://tabler-icons.io/",
+    "description": "A set of over 4,800 free, open-source, and pixel-perfect SVG icons.",
+    "category": "Icon Libraries"
+  },
+  {
+    "name": "UI8",
+    "website": "https://ui8.net/",
+    "description": "A marketplace for high-quality UI kits, wireframe kits, and design assets.",
+    "category": "Icon Libraries"
+  },
+  {
+    "name": "Absurd Design",
+    "website": "https://absurd.design",
+    "description": "Surrealist and abstract illustrations that add a unique, artistic touch to digital products.",
+    "category": "Illustrations & Vector Assets"
+  },
+  {
+    "name": "Blush",
+    "website": "https://blush.design",
+    "description": "A platform that allows designers to easily create and customize illustrations from artists around the world.",
+    "category": "Illustrations & Vector Assets"
+  },
+  {
+    "name": "DrawKit",
+    "website": "https://www.drawkit.com",
+    "description": "A collection of high-quality, hand-drawn vector illustrations and icons for modern interfaces.",
+    "category": "Illustrations & Vector Assets"
+  },
+  {
+    "name": "Humaaans",
+    "website": "https://www.humaaans.com",
+    "description": "A design library to mix and match illustrations of people to create custom character scenes.",
+    "category": "Illustrations & Vector Assets"
+  },
+  {
+    "name": "Ira Design",
+    "website": "https://iradesign.io",
+    "description": "An open-source tool to build custom illustrations using a variety of gradient-based components.",
+    "category": "Illustrations & Vector Assets"
+  },
+  {
+    "name": "ManyPixels",
+    "website": "https://www.manypixels.co/gallery",
+    "description": "A gallery of free vector illustrations suitable for various design and marketing needs.",
+    "category": "Illustrations & Vector Assets"
+  },
+  {
+    "name": "Open Peeps",
+    "website": "https://www.openpeeps.com",
+    "description": "A hand-drawn illustration library for creating diverse characters and scenes with a modular approach.",
+    "category": "Illustrations & Vector Assets"
+  },
+  {
+    "name": "Pixeltrue",
+    "website": "https://www.pixeltrue.com",
+    "description": "High-quality design resources and freebies including illustrations, icons, and animations.",
+    "category": "Illustrations & Vector Assets"
+  },
+  {
+    "name": "Storyset (by Freepik)",
+    "website": "https://storyset.com",
+    "description": "A collection of customizable and animated vector illustrations to enhance web and mobile projects.",
+    "category": "Illustrations & Vector Assets"
+  },
+  {
+    "name": "Undraw",
+    "website": "https://undraw.co",
+    "description": "A constantly updated library of open-source SVG illustrations that are fully customizable to match your brand colors.",
+    "category": "Illustrations & Vector Assets"
+  },
+  {
+    "name": "Apple HIG",
+    "website": "https://developer.apple.com/design/",
+    "description": "Official design guidelines and resources from Apple for their platforms.",
+    "category": "Mobile App Design"
+  },
+  {
+    "name": "Mobile Apps",
+    "website": "https://pttrns.com/",
+    "description": "A gallery of mobile user interface patterns for design inspiration.",
+    "category": "Mobile App Design"
+  },
+  {
+    "name": "Mobile UI Kits",
+    "website": "https://www.uistore.design/",
+    "description": "A curated collection of free and premium mobile UI kits and design resources.",
+    "category": "Mobile App Design"
+  },
+  {
+    "name": "Cavalry",
+    "website": "https://cavalry.scenegroup.co",
+    "description": "A powerful 2D motion graphics software for procedural animation and generative art.",
+    "category": "Motion & Animation Design"
+  },
+  {
+    "name": "Fable",
+    "website": "https://fable.app",
+    "description": "A modern motion design platform designed for UI and product teams to create high-quality animations.",
+    "category": "Motion & Animation Design"
+  },
+  {
+    "name": "Flow",
+    "website": "https://createwithflow.com",
+    "description": "A motion design tool that bridges the gap between design and development by exporting production-ready code.",
+    "category": "Motion & Animation Design"
+  },
+  {
+    "name": "Motionity",
+    "website": "https://www.motionity.app",
+    "description": "An open-source, web-based motion graphics editor that combines features from After Effects and Canva.",
+    "category": "Motion & Animation Design"
+  },
+  {
+    "name": "Raster",
+    "website": "https://raster.app",
+    "description": "A modern image editor and asset management tool with integrated animation features.",
+    "category": "Motion & Animation Design"
+  },
+  {
+    "name": "Adalo",
+    "website": "https://www.adalo.com",
+    "description": "A drag-and-drop platform for building and publishing native mobile apps without writing code.",
+    "category": "No-Code & Visual Builders"
+  },
+  {
+    "name": "AppGyver (SAP Build Apps)",
+    "website": "https://www.appgyver.com",
+    "description": "A professional-grade no-code platform for building sophisticated enterprise and consumer apps.",
+    "category": "No-Code & Visual Builders"
+  },
+  {
+    "name": "Bildr",
+    "website": "https://www.bildr.com/",
+    "description": "A highly flexible no-code platform for building complex web applications.",
+    "category": "No-Code & Visual Builders"
+  },
+  {
+    "name": "Bravo Studio",
+    "website": "https://www.bravostudio.app",
+    "description": "A tool that allows you to turn your Figma designs into fully functional, native mobile applications.",
+    "category": "No-Code & Visual Builders"
+  },
+  {
+    "name": "Bubble",
+    "website": "https://bubble.io/",
+    "description": "A powerful no-code platform for building complex, data-driven web applications.",
+    "category": "No-Code & Visual Builders"
+  },
+  {
+    "name": "Carrd",
+    "website": "https://carrd.co/",
+    "description": "A simple, free, and fully responsive platform for building one-page websites.",
+    "category": "No-Code & Visual Builders"
+  },
+  {
+    "name": "Dorik",
+    "website": "https://dorik.com/",
+    "description": "A flexible no-code website builder with a wide range of templates and AI capabilities.",
+    "category": "No-Code & Visual Builders"
+  },
+  {
+    "name": "Draftbit",
+    "website": "https://draftbit.com/",
+    "description": "A low-code mobile app builder for creating and deploying native apps with React Native.",
+    "category": "No-Code & Visual Builders"
+  },
+  {
+    "name": "FlutterFlow",
+    "website": "https://flutterflow.io/",
+    "description": "A visual app builder for developing high-performance native mobile and web apps with Flutter.",
+    "category": "No-Code & Visual Builders"
+  },
+  {
+    "name": "Glide",
+    "website": "https://www.glideapps.com/",
+    "description": "A tool for creating custom business apps from spreadsheets and databases without coding.",
+    "category": "No-Code & Visual Builders"
+  },
+  {
+    "name": "GoodBarber",
+    "website": "https://www.goodbarber.com",
+    "description": "A specialized mobile app CMS for creating native apps and progressive web apps without coding.",
+    "category": "No-Code & Visual Builders"
+  },
+  {
+    "name": "Noodl",
+    "website": "https://www.noodl.net/",
+    "description": "An open-source low-code platform based on React for building custom web applications.",
+    "category": "No-Code & Visual Builders"
+  },
+  {
+    "name": "Plasmic",
+    "website": "https://www.plasmic.app/",
+    "description": "A visual builder for creating React components and pages without writing code.",
+    "category": "No-Code & Visual Builders"
+  },
+  {
+    "name": "Softr",
+    "website": "https://www.softr.io/",
+    "description": "A platform for building client portals and internal tools from Airtable or Google Sheets.",
+    "category": "No-Code & Visual Builders"
+  },
+  {
+    "name": "Thunkable",
+    "website": "https://thunkable.com",
+    "description": "A cross-platform no-code platform that enables anyone to build functional apps for Android and iOS.",
+    "category": "No-Code & Visual Builders"
+  },
+  {
+    "name": "Tilda",
+    "website": "https://tilda.cc/",
+    "description": "A block-based website builder for creating beautiful and effective websites easily.",
+    "category": "No-Code & Visual Builders"
+  },
+  {
+    "name": "Umso",
+    "website": "https://www.umso.com/",
+    "description": "A fast and easy website builder designed specifically for startups.",
+    "category": "No-Code & Visual Builders"
+  },
+  {
+    "name": "Versoly",
+    "website": "https://versoly.com/",
+    "description": "A code-free website builder optimized for creating high-converting SaaS websites.",
+    "category": "No-Code & Visual Builders"
+  },
+  {
+    "name": "Webflow",
+    "website": "https://webflow.com/",
+    "description": "A visual web development platform for building professional, responsive websites without writing code.",
+    "category": "No-Code & Visual Builders"
+  },
+  {
+    "name": "WeWeb",
+    "website": "https://www.weweb.io/",
+    "description": "A frontend builder that allows users to create powerful web interfaces on top of any backend.",
+    "category": "No-Code & Visual Builders"
+  },
+  {
+    "name": "Wix Studio",
+    "website": "https://www.wix.com/studio",
+    "description": "An advanced web creation platform for agencies and professionals to build high-end websites.",
+    "category": "No-Code & Visual Builders"
+  },
+  {
+    "name": "Ahrefs Webmaster Tools",
+    "website": "https://ahrefs.com/webmaster-tools",
+    "description": "A free tool for monitoring website health and SEO performance.",
+    "category": "Performance & SEO Checkers"
+  },
+  {
+    "name": "Bundlephobia",
+    "website": "https://bundlephobia.com",
+    "description": "A tool to find the cost of adding an NPM package to your project by analyzing its bundle size.",
+    "category": "Performance & SEO Checkers"
+  },
+  {
+    "name": "Can I Use",
+    "website": "https://caniuse.com",
+    "description": "An essential resource for web developers providing up-to-date browser support tables for modern web technologies.",
+    "category": "Performance & SEO Checkers"
+  },
+  {
+    "name": "Carbon.now.sh",
+    "website": "https://carbon.now.sh",
+    "description": "A simple tool to create and share beautiful images of your source code snippets.",
+    "category": "Performance & SEO Checkers"
+  },
+  {
+    "name": "Devhints",
+    "website": "https://devhints.io",
+    "description": "A collection of concise and useful cheatsheets for various programming languages and tools.",
+    "category": "Performance & SEO Checkers"
+  },
+  {
+    "name": "GTmetrix",
+    "website": "https://gtmetrix.com/",
+    "description": "A comprehensive tool for analyzing website speed and performance metrics.",
+    "category": "Performance & SEO Checkers"
+  },
+  {
+    "name": "Lighthouse",
+    "website": "https://developer.chrome.com/docs/lighthouse/overview",
+    "description": "An open-source, automated tool for improving the quality of web pages through performance audits.",
+    "category": "Performance & SEO Checkers"
+  },
+  {
+    "name": "Lighthouse (in DevTools)",
+    "website": "https://developers.google.com/web/tools/lighthouse",
+    "description": "An open-source, automated tool for improving the quality of web pages.",
+    "category": "Performance & SEO Checkers"
+  },
+  {
+    "name": "PageSpeed Insights",
+    "website": "https://pagespeed.web.dev",
+    "description": "Google's official tool to analyze the performance and core web vitals of your website.",
+    "category": "Performance & SEO Checkers"
+  },
+  {
+    "name": "Pingdom",
+    "website": "https://tools.pingdom.com/",
+    "description": "A popular tool for website speed testing and uptime monitoring.",
+    "category": "Performance & SEO Checkers"
+  },
+  {
+    "name": "Polypane",
+    "website": "https://polypane.app",
+    "description": "A multi-viewport browser for web developers and designers to test responsiveness and accessibility.",
+    "category": "Performance & SEO Checkers"
+  },
+  {
+    "name": "Ray.so",
+    "website": "https://ray.so",
+    "description": "A tool to create beautiful, high-resolution screenshots of your code with customizable backgrounds.",
+    "category": "Performance & SEO Checkers"
+  },
+  {
+    "name": "Readme.so",
+    "website": "https://readme.so",
+    "description": "An intuitive markdown editor that makes it easy to quickly build high-quality README files for GitHub.",
+    "category": "Performance & SEO Checkers"
+  },
+  {
+    "name": "Responsively",
+    "website": "https://responsively.app",
+    "description": "An open-source tool that lets you view your website across multiple device viewports simultaneously.",
+    "category": "Performance & SEO Checkers"
+  },
+  {
+    "name": "Screaming Frog SEO Spider",
+    "website": "https://www.screamingfrog.co.uk/seo-spider/",
+    "description": "A powerful desktop website crawler for technical SEO auditing and analysis.",
+    "category": "Performance & SEO Checkers"
+  },
+  {
+    "name": "Sitebulb",
+    "website": "https://sitebulb.com/",
+    "description": "A comprehensive desktop website crawler and SEO auditing tool.",
+    "category": "Performance & SEO Checkers"
+  },
+  {
+    "name": "Sizzy",
+    "website": "https://sizzy.co",
+    "description": "A browser designed specifically for responsive design and speeding up the web development workflow.",
+    "category": "Performance & SEO Checkers"
+  },
+  {
+    "name": "Transform.tools",
+    "website": "https://transform.tools",
+    "description": "A versatile web-based tool for converting between various code formats and data types.",
+    "category": "Performance & SEO Checkers"
+  },
+  {
+    "name": "WebPageTest",
+    "website": "https://www.webpagetest.org/",
+    "description": "An advanced performance testing tool providing detailed waterfall charts and diagnostics.",
+    "category": "Performance & SEO Checkers"
+  },
+  {
+    "name": "Yellow Lab Tools",
+    "website": "https://yellowlab.tools/",
+    "description": "An online tool for deep analysis of frontend quality and performance.",
+    "category": "Performance & SEO Checkers"
+  },
+  {
+    "name": "Adobe XD",
+    "website": "https://www.adobe.com/products/xd.html",
+    "description": "A comprehensive tool for mobile and web design, wireframing, and high-fidelity prototyping.",
+    "category": "Prototyping & Wireframing"
+  },
+  {
+    "name": "Figma",
+    "website": "https://www.figma.com",
+    "description": "The industry-standard collaborative design tool featuring built-in mobile frames and powerful auto-layout capabilities.",
+    "category": "Prototyping & Wireframing"
+  },
+  {
+    "name": "Flinto",
+    "website": "https://www.flinto.com",
+    "description": "A comprehensive design tool for Mac that specialized in creating high-quality mobile app transitions and prototypes.",
+    "category": "Prototyping & Wireframing"
+  },
+  {
+    "name": "Lunacy",
+    "website": "https://icons8.com/lunacy",
+    "description": "A free graphic design software with built-in assets, AI tools, and comprehensive mobile UI kits.",
+    "category": "Prototyping & Wireframing"
+  },
+  {
+    "name": "Origami Studio",
+    "website": "https://origami.design",
+    "description": "A powerful design and prototyping tool created by Facebook for building sophisticated mobile interactions.",
+    "category": "Prototyping & Wireframing"
+  },
+  {
+    "name": "Penpot",
+    "website": "https://penpot.app",
+    "description": "An open-source, web-based design and prototyping platform that fosters collaboration between designers and developers.",
+    "category": "Prototyping & Wireframing"
+  },
+  {
+    "name": "Play",
+    "website": "https://createwithplay.com",
+    "description": "A native mobile design tool that allows you to create and prototype directly on your phone using real components.",
+    "category": "Prototyping & Wireframing"
+  },
+  {
+    "name": "Principle",
+    "website": "https://principleformac.com",
+    "description": "A Mac application for designing animated and interactive user interfaces for mobile and web.",
+    "category": "Prototyping & Wireframing"
+  },
+  {
+    "name": "ProtoPie",
+    "website": "https://www.protopie.io",
+    "description": "A high-fidelity prototyping tool that enables complex micro-interactions using device sensors and haptics.",
+    "category": "Prototyping & Wireframing"
+  },
+  {
+    "name": "Sketch",
+    "website": "https://www.sketch.com",
+    "description": "A native Mac application for vector-based design, offering extensive templates for mobile and web interfaces.",
+    "category": "Prototyping & Wireframing"
+  },
+  {
+    "name": "Collletttivo",
+    "website": "https://www.collletttivo.it",
+    "description": "An open-source foundry providing a unique collection of high-quality, libre typefaces.",
+    "category": "Typography & Fonts"
+  },
+  {
+    "name": "Color Systems",
+    "website": "https://coolors.co/",
+    "description": "A comprehensive suite of tools for creating and managing color palettes.",
+    "category": "Typography & Fonts"
+  },
+  {
+    "name": "Fluid Type Scale Calculator",
+    "website": "https://www.fluid-type-scale.com/",
+    "description": "A tool for generating fluid typography scales using CSS clamp().",
+    "category": "Typography & Fonts"
+  },
+  {
+    "name": "Fontesk",
+    "website": "https://fontesk.com",
+    "description": "A curated library of high-quality free fonts for various design and commercial projects.",
+    "category": "Typography & Fonts"
+  },
+  {
+    "name": "Fontjoy",
+    "website": "https://fontjoy.com",
+    "description": "An AI-powered tool that generates ideal font pairings for web and graphic design.",
+    "category": "Typography & Fonts"
+  },
+  {
+    "name": "Fontshare",
+    "website": "https://www.fontshare.com",
+    "description": "A free font service by the Indian Type Foundry, offering high-quality professional typefaces.",
+    "category": "Typography & Fonts"
+  },
+  {
+    "name": "Fontsource",
+    "website": "https://fontsource.org",
+    "description": "An open-source project that allows you to self-host Google Fonts via NPM for better performance.",
+    "category": "Typography & Fonts"
+  },
+  {
+    "name": "Google Fonts",
+    "website": "https://fonts.google.com",
+    "description": "A vast library of free, open-source web fonts that are easy to integrate into any project.",
+    "category": "Typography & Fonts"
+  },
+  {
+    "name": "Grid Lover",
+    "website": "https://www.gridlover.net/",
+    "description": "A tool for establishing vertical rhythm and modular scales in web design.",
+    "category": "Typography & Fonts"
+  },
+  {
+    "name": "Modern Font Stacks",
+    "website": "https://modernfontstacks.com",
+    "description": "A collection of system font stacks that provide fast-loading, beautiful typography without external requests.",
+    "category": "Typography & Fonts"
+  },
+  {
+    "name": "Type Scale",
+    "website": "https://typescale.com",
+    "description": "A visual calculator for creating consistent and harmonious typographic hierarchies for web designs.",
+    "category": "Typography & Fonts"
+  },
+  {
+    "name": "Uncut.wtf",
+    "website": "https://uncut.wtf",
+    "description": "A contemporary library of libre fonts for designers seeking modern and experimental typography.",
+    "category": "Typography & Fonts"
+  },
+  {
+    "name": "Utopia",
+    "website": "https://utopia.fyi/",
+    "description": "A design system approach for fluid responsive design without breakpoints.",
+    "category": "Typography & Fonts"
+  },
+  {
+    "name": "Velvetyne",
+    "website": "https://velvetyne.fr",
+    "description": "A French type foundry dedicated to designing and distributing free and open-source typefaces.",
+    "category": "Typography & Fonts"
+  },
+  {
+    "name": "Copy-Paste Components",
+    "website": "https://shadcn.com/",
+    "description": "A collection of re-usable components that you can copy and paste into your apps.",
+    "category": "UI Component Libraries"
+  },
+  {
+    "name": "MUI",
+    "website": "https://mui.com/",
+    "description": "A comprehensive suite of UI tools to help you ship new features faster.",
+    "category": "UI Component Libraries"
+  },
+  {
+    "name": "Aceternity UI",
+    "website": "https://ui.aceternity.com/",
+    "description": "A collection of modern, animated React components for high-impact landing pages.",
+    "category": "UI Component Libraries (React & Next.js)"
+  },
+  {
+    "name": "Chakra UI",
+    "website": "https://chakra-ui.com/",
+    "description": "A simple, modular, and accessible component library providing essential building blocks for React.",
+    "category": "UI Component Libraries (React & Next.js)"
+  },
+  {
+    "name": "Headless UI",
+    "website": "https://headlessui.com/",
+    "description": "Completely unstyled, fully accessible UI components designed to integrate with Tailwind CSS.",
+    "category": "UI Component Libraries (React & Next.js)"
+  },
+  {
+    "name": "Magic UI",
+    "website": "https://magicui.design/",
+    "description": "High-quality, design-focused React components for modern web applications.",
+    "category": "UI Component Libraries (React & Next.js)"
+  },
+  {
+    "name": "Mantine",
+    "website": "https://mantine.dev/",
+    "description": "A fully featured React component library with over 100 components and hooks.",
+    "category": "UI Component Libraries (React & Next.js)"
+  },
+  {
+    "name": "Next.js SaaS Kit",
+    "website": "https://saas-kit.nextjs.org/",
+    "description": "Pre-built page blocks and starters for building SaaS products with Next.js.",
+    "category": "UI Component Libraries (React & Next.js)"
+  },
+  {
+    "name": "NextUI",
+    "website": "https://nextui.org/",
+    "description": "A modern, fast, and beautiful React UI library based on Tailwind CSS.",
+    "category": "UI Component Libraries (React & Next.js)"
+  },
+  {
+    "name": "Radix UI",
+    "website": "https://www.radix-ui.com/",
+    "description": "Unstyled, accessible components for building high-quality design systems and web apps.",
+    "category": "UI Component Libraries (React & Next.js)"
+  },
+  {
+    "name": "shadcn/ui",
+    "website": "https://ui.shadcn.com/",
+    "description": "Beautifully designed components built with Radix UI and Tailwind CSS, ready for copy-pasting.",
+    "category": "UI Component Libraries (React & Next.js)"
+  },
+  {
+    "name": "Tremor",
+    "website": "https://www.tremor.so/",
+    "description": "An open-source React library for building dashboard and analytics interfaces.",
+    "category": "UI Component Libraries (React & Next.js)"
+  },
+  {
+    "name": "DaisyUI",
+    "website": "https://daisyui.com/",
+    "description": "A popular, free, and open-source Tailwind CSS component library with semantic classes.",
+    "category": "UI Component Libraries (Tailwind CSS)"
+  },
+  {
+    "name": "Float UI",
+    "website": "https://floatui.com/",
+    "description": "Modern and accessible UI components and templates built with Tailwind CSS.",
+    "category": "UI Component Libraries (Tailwind CSS)"
+  },
+  {
+    "name": "Flowbite",
+    "website": "https://flowbite.com/",
+    "description": "An open-source library of UI components built on top of Tailwind CSS utility classes.",
+    "category": "UI Component Libraries (Tailwind CSS)"
+  },
+  {
+    "name": "HyperUI",
+    "website": "https://www.hyperui.dev/",
+    "description": "Free, open-source Tailwind CSS components for marketing and e-commerce projects.",
+    "category": "UI Component Libraries (Tailwind CSS)"
+  },
+  {
+    "name": "Meraki UI",
+    "website": "https://merakiui.com/",
+    "description": "Beautiful and customizable Tailwind CSS components for rapid web development.",
+    "category": "UI Component Libraries (Tailwind CSS)"
+  },
+  {
+    "name": "Preline UI",
+    "website": "https://preline.co/",
+    "description": "A large collection of open-source UI components for Tailwind CSS using vanilla JavaScript.",
+    "category": "UI Component Libraries (Tailwind CSS)"
+  },
+  {
+    "name": "Ripple UI",
+    "website": "https://ripple-ui.com/",
+    "description": "Modern UI components for Tailwind CSS with a focus on simplicity and accessibility.",
+    "category": "UI Component Libraries (Tailwind CSS)"
+  },
+  {
+    "name": "Tailbits",
+    "website": "https://tailbits.com/",
+    "description": "Handcrafted UI components and snippets designed for Tailwind CSS.",
+    "category": "UI Component Libraries (Tailwind CSS)"
+  },
+  {
+    "name": "Tailwind Awesome",
+    "website": "https://www.tailwindawesome.com/",
+    "description": "A curated directory of the best Tailwind CSS templates and UI kits.",
+    "category": "UI Component Libraries (Tailwind CSS)"
+  },
+  {
+    "name": "Tailwind UI",
+    "website": "https://tailwindui.com/",
+    "description": "Official, professionally designed UI components and templates for Tailwind CSS.",
+    "category": "UI Component Libraries (Tailwind CSS)"
+  },
+  {
+    "name": "Element Plus",
+    "website": "https://element-plus.org/",
+    "description": "A popular Vue 3 based component library for professional designers and developers.",
+    "category": "UI Component Libraries (Vue & Nuxt)"
+  },
+  {
+    "name": "Naive UI",
+    "website": "https://www.naiveui.com/",
+    "description": "A fast, tree-shakable, and highly customizable Vue 3 component library.",
+    "category": "UI Component Libraries (Vue & Nuxt)"
+  },
+  {
+    "name": "PrimeVue",
+    "website": "https://primevue.org/",
+    "description": "A comprehensive UI component library for Vue.js with a wide range of components.",
+    "category": "UI Component Libraries (Vue & Nuxt)"
+  },
+  {
+    "name": "Quasar",
+    "website": "https://quasar.dev/",
+    "description": "A high-performance Vue.js framework for building websites and apps for all platforms.",
+    "category": "UI Component Libraries (Vue & Nuxt)"
+  },
+  {
+    "name": "Vuetify",
+    "website": "https://vuetifyjs.com/",
+    "description": "A Material Design framework for Vue.js with beautifully handcrafted components.",
+    "category": "UI Component Libraries (Vue & Nuxt)"
+  },
+  {
+    "name": "21st.dev",
+    "website": "https://21st.dev/",
+    "description": "A marketplace for professional React components and comprehensive design systems.",
+    "category": "UI Resources & Marketplaces"
+  },
+  {
+    "name": "Built At Lightspeed",
+    "website": "https://www.builtatlightspeed.com/",
+    "description": "A collection of UI components and templates categorized by tech stack and framework.",
+    "category": "UI Resources & Marketplaces"
+  },
+  {
+    "name": "CodeStitch",
+    "website": "https://codestitch.app/",
+    "description": "A professional HTML and CSS component library for faster and more efficient web development.",
+    "category": "UI Resources & Marketplaces"
+  },
+  {
+    "name": "Componentland",
+    "website": "https://componentland.com/",
+    "description": "A directory for discovering UI components across various JavaScript frameworks.",
+    "category": "UI Resources & Marketplaces"
+  },
+  {
+    "name": "GrayGrids UI Components",
+    "website": "https://graygrids.com/",
+    "description": "A source for premium and free Tailwind CSS components and templates.",
+    "category": "UI Resources & Marketplaces"
+  },
+  {
+    "name": "SupaNexTail",
+    "website": "https://supanextail.com/",
+    "description": "Landing page blocks and components specifically for Next.js and Tailwind CSS.",
+    "category": "UI Resources & Marketplaces"
+  },
+  {
+    "name": "Tailwind CSS Components",
+    "website": "https://tailwindcomponents.com/",
+    "description": "A repository of community-contributed components for Tailwind CSS.",
+    "category": "UI Resources & Marketplaces"
+  },
+  {
+    "name": "Tailwind Toolbox",
+    "website": "https://www.tailwindtoolbox.com/",
+    "description": "Open-source starter templates and components designed for Tailwind CSS projects.",
+    "category": "UI Resources & Marketplaces"
+  },
+  {
+    "name": "UI Lib Picker",
+    "website": "https://uilibpicker.com/",
+    "description": "A tool for finding the right UI library based on specific framework requirements.",
+    "category": "UI Resources & Marketplaces"
+  },
+  {
+    "name": "UI Verse",
+    "website": "https://uiverse.io/",
+    "description": "An open-source library of UI elements created and shared by the design community.",
+    "category": "UI Resources & Marketplaces"
+  },
+  {
+    "name": "Awwwards Academy",
+    "website": "https://www.awwwards.com/academy",
+    "description": "Online courses taught by industry leaders in web design, creative coding, and UX.",
+    "category": "UI/UX Learning Platforms"
+  },
+  {
+    "name": "Coursera / Udemy / Domestika",
+    "website": "https://www.coursera.org",
+    "description": "Major online learning platforms offering a wide range of design and development courses.",
+    "category": "UI/UX Learning Platforms"
+  },
+  {
+    "name": "DesignCode",
+    "website": "https://designcode.io",
+    "description": "A learning platform focused on modern UI/UX design, SwiftUI, and frontend development.",
+    "category": "UI/UX Learning Platforms"
+  },
+  {
+    "name": "Egghead",
+    "website": "https://egghead.io",
+    "description": "A platform providing concise, high-quality video lessons for developers and designers.",
+    "category": "UI/UX Learning Platforms"
+  },
+  {
+    "name": "Frontend Masters",
+    "website": "https://frontendmasters.com",
+    "description": "Deep-dive training for frontend developers, covering everything from core JavaScript to advanced UI.",
+    "category": "UI/UX Learning Platforms"
+  },
+  {
+    "name": "Interaction Design Foundation (IxDF)",
+    "website": "https://www.interaction-design.org",
+    "description": "A premier educational resource providing industry-recognized UX design courses and certifications.",
+    "category": "UI/UX Learning Platforms"
+  },
+  {
+    "name": "Laws of UX",
+    "website": "https://lawsofux.com",
+    "description": "A collection of psychology principles that designers can use to build more intuitive user interfaces.",
+    "category": "UI/UX Learning Platforms"
+  },
+  {
+    "name": "Learn UI Design",
+    "website": "https://www.learnui.design",
+    "description": "Erik Kennedy's comprehensive online course for mastering professional UI design.",
+    "category": "UI/UX Learning Platforms"
+  },
+  {
+    "name": "Refactoring UI",
+    "website": "https://refactoringui.com",
+    "description": "A practical guide and resource for developers to learn how to design beautiful user interfaces.",
+    "category": "UI/UX Learning Platforms"
+  },
+  {
+    "name": "UI/UX Open (by Canva)",
+    "website": "https://www.canva.com/designschool",
+    "description": "A free resource provided by Canva offering guides and tutorials on design fundamentals.",
+    "category": "UI/UX Learning Platforms"
+  },
+  {
+    "name": "UX Design Institute",
+    "website": "https://www.uxdesigninstitute.com",
+    "description": "A globally recognized and university-accredited online training provider for UX professionals.",
+    "category": "UI/UX Learning Platforms"
+  },
+  {
+    "name": "Uxcel",
+    "website": "https://uxcel.com",
+    "description": "An interactive platform for learning UX design through gamified lessons and skill assessments.",
+    "category": "UI/UX Learning Platforms"
+  },
+  {
+    "name": "Maze",
+    "website": "https://maze.co/",
+    "description": "A continuous discovery platform for user testing and product research.",
+    "category": "UX Research & Testing"
+  },
+  {
+    "name": "Useberry",
+    "website": "https://www.useberry.com/",
+    "description": "A tool for user testing designs and prototypes to gather actionable insights.",
+    "category": "UX Research & Testing"
+  },
+  {
+    "name": "UXCam",
+    "website": "https://uxcam.com/",
+    "description": "A mobile app analytics platform for understanding user behavior through session replays.",
+    "category": "UX Research & Testing"
+  },
+  {
+    "name": "Creative Tim",
+    "website": "https://www.creative-tim.com",
+    "description": "A provider of high-quality UI kits and templates for Bootstrap, Tailwind CSS, React, and more.",
+    "category": "Web UI Frameworks & Kits"
+  },
+  {
+    "name": "Cruip",
+    "website": "https://cruip.com",
+    "description": "A library of beautifully designed, fully responsive landing page templates built with Tailwind CSS.",
+    "category": "Web UI Frameworks & Kits"
+  },
+  {
+    "name": "HTML5 UP",
+    "website": "https://html5up.net",
+    "description": "A collection of free, fully responsive HTML5 and CSS3 templates with a focus on clean design.",
+    "category": "Web UI Frameworks & Kits"
+  },
+  {
+    "name": "Landing Page Hot",
+    "website": "https://landingpage.hot",
+    "description": "A repository of free, high-quality landing page templates for various industries and use cases.",
+    "category": "Web UI Frameworks & Kits"
+  },
+  {
+    "name": "Templatemo",
+    "website": "https://templatemo.com",
+    "description": "A provider of free CSS templates and website layouts for personal and commercial projects.",
+    "category": "Web UI Frameworks & Kits"
+  },
+  {
+    "name": "ThemeSelection (by Pixinvent)",
+    "website": "https://themeselection.com",
+    "description": "A collection of premium admin dashboards, UI kits, and landing page templates for developers.",
+    "category": "Web UI Frameworks & Kits"
+  },
+  {
+    "name": "Brizy",
+    "website": "https://www.brizy.io",
+    "description": "An intuitive and powerful website builder for WordPress and cloud, designed for speed and ease of use.",
+    "category": "Website Builders & CMS"
+  },
+  {
+    "name": "Divi",
+    "website": "https://www.elegantthemes.com/gallery/divi/",
+    "description": "A versatile WordPress theme and visual page builder for creating sophisticated websites.",
+    "category": "Website Builders & CMS"
+  },
+  {
+    "name": "Editor X",
+    "website": "https://www.editorx.com",
+    "description": "A professional web design platform with an advanced CSS grid builder and responsive design tools.",
+    "category": "Website Builders & CMS"
+  },
+  {
+    "name": "Elementor",
+    "website": "https://elementor.com",
+    "description": "The most popular page builder for WordPress, enabling professional web design with a visual interface.",
+    "category": "Website Builders & CMS"
+  },
+  {
+    "name": "Oxygen",
+    "website": "https://oxygenbuilder.com",
+    "description": "A visual site builder for WordPress that prioritizes clean code and performance.",
+    "category": "Website Builders & CMS"
+  },
+  {
+    "name": "Pinegrow",
+    "website": "https://pinegrow.com",
+    "description": "A desktop web editor that allows for professional, multi-page website design and development.",
+    "category": "Website Builders & CMS"
+  },
+  {
+    "name": "Balsamiq",
+    "website": "https://balsamiq.com",
+    "description": "A low-fidelity wireframing tool that mimics the experience of sketching on a whiteboard.",
+    "category": "Wireframing & User Flows"
+  },
+  {
+    "name": "FlowMapp",
+    "website": "https://www.flowmapp.com",
+    "description": "A professional tool for creating sitemaps, user flows, and wireframes for web and mobile app design.",
+    "category": "Wireframing & User Flows"
+  },
+  {
+    "name": "MockFlow",
+    "website": "https://mockflow.com",
+    "description": "A comprehensive wireframing and product design tool for planning websites and mobile apps.",
+    "category": "Wireframing & User Flows"
+  },
+  {
+    "name": "Moqups",
+    "website": "https://moqups.com",
+    "description": "A web-based platform for creating wireframes, mockups, and prototypes with dedicated mobile templates.",
+    "category": "Wireframing & User Flows"
+  },
+  {
+    "name": "Octopus.do",
+    "website": "https://octopus.do",
+    "description": "A lightning-fast visual sitemap and wireframe generator for website and app planning.",
+    "category": "Wireframing & User Flows"
+  },
+  {
+    "name": "Overflow",
+    "website": "https://overflow.io",
+    "description": "A tool for creating interactive user flow diagrams that help visualize mobile app journeys and experiences.",
+    "category": "Wireframing & User Flows"
+  },
+  {
+    "name": "Relume",
+    "website": "https://www.relume.io",
+    "description": "An AI-powered tool for site mapping, wireframing, and accessing a library of Webflow components.",
+    "category": "Wireframing & User Flows"
+  },
+  {
+    "name": "Slickplan",
+    "website": "https://slickplan.com",
+    "description": "A comprehensive website planning suite for creating sitemaps, user flows, and content plans.",
+    "category": "Wireframing & User Flows"
+  },
+  {
+    "name": "Visily",
+    "website": "https://www.visily.ai",
+    "description": "An AI-powered wireframing tool that helps teams create professional designs from sketches and screenshots.",
+    "category": "Wireframing & User Flows"
+  },
+  {
+    "name": "Wireframe.cc",
+    "website": "https://wireframe.cc",
+    "description": "A minimal, distraction-free web-based wireframing tool for quick mobile and web layouts.",
+    "category": "Wireframing & User Flows"
+  },
+  {
+    "name": "Wirify",
+    "website": "https://www.wirify.com",
+    "description": "A bookmarklet that lets you turn any live web page into a wireframe with a single click.",
+    "category": "Wireframing & User Flows"
+  }
+]
