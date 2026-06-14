@@ -1,0 +1,22 @@
+{
+  "name": "@ui-architect/mcp-server",
+  "version": "1.0.0",
+  "private": true,
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "start": "node ./dist/index.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.1",
+    "@ui-architect/auto-discovery": "^1.0.0",
+    "@ui-architect/core": "*",
+    "@ui-architect/database": "*",
+    "@ui-architect/design-review-ai": "^1.0.0",
+    "@ui-architect/recommendation-engine": "*"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.0"
+  }
+}
