@@ -1,0 +1,145 @@
+datasource db {
+  provider = "postgresql"
+}
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+model Resource {
+  id              String           @id @default(uuid())
+  name            String
+  description     String
+  url             String
+  popularity      Float            @default(0.0)
+  score           Float            @default(0.0)
+  useCases        String[]
+  createdAt       DateTime         @default(now())
+  updatedAt       DateTime         @updatedAt
+
+  categoryId      String
+  category        Category         @relation(fields: [categoryId], references: [id])
+  tags            Tag[]            @relation("ResourceTags")
+
+  component       Component?
+  library         Library?
+  animation       Animation?
+  icon            Icon?
+  typography      Typography?
+  colorPalette    ColorPalette?
+  mobileUI        MobileUI?
+  inspiration     Inspiration?
+
+  @@index([name])
+  @@index([url])
+  @@index([score])
+  @@index([popularity])
+}
+
+model Category {
+  id          String     @id @default(uuid())
+  name        String     @unique
+  description String?
+  resources   Resource[]
+}
+
+model Tag {
+  id        String     @id @default(uuid())
+  name      String     @unique
+  resources Resource[] @relation("ResourceTags")
+}
+
+model Component {
+  id             String   @id @default(uuid())
+  resourceId     String   @unique
+  resource       Resource @relation(fields: [resourceId], references: [id], onDelete: Cascade)
+  
+  frameworks     String[]
+  isResponsive   Boolean  @default(true)
+  isAccessible   Boolean  @default(false)
+  hasPlayground  Boolean  @default(false)
+  codeSnippet    String?
+  playgroundUrl  String?
+  dependencies   String[]
+}
+
+model Library {
+  id             String   @id @default(uuid())
+  resourceId     String   @unique
+  resource       Resource @relation(fields: [resourceId], references: [id], onDelete: Cascade)
+
+  packageManager String?
+  installCommand String?
+  license        String?
+  githubStars    Int      @default(0)
+  bundleSizeKb   Float?
+  repoUrl        String?
+}
+
+model Animation {
+  id             String   @id @default(uuid())
+  resourceId     String   @unique
+  resource       Resource @relation(fields: [resourceId], references: [id], onDelete: Cascade)
+
+  engine         String
+  isPhysicsBased Boolean  @default(false)
+  triggerType    String
+  durationMs     Int?
+  easing         String?
+}
+
+model Icon {
+  id             String   @id @default(uuid())
+  resourceId     String   @unique
+  resource       Resource @relation(fields: [resourceId], references: [id], onDelete: Cascade)
+
+  formats        String[]
+  iconCount      Int?
+  styles         String[]
+  isCustomizable Boolean  @default(false)
+}
+
+model Typography {
+  id             String   @id @default(uuid())
+  resourceId     String   @unique
+  resource       Resource @relation(fields: [resourceId], references: [id], onDelete: Cascade)
+
+  fontType       String
+  designer       String?
+  isVariable     Boolean  @default(false)
+  licensing      String?
+  isSelfHosted   Boolean  @default(false)
+}
+
+model ColorPalette {
+  id             String   @id @default(uuid())
+  resourceId     String   @unique
+  resource       Resource @relation(fields: [resourceId], references: [id], onDelete: Cascade)
+
+  hexCodes       String[]
+  contrastRatio  Float?
+  isWCAGCompliant Boolean @default(false)
+  paletteType    String
+}
+
+model MobileUI {
+  id             String   @id @default(uuid())
+  resourceId     String   @unique
+  resource       Resource @relation(fields: [resourceId], references: [id], onDelete: Cascade)
+
+  platforms      String[]
+  screenType     String
+  deviceMockUrl  String?
+  userFlowSteps  String[]
+}
+
+model Inspiration {
+  id             String   @id @default(uuid())
+  resourceId     String   @unique
+  resource       Resource @relation(fields: [resourceId], references: [id], onDelete: Cascade)
+
+  submittedBy    String?
+  inspirationUrl String
+  screenshotUrl  String?
+  stylesDetected String[]
+}
