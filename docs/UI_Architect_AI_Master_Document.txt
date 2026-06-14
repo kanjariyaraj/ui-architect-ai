@@ -1,0 +1,213 @@
+
+DESIGN INTELLIGENCE AGENT (DIA)
+VERSION 1.0 + VERSION 2.0 COMBINED MASTER DOCUMENT
+
+MISSION
+Help beginners, students, freelancers, startups, and developers build world-class websites and mobile applications by automatically recommending the best design resources, components, animations, libraries, colors, typography, icons, 3D assets, and inspirations.
+
+CORE IDEA
+The system is not a website builder.
+The system is not a code generator.
+The system is a Design Intelligence System.
+
+VERSION 1.0
+- Project Analysis Engine
+- Resource Recommendation Engine
+- Component Finder
+- Mobile UI Finder
+- AI Prompt Generator
+- Design Database
+- Design Score System
+- Screenshot Analysis
+- Figma Analysis
+- AI Design Review
+
+WHO CAN USE IT
+- Students
+- Freelancers
+- Developers
+- Startups
+- Product Designers
+- UI/UX Designers
+- Frontend Engineers
+- Mobile Developers
+
+BENEFITS
+- Saves Research Time
+- Better Design Decisions
+- Faster Development
+- Better Learning
+- Better UX
+- Better Portfolios
+- Better Mobile Apps
+
+REAL EXAMPLE
+
+User:
+Create Modern Developer Portfolio
+
+Output:
+Reference:
+- Vercel
+- Raycast
+- Linear
+
+Hero:
+- 21st.dev
+
+Timeline:
+- Aceternity UI
+
+Grid:
+- Magic UI
+
+Icons:
+- Lucide
+
+Typography:
+- Geist
+
+Animations:
+- Motion
+- GSAP
+
+3D:
+- Spline
+
+------------------------------------------------------------
+
+VERSION 2.0
+LIVING KNOWLEDGE SYSTEM
+
+PROBLEM
+The design ecosystem changes every day.
+New components, libraries, AI tools, animations, and plugins launch continuously.
+
+SOLUTION
+A self-updating multi-agent system.
+
+AGENT 1
+Resource Discovery Agent
+
+Responsibilities:
+- Discover new UI libraries
+- Discover new components
+- Discover new AI design tools
+- Discover new mobile resources
+
+Sources:
+- 21st.dev
+- Magic UI
+- Aceternity UI
+- shadcn/ui
+- Origin UI
+- Mobbin
+- Refero
+- GitHub Trending
+- Product Hunt
+
+AGENT 2
+Component Classification Agent
+
+Categories:
+- Hero
+- Navbar
+- Footer
+- Pricing
+- Dashboard
+- Sidebar
+- Timeline
+- Login
+- Signup
+- Mobile Components
+- Charts
+
+AGENT 3
+Quality Evaluation Agent
+
+Checks:
+- Design Quality
+- Accessibility
+- Responsiveness
+- Animation Quality
+- Performance
+
+AGENT 4
+Recommendation Agent
+
+Input:
+Create AI SaaS Website
+
+Output:
+- Best Components
+- Best Libraries
+- Best Icons
+- Best Colors
+- Best Typography
+- Best Animations
+
+AGENT 5
+Trend Intelligence Agent
+
+Tracks:
+- Product Hunt
+- GitHub Trending
+- Design Community
+- Frontend Community
+- AI Ecosystem
+
+DESIGN SCORE ENGINE
+
+Current Score:
+72/100
+
+Suggestions:
++ Better Typography
++ Better Animation
++ Better Colors
+
+Potential Score:
+92/100
+
+PERSONALIZED RECOMMENDATIONS
+
+Beginner:
+Simple stack
+
+Freelancer:
+Fast stack
+
+Startup:
+Conversion-focused stack
+
+Advanced Developer:
+Premium stack
+
+LONG TERM VISION
+
+User provides:
+"Idea"
+
+System returns:
+- Components
+- Libraries
+- Typography
+- Colors
+- Animations
+- Icons
+- 3D Assets
+- Mobile Patterns
+- Design Systems
+- AI Prompts
+
+FINAL GOAL
+
+Become the world's largest Design Intelligence Platform.
+
+PROJECT NAME
+
+UI Architect AI
+
+Tagline:
+
+"From idea to world-class design stack in seconds."

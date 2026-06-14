@@ -1,0 +1,1569 @@
+# Professional Design & Development Directory
+
+### 3D & WebGL Resources
+
+3Dicons
+Website: https://3dicons.co
+Description: An open-source library of high-quality 3D icons available in PNG and GLB formats.
+
+A-Frame
+Website: https://aframe.io
+Description: A powerful web framework for building virtual reality experiences using declarative HTML.
+
+Babylon.js
+Website: https://www.babylonjs.com/
+Description: A powerful, open-source 3D engine for building interactive web experiences.
+
+Model Viewer
+Website: https://modelviewer.dev/
+Description: A web component for easily displaying interactive 3D models on the web using a single tag.
+
+OGL
+Website: https://github.com/oframe/ogl
+Description: A minimal WebGL library for high-performance 3D rendering.
+
+Oimo.js / Cannon-es
+Website: https://github.com/pmndrs/cannon-es
+Description: Robust 3D physics engines for JavaScript, enabling realistic physical simulations in the browser.
+
+Poly Haven
+Website: https://polyhaven.com/
+Description: A public asset library providing high-quality HDRIs, textures, and 3D models for free.
+
+Poly Pizza
+Website: https://poly.pizza/
+Description: A search engine for finding thousands of free low-poly 3D models for creative projects.
+
+Quixel Megascans
+Website: https://quixel.com/megascans/
+Description: The world's largest library of photorealistic 3D scans, available for free with Unreal Engine.
+
+React Three Fiber
+Website: https://docs.pmnd.rs/react-three-fiber
+Description: A powerful React renderer for Three.js, enabling declarative and component-based 3D scene creation.
+
+Ready Player Me
+Website: https://readyplayer.me
+Description: A cross-game avatar platform for builders, creators, and users to create high-quality 3D avatars.
+
+Saly
+Website: https://www.figma.com/community/file/899212065285742915
+Description: A collection of beautiful 3D illustrations for modern design projects, available as a Figma pack.
+
+Shapefest
+Website: https://www.shapefest.com
+Description: A massive library of free 3D shapes for UI design, presentations, and creative projects.
+
+Sketchfab
+Website: https://sketchfab.com
+Description: A premier platform to publish, share, and discover interactive 3D content online.
+
+Spline
+Website: https://spline.design/
+Description: A collaborative 3D design tool for creating and embedding interactive 3D experiences in the browser.
+
+Three.js
+Website: https://threejs.org/
+Description: The standard JavaScript library used to create and display animated 3D graphics in a web browser.
+
+Vectary
+Website: https://www.vectary.com
+Description: A collaborative 3D design and publishing tool for creating and embedding 3D models into websites.
+
+WebGi
+Website: https://webgi.xyz/
+Description: A high-performance 3D framework and viewer optimized for e-commerce and web applications.
+
+Zdog
+Website: https://zzz.dog
+Description: A designer-friendly, round, and flat 3D engine for JavaScript that makes creating 3D illustrations easy.
+
+### AI Design & Development Tools
+
+Anima
+Website: https://www.animaapp.com/
+Description: A platform that converts Figma, Adobe XD, and Sketch designs into high-quality code.
+
+aura.build
+Website: https://aura.build/
+Description: An AI-powered website builder that transforms design concepts into functional sites.
+
+Bezi
+Website: https://www.bezi.com/
+Description: A collaborative 3D design tool for building interactive prototypes and scenes.
+
+Builder.io
+Website: https://www.builder.io/
+Description: A drag-and-drop visual CMS and page builder that integrates with any tech stack.
+
+Dora AI
+Website: https://www.dora.run/
+Description: An AI-driven web design platform for creating stunning 3D and animated websites.
+
+Framer
+Website: https://www.framer.com/
+Description: A professional design and publishing platform for building interactive and high-performance websites.
+
+Galileo AI
+Website: https://www.usegalileo.ai/
+Description: An AI tool that generates editable UI designs from simple text descriptions.
+
+Hydra
+Website: https://hydra.ojack.xyz
+Description: A set of tools for live-coding networked visuals, inspired by analog modular synthesizers.
+
+Locofy
+Website: https://www.locofy.ai/
+Description: A low-code tool that turns designs into production-ready frontend code for web and mobile.
+
+MathArt
+Website: https://mathart.xyz
+Description: A parametric design playground for exploring the intersection of mathematics and visual art.
+
+Matter.js
+Website: https://brm.io/matter-js/
+Description: A 2D rigid body physics engine for the web, designed for simplicity and ease of use in games and interactive apps.
+
+p5.js
+Website: https://p5js.org
+Description: A JavaScript library for creative coding, with a focus on making coding accessible and inclusive for artists and designers.
+
+Paper.js
+Website: https://paperjs.org
+Description: An open-source vector graphics scripting framework that runs on top of the HTML5 Canvas.
+
+Processing
+Website: https://processing.org
+Description: A flexible software sketchbook and a language for learning how to code within the context of the visual arts.
+
+Quest AI
+Website: https://www.quest.ai/
+Description: A platform that automates the conversion of Figma designs into clean, responsive React code.
+
+TeleportHQ
+Website: https://teleporthq.io/
+Description: A low-code platform for building and publishing high-performance websites and applications.
+
+TouchDesigner
+Website: https://derivative.ca
+Description: A node-based visual programming language for real-time interactive multimedia content and generative art.
+
+Two.js
+Website: https://two.js.org
+Description: A two-dimensional drawing API geared towards modern web browsers, supporting SVG, Canvas, and WebGL.
+
+Uizard
+Website: https://uizard.io/
+Description: An AI-powered design tool for rapid wireframing, prototyping, and iterating on UI designs.
+
+v0.dev
+Website: https://v0.dev/
+Description: A generative UI system by Vercel that creates React components from text prompts.
+
+### AI-Powered Development
+
+Bolt.new
+Website: https://bolt.new/
+Description: An AI-powered full-stack web development environment in the browser.
+
+Fastest Growing Category
+Website: https://www.futurepedia.io/
+Description: A comprehensive directory of the fastest-growing AI tools and technologies.
+
+Lovable
+Website: https://lovable.dev/
+Description: An AI-driven platform for building and launching web applications quickly.
+
+Tempo Labs
+Website: https://www.tempolabs.ai/
+Description: An AI platform for generating and refining React components and layouts.
+
+### Accessibility Tools
+
+Accessibility Insights
+Website: https://accessibilityinsights.io/
+Description: A set of tools from Microsoft to help developers find and fix accessibility issues.
+
+Accessibility Scanner (Android)
+Website: https://play.google.com/store/apps/details?id=com.google.android.apps.accessibility.auditor
+Description: An official Google tool for Android that scans your app and provides suggestions for accessibility improvements.
+
+Axe DevTools (browser extension)
+Website: https://www.deque.com/axe/devtools/
+Description: A professional browser extension for automated and manual accessibility testing.
+
+Axe DevTools Mobile
+Website: https://www.deque.com/axe/mobile/
+Description: An automated accessibility testing tool for mobile applications to ensure compliance with WCAG standards.
+
+Contrast
+Website: https://getcontrast.io
+Description: A simple and elegant WCAG color contrast checker for designers to ensure their interfaces are accessible.
+
+Contrast Checker (WebAIM)
+Website: https://webaim.org/resources/contrastchecker/
+Description: A tool for checking color contrast according to WCAG guidelines.
+
+Lighthouse Accessibility Audit
+Website: https://developers.google.com/web/tools/lighthouse#accessibility
+Description: An automated accessibility auditing tool integrated into Google Lighthouse.
+
+Lookback
+Website: https://lookback.com
+Description: A tool for recording and analyzing mobile usability sessions and gathering user feedback.
+
+Pa11y
+Website: https://pa11y.org/
+Description: A collection of free and open-source tools for automated accessibility testing.
+
+Stark
+Website: https://www.getstark.co
+Description: A suite of accessibility tools integrated directly into popular design platforms like Figma and Sketch.
+
+UserTesting
+Website: https://www.usertesting.com
+Description: A platform for conducting remote user research and usability testing on mobile apps and websites.
+
+WAVE
+Website: https://wave.webaim.org/
+Description: A suite of evaluation tools that helps authors make their web content more accessible.
+
+WhoCanUse
+Website: https://www.whocanuse.com/
+Description: A tool that helps designers understand how color contrast affects people with different vision impairments.
+
+### Animation & Motion
+
+AOS
+Website: https://michalsnik.github.io/aos/
+Description: A library for creating scroll-triggered animations in web projects.
+
+Barba.js
+Website: https://barba.js.org/
+Description: A library for creating fluid and smooth transitions between website pages.
+
+GSAP
+Website: https://gsap.com/
+Description: A professional-grade JavaScript animation library for high-performance web animations.
+
+Interactive Experiences
+Website: https://www.active-theory.com/
+Description: A showcase of high-end interactive digital experiences and creative technology.
+
+Jitter provides ready-made animated UI templates and motion assets.
+Website: https://jitter.video/templates/
+Description: Professional animated UI templates and motion assets for modern design projects.
+
+Lenis
+Website: https://lenis.darkroom.engineering/
+Description: A lightweight and smooth scroll library for modern web experiences.
+
+React Spring
+Website: https://react-spring.io/
+Description: A spring-physics based animation library for React applications.
+
+Scroll & Motion
+Website: https://locomotivemtl.github.io/locomotive-scroll/
+Description: A smooth scroll library with support for scroll-triggered animations.
+
+### Animation & Motion Libraries
+
+animejs.com
+Website: https://animejs.com/
+Description: A lightweight JavaScript animation library with a simple, yet powerful API.
+
+AutoAnimate
+Website: https://auto-animate.formkit.com/
+Description: A zero-config, drop-in animation utility for adding smooth transitions to web applications.
+
+DrawSVG
+Website: https://greensock.com/docs/v3/Plugins/DrawSVGPlugin
+Description: A specialized tool for drawing SVG strokes, often used with animation engines like GSAP.
+
+Framer Motion
+Website: https://www.framer.com/motion/
+Description: A production-ready animation and gesture library for React applications.
+
+GSAP (GreenSock)
+Website: https://greensock.com/gsap/
+Description: The industry-standard, ultra-performant JavaScript animation library for the modern web.
+
+Haiku Animator
+Website: https://www.haiku.ai/
+Description: A design-to-code tool for building interactive UI components and animations.
+
+jitter.video
+Website: https://jitter.video/
+Description: A motion design tool for creating professional animations for video and user interfaces.
+
+Keyshape
+Website: https://www.keyshapeapp.com/
+Description: Professional 2D vector animation software for Mac, optimized for web export.
+
+Kute.js
+Website: https://thednp.github.io/kute.js/
+Description: A modern JavaScript animation engine with native support for SVG, CSS, and attributes.
+
+Lazy Line Painter
+Website: https://lazylinepainter.akzidenz.ec/
+Description: A modern SVG path animation library for complex line art and illustrations.
+
+LottieFiles + bodymovin
+Website: https://lottiefiles.com/
+Description: Platform for discovering, testing, and sharing Lottie animations across web and mobile.
+
+LottieFiles Editor
+Website: https://lottiefiles.com/lottie-editor
+Description: An online editor to customize and refine Lottie animations directly in the browser.
+
+Motion One
+Website: https://motion.dev/
+Description: A small, fast, and feature-rich animation library built on the Web Animations API.
+
+Popmotion
+Website: https://popmotion.io/
+Description: A functional, reactive animation library for JavaScript.
+
+Pts.js
+Website: https://ptsjs.org/
+Description: A lightweight library for creative coding, visualization, and interactive design.
+
+Rive
+Website: https://rive.app/
+Description: Real-time interactive design and animation tool for the web and mobile applications.
+
+SVG Artista
+Website: https://svgartista.net/
+Description: A tool to quickly animate SVG strokes and fills using CSS code.
+
+svgator.com
+Website: https://www.svgator.com/
+Description: An online tool to animate SVG graphics without writing code.
+
+Theatre.js
+Website: https://www.theatrejs.com/
+Description: Motion design toolset for the web with a professional visual timeline editor.
+
+Typed.js
+Website: https://mattboldt.com/demos/typed-js/
+Description: A JavaScript library that types out any string with a customizable typewriter effect.
+
+Vanta.js
+Website: https://www.vantajs.com/
+Description: Animated 3D backgrounds for websites that can be implemented with a few lines of code.
+
+Vivus.js
+Website: https://maxwellito.github.io/vivus/
+Description: A JavaScript library that allows you to animate SVGs, giving them a hand-drawn appearance.
+
+### Asset Generation & Publishing
+
+App Icon Generator (appicon.build)
+Website: https://appicon.build
+Description: A drag-and-drop converter for generating app icons for iOS, Android, and macOS.
+
+AppIcon.co
+Website: https://appicon.co
+Description: A simple web tool to generate all required icon sizes for iOS, Android, and watchOS apps.
+
+AppLaunchpad
+Website: https://theapplaunchpad.com
+Description: A comprehensive platform for building App Store and Google Play screenshot templates.
+
+AppStore Screenshot Builder (Previewed)
+Website: https://previewed.app
+Description: A professional tool for creating animated and static screenshots for the App Store and Play Store.
+
+Hotpot
+Website: https://hotpot.ai
+Description: An AI-powered platform for creating app icons, screenshots, and other marketing assets.
+
+MakeAppIcon
+Website: https://makeappicon.com
+Description: A specialized tool to resize and export app icons for all mobile and desktop platforms.
+
+Screenshot.rocks
+Website: https://screenshot.rocks
+Description: A tool for generating beautiful, customizable screenshots for your apps and websites.
+
+### CSS & Layout Tools
+
+CSS Grid Generator
+Website: https://cssgrid-generator.netlify.app/
+Description: A visual tool for generating complex CSS Grid layouts.
+
+CSS Layout Generator (by Taufik Nurrohman)
+Website: https://taufik-nurrohman.js.org/css-layout-generator/
+Description: A utility for generating common web layouts using CSS.
+
+Flexbox Froggy
+Website: https://flexboxfroggy.com/
+Description: An educational game for learning the fundamentals of CSS Flexbox.
+
+Flexbox Playground
+Website: https://flexbox.help/
+Description: An interactive tool for testing and visualizing CSS Flexbox properties.
+
+Layoutit Grid
+Website: https://grid.layoutit.com/
+Description: An interactive builder for creating and experimenting with CSS Grid layouts.
+
+Shape Divider App
+Website: https://www.shapedivider.app/
+Description: A tool for creating custom SVG section dividers for modern web design.
+
+### CSS Libraries & Effects
+
+Animate.css
+Website: https://animate.style
+Description: A cross-browser library of ready-to-use CSS animations for adding motion to your web projects.
+
+CSS Wand
+Website: https://www.csswand.dev
+Description: A gallery of copy-paste CSS animations and effects for buttons, loaders, and more.
+
+CSSFX
+Website: https://cssfx.netlify.app
+Description: A collection of beautiful, click-to-copy CSS effects designed for modern web applications.
+
+Hover.css
+Website: https://ianlunn.github.io/Hover
+Description: A collection of CSS3 powered hover effects to be applied to links, buttons, logos, and more.
+
+Magic Effects
+Website: https://www.minimamente.com/project/magic
+Description: A library of unique and impactful CSS animations to enhance the visual appeal of web elements.
+
+### Color & Gradient Tools
+
+Adobe Color
+Website: https://color.adobe.com
+Description: A professional color wheel and harmony tool to create and explore unique color schemes.
+
+Color Hunt
+Website: https://colorhunt.co
+Description: A free and open platform for color inspiration with thousands of trendy, hand-picked palettes.
+
+Grabient
+Website: https://www.grabient.com
+Description: A beautiful and simple UI for exploring and customizing web gradients for your projects.
+
+Gradient Hunt
+Website: https://gradienthunt.com
+Description: A free and open platform for color gradient inspiration, featuring thousands of trendy gradients.
+
+Huetone
+Website: https://huetone.ardov.me
+Description: An advanced tool for creating accessible and perceptually uniform color systems.
+
+Pigment
+Website: https://pigment.shapefactory.co
+Description: A unique color palette generator that uses lighting and pigment to create beautiful combinations.
+
+Realtime Colors
+Website: https://realtimecolors.com
+Description: A tool that allows you to visualize your color palettes on a real UI layout in real-time.
+
+UI Colors
+Website: https://uicolors.app
+Description: A powerful color palette generator specifically designed for Tailwind CSS projects.
+
+### Design Assets & Community
+
+Craftwork
+Website: https://craftwork.design
+Description: A marketplace offering high-end illustrations, UI kits, and assets for professional designers.
+
+Illustration Kit (by Icons8)
+Website: https://icons8.com/illustrations
+Description: A diverse collection of high-quality illustrations, including the Ouch! and Moose libraries.
+
+Mixkit Art
+Website: https://mixkit.co/free-stock-art
+Description: A collection of high-quality free art, patterns, and illustrations for creative projects.
+
+### Design Education
+
+Advanced
+Website: https://www.frontendmasters.com/
+Description: High-quality video courses for professional web developers.
+
+Beginner Friendly
+Website: https://www.freecodecamp.org/
+Description: A non-profit community that helps people learn to code for free.
+
+### Design Inspiration & Galleries
+
+Admire The Web
+Website: https://www.admiretheweb.com/
+Description: A highly curated selection of inspirational and well-designed websites.
+
+Awwwards
+Website: https://www.awwwards.com
+Description: A prestigious platform that recognizes and promotes the best innovations in professional web design.
+
+Behance
+Website: https://www.behance.net
+Description: Adobe's social media platform for creative professionals to showcase and discover creative portfolios.
+
+BentoGrids
+Website: https://bentogrids.com/
+Description: A collection of design inspiration specifically focused on bento-style layouts.
+
+Best Website Gallery
+Website: https://bestwebsite.gallery/
+Description: A curated gallery of the most beautiful and innovative website designs.
+
+Calltoidea
+Website: https://www.calltoidea.com
+Description: A handy tool for designers providing UI patterns and components across various categories.
+
+Collect UI
+Website: https://collectui.com
+Description: A platform providing daily UI inspiration categorized by specific design challenges and patterns.
+
+CSS Design Awards
+Website: https://www.cssdesignawards.com
+Description: A platform for recognizing and awarding the most creative and innovative websites on the web.
+
+Curated by Cloud Four (explore)
+Website: https://cloudfour.com/curated/
+Description: A collection of web design and development resources curated by the Cloud Four team.
+
+Design Inspiration
+Website: https://www.designspiration.com/
+Description: A high-quality image gallery for designers to find and save inspiration.
+
+Dribbble
+Website: https://dribbble.com
+Description: The leading destination for creative professionals to showcase their work and discover design inspiration.
+
+Godly.website
+Website: https://godly.website
+Description: A curated gallery showcasing the most creatively designed websites on the internet.
+
+Httpster
+Website: https://httpster.net
+Description: An inspiration resource showcasing creative and trendy website designs from around the world.
+
+Land-book
+Website: https://land-book.com/
+Description: A design gallery showcasing the finest landing pages and website examples.
+
+Landingfolio
+Website: https://www.landingfolio.com
+Description: A gallery featuring the best landing page designs, templates, and UI components from across the web.
+
+Lapa.ninja
+Website: https://www.lapa.ninja
+Description: A gallery of high-quality landing page inspiration for designers looking for creative ideas.
+
+Layers
+Website: https://layers.to/
+Description: A platform for sharing and discovering high-quality design work.
+
+MaxiBestOf
+Website: https://maxibestof.one/
+Description: A showcase of top-tier web design and digital experiences.
+
+Minimal Gallery
+Website: https://minimal.gallery/
+Description: A curated collection of clean and minimalist website designs for creative inspiration.
+
+Mobbin
+Website: https://mobbin.com
+Description: A comprehensive library of real-world mobile app screens and user flows for UI/UX research.
+
+Nicelydone
+Website: https://nicelydone.club
+Description: A curated collection of mobile-focused UI kits, landing pages, and product design inspiration.
+
+One Page Love
+Website: https://onepagelove.com
+Description: The ultimate showcase for beautiful one-page websites, templates, and resources.
+
+Pageflows
+Website: https://pageflows.com
+Description: A library of user journey videos and screenshots to help designers understand and build better user flows.
+
+Pttrns
+Website: https://www.pttrns.com
+Description: A curated gallery of mobile design patterns and interface inspiration from real-world apps.
+
+Refero
+Website: https://refero.design
+Description: A design inspiration tool that allows users to search for real-world web and mobile app features.
+
+SaaS Landing Page
+Website: https://saaspages.xyz/
+Description: A curated directory of the best SaaS landing pages and UI components.
+
+SaaS Landing Page Inspiration
+Website: https://saaslandingpage.com/
+Description: A collection of the best SaaS landing page examples for design inspiration.
+
+Saaspo
+Website: https://saaspo.com
+Description: A showcase of the best SaaS landing pages, including many optimized mobile web views.
+
+Screenlane
+Website: https://screenlane.com
+Description: A library of the latest mobile UI design examples and inspiration for designers and developers.
+
+SiteInspire
+Website: https://www.siteinspire.com
+Description: A showcase of the best web and interactive design, curated by style, type, and platform.
+
+UI Garage
+Website: https://uigarage.net
+Description: A daily handpicked gallery of mobile and web UI design patterns and inspiration.
+
+UI Sources
+Website: https://www.uisources.com
+Description: A curated repository of micro-interactions and design patterns from top-performing mobile applications.
+
+### Design Resource Directories
+
+Awesome UI (GitHub)
+Website: https://github.com/vaxiz/awesome-ui
+Description: A curated list of awesome UI frameworks, resources, and libraries for web and mobile development.
+
+Design Resources
+Website: https://designresourc.es
+Description: An all-in-one curated list of the best design resources for designers and developers.
+
+Mobile App Design
+Website: https://www.mobileappdesign.com
+Description: A specialized directory of mobile app design resources categorized by use case and platform.
+
+Speckyboy Design Mag
+Website: https://speckyboy.com
+Description: A design magazine that provides weekly updates on the best resources, tools, and tutorials for designers.
+
+Stackshare
+Website: https://stackshare.io
+Description: A platform that allows you to see the technology stacks used by top companies and discover new tools.
+
+Tweak Library
+Website: https://tweaklibrary.com
+Description: A library of free UI kits, icons, and design assets to speed up your creative workflow.
+
+### Design Resource Hubs
+
+Most Used
+Website: https://www.producthunt.com/
+Description: A platform for discovering the latest and most popular digital products.
+
+UI/UX Design Resources
+Website: https://www.uxtools.co/
+Description: A curated list of tools and resources for UI/UX designers and researchers.
+
+### Design Systems & Style Guides
+
+Ant Design System
+Website: https://ant.design
+Description: An enterprise-level UI design language and React UI library from Alibaba.
+
+Atlassian Design
+Website: https://atlassian.design
+Description: Guidelines and components used to create high-quality, collaborative software experiences at Atlassian.
+
+Audi UI
+Website: https://www.audi.com/ci/en/guides/user-interface/introduction.html
+Description: The official user interface guidelines for Audi, focusing on automotive digital brand identity.
+
+Carbon (IBM)
+Website: https://carbondesignsystem.com
+Description: IBM's open-source design system for products and digital experiences.
+
+Dribbble Resources
+Website: https://dribbble.com/resources
+Description: A curated collection of high-quality mobile UI templates and design assets from the Dribbble community.
+
+Envato Elements
+Website: https://elements.envato.com
+Description: A vast subscription-based library of professional UI kits, mobile templates, and creative assets.
+
+Fluent Design
+Website: https://www.microsoft.com/design/fluent
+Description: Microsoft's design system for creating cross-platform experiences that feel natural on every device.
+
+Human Interface Guidelines (Apple)
+Website: https://developer.apple.com/design/human-interface-guidelines
+Description: Apple's authoritative guide for creating exceptional user experiences on iOS, macOS, and more.
+
+iOS Design Kit (Apple)
+Website: https://developer.apple.com/design/resources/
+Description: Official design resources from Apple, including SF Symbols, templates, and libraries for iOS and iPadOS.
+
+Material Design 3
+Website: https://m3.material.io
+Description: Google's latest evolution of Material Design, offering comprehensive guidelines for modern interfaces.
+
+Material Design Kit
+Website: https://m3.material.io/resources
+Description: The official Figma library for Google's Material 3 design system, featuring comprehensive components and styles.
+
+Nowa
+Website: https://nowa.dev
+Description: A mobile-focused design and development platform that streamlines the transition from Figma to Flutter.
+
+Pixsellz Material X
+Website: https://pixsellz.io
+Description: Premium UI kits for Flutter and React, designed to accelerate the development of high-quality mobile applications.
+
+Polaris (Shopify)
+Website: https://polaris.shopify.com
+Description: Shopify's design system and component library for building consistent commerce experiences.
+
+Reshaped
+Website: https://reshaped.so
+Description: A professionally crafted design system for React, focused on accessibility and developer experience.
+
+Tetrisly
+Website: https://tetrisly.com
+Description: A massive design system for mobile and web, offering a comprehensive library of components for Figma and React.
+
+UI Prep
+Website: https://www.uiprep.com
+Description: Real-world UI kits and design systems built for Figma to help designers work faster and more efficiently.
+
+UpLabs
+Website: https://www.uplabs.com
+Description: A marketplace for designers and developers to find and share high-quality, free mobile UI kits and resources.
+
+### Design Utilities
+
+Blobmaker
+Website: https://www.blobmaker.app
+Description: A simple tool to quickly generate unique, organic SVG shapes for use in designs and websites.
+
+CSS Gradient
+Website: https://cssgradient.io
+Description: A comprehensive tool for creating and discovering beautiful CSS gradients for your web projects.
+
+Fancy Border Radius
+Website: https://9elements.github.io/fancy-border-radius
+Description: A visual tool to generate unique, organic shapes using advanced CSS border-radius values.
+
+Get Waves
+Website: https://getwaves.io
+Description: A tool for generating customizable SVG wave patterns to add visual flair to sections of your website.
+
+Glassmorphism
+Website: https://glassmorphism.com
+Description: A CSS generator for creating the trendy frosted glass effect for modern user interfaces.
+
+Haikei
+Website: https://haikei.app
+Description: A web-based tool to generate unique SVG shapes, backgrounds, and patterns for design projects.
+
+Neumorphism.io
+Website: https://neumorphism.io
+Description: A generator tool that helps designers create soft UI shadows and neumorphic design elements.
+
+### Design-to-Code Handoff
+
+CSS Hat
+Website: https://csshat.com/
+Description: A Sketch plugin that instantly turns design layers into CSS code.
+
+InVision Inspect
+Website: https://www.invisionapp.com/feature/inspect
+Description: A tool for translating designs into specifications and assets, now part of InVision Freehand.
+
+### Device Mockups & Rendering
+
+Angle
+Website: https://angle.sh
+Description: A collection of premium vector device mockups for iPhone and Android, optimized for Figma and Sketch.
+
+AppMockUp
+Website: https://app-mockup.com
+Description: A tool for creating short video app previews and screenshots within professional device frames.
+
+Device Shots
+Website: https://deviceshots.com
+Description: A fast and easy web tool to place your screenshots into high-quality device frames instantly.
+
+ls.graphics
+Website: https://ls.graphics
+Description: A provider of high-quality 3D device mockups and scene creators for professional presentations.
+
+Mockuper
+Website: https://mockuper.net
+Description: A free web-based tool for creating device mockups for various platforms and screen sizes.
+
+Mockuuups Studio
+Website: https://mockuuups.studio
+Description: A drag-and-drop device mockup generator with a vast library of high-quality frames and scenes.
+
+Rotato
+Website: https://www.rotato.app
+Description: A professional tool for creating 3D device mockups and cinematic demo videos for your apps.
+
+### Handoff & Inspection
+
+Avocode (now part of Crello)
+Website: https://avocode.com
+Description: A design handoff and inspection tool that allows developers to export assets and code from design files.
+
+Figma Dev Mode
+Website: https://www.figma.com/dev-mode/
+Description: A dedicated space in Figma for developers to inspect designs and generate code snippets for iOS and Android.
+
+Sympli
+Website: https://sympli.io
+Description: A design-to-code platform that streamlines the handoff process with automated specs and assets.
+
+Zeplin
+Website: https://zeplin.io
+Description: A design handoff tool that provides developers with accurate specs, assets, and code snippets for mobile.
+
+### Icon Libraries
+
+Background Generators
+Website: https://heropatterns.com/
+Description: A collection of repeatable SVG background patterns for web projects.
+
+BGJar
+Website: https://bgjar.com/
+Description: A free SVG background generator for websites and applications.
+
+Boxicons
+Website: https://boxicons.com/
+Description: High-quality, web-friendly icons designed for modern user interfaces.
+
+Designership
+Website: https://www.designership.com/
+Description: A platform offering premium Figma templates and design systems.
+
+Figma Templates
+Website: https://www.figma.com/community/
+Description: A platform for the Figma community to share templates, plugins, and widgets.
+
+Flaticon
+Website: https://www.flaticon.com/
+Description: A massive database of free icons available in various formats and styles.
+
+Font Awesome
+Website: https://fontawesome.com/
+Description: The world's most popular icon set and toolkit for web developers and designers.
+
+Heroicons
+Website: https://heroicons.com/
+Description: Beautifully handcrafted SVG icons created by the makers of Tailwind CSS.
+
+Hugeicons
+Website: https://hugeicons.com/
+Description: An ultra-minimal collection of over 36,000 icons with both free and premium options.
+
+iconsax.io
+Website: https://iconsax.io/
+Description: An extensive collection of over 6,000 customizable icons available in six unique styles.
+
+Ionicons
+Website: https://ionicons.com/
+Description: Premium open-source icons for use in web, iOS, Android, and desktop apps.
+
+Lucide
+Website: https://lucide.dev/
+Description: An open-source icon library derived from Feather, maintained by a vibrant community.
+
+Majesticons
+Website: https://majesticons.com/
+Description: Handcrafted, expressive icons designed for modern and professional interfaces.
+
+Material Icons
+Website: https://fonts.google.com/icons
+Description: Google's library of simple and delightful symbols for common actions and items.
+
+Mesh Gradient
+Website: https://meshgradient.com/
+Description: A tool for creating and generating beautiful mesh gradients.
+
+Phosphor Icons
+Website: https://phosphoricons.com/
+Description: A flexible and consistent icon family designed for interfaces and presentations.
+
+Remix Icon
+Website: https://remixicon.com/
+Description: An open-source neutral style icon system for designers and developers.
+
+SVG Repo
+Website: https://www.svgrepo.com/
+Description: A searchable collection of free SVG vectors and icons for commercial use.
+
+Tabler Icons
+Website: https://tabler-icons.io/
+Description: A set of over 4,800 free, open-source, and pixel-perfect SVG icons.
+
+UI8
+Website: https://ui8.net/
+Description: A marketplace for high-quality UI kits, wireframe kits, and design assets.
+
+### Illustrations & Vector Assets
+
+Absurd Design
+Website: https://absurd.design
+Description: Surrealist and abstract illustrations that add a unique, artistic touch to digital products.
+
+Blush
+Website: https://blush.design
+Description: A platform that allows designers to easily create and customize illustrations from artists around the world.
+
+DrawKit
+Website: https://www.drawkit.com
+Description: A collection of high-quality, hand-drawn vector illustrations and icons for modern interfaces.
+
+Humaaans
+Website: https://www.humaaans.com
+Description: A design library to mix and match illustrations of people to create custom character scenes.
+
+Ira Design
+Website: https://iradesign.io
+Description: An open-source tool to build custom illustrations using a variety of gradient-based components.
+
+ManyPixels
+Website: https://www.manypixels.co/gallery
+Description: A gallery of free vector illustrations suitable for various design and marketing needs.
+
+Open Peeps
+Website: https://www.openpeeps.com
+Description: A hand-drawn illustration library for creating diverse characters and scenes with a modular approach.
+
+Pixeltrue
+Website: https://www.pixeltrue.com
+Description: High-quality design resources and freebies including illustrations, icons, and animations.
+
+Storyset (by Freepik)
+Website: https://storyset.com
+Description: A collection of customizable and animated vector illustrations to enhance web and mobile projects.
+
+Undraw
+Website: https://undraw.co
+Description: A constantly updated library of open-source SVG illustrations that are fully customizable to match your brand colors.
+
+### Mobile App Design
+
+Apple HIG
+Website: https://developer.apple.com/design/
+Description: Official design guidelines and resources from Apple for their platforms.
+
+Mobile Apps
+Website: https://pttrns.com/
+Description: A gallery of mobile user interface patterns for design inspiration.
+
+Mobile UI Kits
+Website: https://www.uistore.design/
+Description: A curated collection of free and premium mobile UI kits and design resources.
+
+### Motion & Animation Design
+
+Cavalry
+Website: https://cavalry.scenegroup.co
+Description: A powerful 2D motion graphics software for procedural animation and generative art.
+
+Fable
+Website: https://fable.app
+Description: A modern motion design platform designed for UI and product teams to create high-quality animations.
+
+Flow
+Website: https://createwithflow.com
+Description: A motion design tool that bridges the gap between design and development by exporting production-ready code.
+
+Motionity
+Website: https://www.motionity.app
+Description: An open-source, web-based motion graphics editor that combines features from After Effects and Canva.
+
+Raster
+Website: https://raster.app
+Description: A modern image editor and asset management tool with integrated animation features.
+
+### No-Code & Visual Builders
+
+Adalo
+Website: https://www.adalo.com
+Description: A drag-and-drop platform for building and publishing native mobile apps without writing code.
+
+AppGyver (SAP Build Apps)
+Website: https://www.appgyver.com
+Description: A professional-grade no-code platform for building sophisticated enterprise and consumer apps.
+
+Bildr
+Website: https://www.bildr.com/
+Description: A highly flexible no-code platform for building complex web applications.
+
+Bravo Studio
+Website: https://www.bravostudio.app
+Description: A tool that allows you to turn your Figma designs into fully functional, native mobile applications.
+
+Bubble
+Website: https://bubble.io/
+Description: A powerful no-code platform for building complex, data-driven web applications.
+
+Carrd
+Website: https://carrd.co/
+Description: A simple, free, and fully responsive platform for building one-page websites.
+
+Dorik
+Website: https://dorik.com/
+Description: A flexible no-code website builder with a wide range of templates and AI capabilities.
+
+Draftbit
+Website: https://draftbit.com/
+Description: A low-code mobile app builder for creating and deploying native apps with React Native.
+
+FlutterFlow
+Website: https://flutterflow.io/
+Description: A visual app builder for developing high-performance native mobile and web apps with Flutter.
+
+Glide
+Website: https://www.glideapps.com/
+Description: A tool for creating custom business apps from spreadsheets and databases without coding.
+
+GoodBarber
+Website: https://www.goodbarber.com
+Description: A specialized mobile app CMS for creating native apps and progressive web apps without coding.
+
+Noodl
+Website: https://www.noodl.net/
+Description: An open-source low-code platform based on React for building custom web applications.
+
+Plasmic
+Website: https://www.plasmic.app/
+Description: A visual builder for creating React components and pages without writing code.
+
+Softr
+Website: https://www.softr.io/
+Description: A platform for building client portals and internal tools from Airtable or Google Sheets.
+
+Thunkable
+Website: https://thunkable.com
+Description: A cross-platform no-code platform that enables anyone to build functional apps for Android and iOS.
+
+Tilda
+Website: https://tilda.cc/
+Description: A block-based website builder for creating beautiful and effective websites easily.
+
+Umso
+Website: https://www.umso.com/
+Description: A fast and easy website builder designed specifically for startups.
+
+Versoly
+Website: https://versoly.com/
+Description: A code-free website builder optimized for creating high-converting SaaS websites.
+
+Webflow
+Website: https://webflow.com/
+Description: A visual web development platform for building professional, responsive websites without writing code.
+
+WeWeb
+Website: https://www.weweb.io/
+Description: A frontend builder that allows users to create powerful web interfaces on top of any backend.
+
+Wix Studio
+Website: https://www.wix.com/studio
+Description: An advanced web creation platform for agencies and professionals to build high-end websites.
+
+### Performance & SEO Checkers
+
+Ahrefs Webmaster Tools
+Website: https://ahrefs.com/webmaster-tools
+Description: A free tool for monitoring website health and SEO performance.
+
+Bundlephobia
+Website: https://bundlephobia.com
+Description: A tool to find the cost of adding an NPM package to your project by analyzing its bundle size.
+
+Can I Use
+Website: https://caniuse.com
+Description: An essential resource for web developers providing up-to-date browser support tables for modern web technologies.
+
+Carbon.now.sh
+Website: https://carbon.now.sh
+Description: A simple tool to create and share beautiful images of your source code snippets.
+
+Devhints
+Website: https://devhints.io
+Description: A collection of concise and useful cheatsheets for various programming languages and tools.
+
+GTmetrix
+Website: https://gtmetrix.com/
+Description: A comprehensive tool for analyzing website speed and performance metrics.
+
+Lighthouse
+Website: https://developer.chrome.com/docs/lighthouse/overview
+Description: An open-source, automated tool for improving the quality of web pages through performance audits.
+
+Lighthouse (in DevTools)
+Website: https://developers.google.com/web/tools/lighthouse
+Description: An open-source, automated tool for improving the quality of web pages.
+
+PageSpeed Insights
+Website: https://pagespeed.web.dev
+Description: Google's official tool to analyze the performance and core web vitals of your website.
+
+Pingdom
+Website: https://tools.pingdom.com/
+Description: A popular tool for website speed testing and uptime monitoring.
+
+Polypane
+Website: https://polypane.app
+Description: A multi-viewport browser for web developers and designers to test responsiveness and accessibility.
+
+Ray.so
+Website: https://ray.so
+Description: A tool to create beautiful, high-resolution screenshots of your code with customizable backgrounds.
+
+Readme.so
+Website: https://readme.so
+Description: An intuitive markdown editor that makes it easy to quickly build high-quality README files for GitHub.
+
+Responsively
+Website: https://responsively.app
+Description: An open-source tool that lets you view your website across multiple device viewports simultaneously.
+
+Screaming Frog SEO Spider
+Website: https://www.screamingfrog.co.uk/seo-spider/
+Description: A powerful desktop website crawler for technical SEO auditing and analysis.
+
+Sitebulb
+Website: https://sitebulb.com/
+Description: A comprehensive desktop website crawler and SEO auditing tool.
+
+Sizzy
+Website: https://sizzy.co
+Description: A browser designed specifically for responsive design and speeding up the web development workflow.
+
+Transform.tools
+Website: https://transform.tools
+Description: A versatile web-based tool for converting between various code formats and data types.
+
+WebPageTest
+Website: https://www.webpagetest.org/
+Description: An advanced performance testing tool providing detailed waterfall charts and diagnostics.
+
+Yellow Lab Tools
+Website: https://yellowlab.tools/
+Description: An online tool for deep analysis of frontend quality and performance.
+
+### Prototyping & Wireframing
+
+Adobe XD
+Website: https://www.adobe.com/products/xd.html
+Description: A comprehensive tool for mobile and web design, wireframing, and high-fidelity prototyping.
+
+Figma
+Website: https://www.figma.com
+Description: The industry-standard collaborative design tool featuring built-in mobile frames and powerful auto-layout capabilities.
+
+Flinto
+Website: https://www.flinto.com
+Description: A comprehensive design tool for Mac that specialized in creating high-quality mobile app transitions and prototypes.
+
+Lunacy
+Website: https://icons8.com/lunacy
+Description: A free graphic design software with built-in assets, AI tools, and comprehensive mobile UI kits.
+
+Origami Studio
+Website: https://origami.design
+Description: A powerful design and prototyping tool created by Facebook for building sophisticated mobile interactions.
+
+Penpot
+Website: https://penpot.app
+Description: An open-source, web-based design and prototyping platform that fosters collaboration between designers and developers.
+
+Play
+Website: https://createwithplay.com
+Description: A native mobile design tool that allows you to create and prototype directly on your phone using real components.
+
+Principle
+Website: https://principleformac.com
+Description: A Mac application for designing animated and interactive user interfaces for mobile and web.
+
+ProtoPie
+Website: https://www.protopie.io
+Description: A high-fidelity prototyping tool that enables complex micro-interactions using device sensors and haptics.
+
+Sketch
+Website: https://www.sketch.com
+Description: A native Mac application for vector-based design, offering extensive templates for mobile and web interfaces.
+
+### Typography & Fonts
+
+Collletttivo
+Website: https://www.collletttivo.it
+Description: An open-source foundry providing a unique collection of high-quality, libre typefaces.
+
+Color Systems
+Website: https://coolors.co/
+Description: A comprehensive suite of tools for creating and managing color palettes.
+
+Fluid Type Scale Calculator
+Website: https://www.fluid-type-scale.com/
+Description: A tool for generating fluid typography scales using CSS clamp().
+
+Fontesk
+Website: https://fontesk.com
+Description: A curated library of high-quality free fonts for various design and commercial projects.
+
+Fontjoy
+Website: https://fontjoy.com
+Description: An AI-powered tool that generates ideal font pairings for web and graphic design.
+
+Fontshare
+Website: https://www.fontshare.com
+Description: A free font service by the Indian Type Foundry, offering high-quality professional typefaces.
+
+Fontsource
+Website: https://fontsource.org
+Description: An open-source project that allows you to self-host Google Fonts via NPM for better performance.
+
+Google Fonts
+Website: https://fonts.google.com
+Description: A vast library of free, open-source web fonts that are easy to integrate into any project.
+
+Grid Lover
+Website: https://www.gridlover.net/
+Description: A tool for establishing vertical rhythm and modular scales in web design.
+
+Modern Font Stacks
+Website: https://modernfontstacks.com
+Description: A collection of system font stacks that provide fast-loading, beautiful typography without external requests.
+
+Type Scale
+Website: https://typescale.com
+Description: A visual calculator for creating consistent and harmonious typographic hierarchies for web designs.
+
+Uncut.wtf
+Website: https://uncut.wtf
+Description: A contemporary library of libre fonts for designers seeking modern and experimental typography.
+
+Utopia
+Website: https://utopia.fyi/
+Description: A design system approach for fluid responsive design without breakpoints.
+
+Velvetyne
+Website: https://velvetyne.fr
+Description: A French type foundry dedicated to designing and distributing free and open-source typefaces.
+
+### UI Component Libraries
+
+Copy-Paste Components
+Website: https://shadcn.com/
+Description: A collection of re-usable components that you can copy and paste into your apps.
+
+MUI
+Website: https://mui.com/
+Description: A comprehensive suite of UI tools to help you ship new features faster.
+
+### UI Component Libraries (React & Next.js)
+
+Aceternity UI
+Website: https://ui.aceternity.com/
+Description: A collection of modern, animated React components for high-impact landing pages.
+
+Chakra UI
+Website: https://chakra-ui.com/
+Description: A simple, modular, and accessible component library providing essential building blocks for React.
+
+Headless UI
+Website: https://headlessui.com/
+Description: Completely unstyled, fully accessible UI components designed to integrate with Tailwind CSS.
+
+Magic UI
+Website: https://magicui.design/
+Description: High-quality, design-focused React components for modern web applications.
+
+Mantine
+Website: https://mantine.dev/
+Description: A fully featured React component library with over 100 components and hooks.
+
+Next.js SaaS Kit
+Website: https://saas-kit.nextjs.org/
+Description: Pre-built page blocks and starters for building SaaS products with Next.js.
+
+NextUI
+Website: https://nextui.org/
+Description: A modern, fast, and beautiful React UI library based on Tailwind CSS.
+
+Radix UI
+Website: https://www.radix-ui.com/
+Description: Unstyled, accessible components for building high-quality design systems and web apps.
+
+shadcn/ui
+Website: https://ui.shadcn.com/
+Description: Beautifully designed components built with Radix UI and Tailwind CSS, ready for copy-pasting.
+
+Tremor
+Website: https://www.tremor.so/
+Description: An open-source React library for building dashboard and analytics interfaces.
+
+### UI Component Libraries (Tailwind CSS)
+
+DaisyUI
+Website: https://daisyui.com/
+Description: A popular, free, and open-source Tailwind CSS component library with semantic classes.
+
+Float UI
+Website: https://floatui.com/
+Description: Modern and accessible UI components and templates built with Tailwind CSS.
+
+Flowbite
+Website: https://flowbite.com/
+Description: An open-source library of UI components built on top of Tailwind CSS utility classes.
+
+HyperUI
+Website: https://www.hyperui.dev/
+Description: Free, open-source Tailwind CSS components for marketing and e-commerce projects.
+
+Meraki UI
+Website: https://merakiui.com/
+Description: Beautiful and customizable Tailwind CSS components for rapid web development.
+
+Preline UI
+Website: https://preline.co/
+Description: A large collection of open-source UI components for Tailwind CSS using vanilla JavaScript.
+
+Ripple UI
+Website: https://ripple-ui.com/
+Description: Modern UI components for Tailwind CSS with a focus on simplicity and accessibility.
+
+Tailbits
+Website: https://tailbits.com/
+Description: Handcrafted UI components and snippets designed for Tailwind CSS.
+
+Tailwind Awesome
+Website: https://www.tailwindawesome.com/
+Description: A curated directory of the best Tailwind CSS templates and UI kits.
+
+Tailwind UI
+Website: https://tailwindui.com/
+Description: Official, professionally designed UI components and templates for Tailwind CSS.
+
+### UI Component Libraries (Vue & Nuxt)
+
+Element Plus
+Website: https://element-plus.org/
+Description: A popular Vue 3 based component library for professional designers and developers.
+
+Naive UI
+Website: https://www.naiveui.com/
+Description: A fast, tree-shakable, and highly customizable Vue 3 component library.
+
+PrimeVue
+Website: https://primevue.org/
+Description: A comprehensive UI component library for Vue.js with a wide range of components.
+
+Quasar
+Website: https://quasar.dev/
+Description: A high-performance Vue.js framework for building websites and apps for all platforms.
+
+Vuetify
+Website: https://vuetifyjs.com/
+Description: A Material Design framework for Vue.js with beautifully handcrafted components.
+
+### UI Resources & Marketplaces
+
+21st.dev
+Website: https://21st.dev/
+Description: A marketplace for professional React components and comprehensive design systems.
+
+Built At Lightspeed
+Website: https://www.builtatlightspeed.com/
+Description: A collection of UI components and templates categorized by tech stack and framework.
+
+CodeStitch
+Website: https://codestitch.app/
+Description: A professional HTML and CSS component library for faster and more efficient web development.
+
+Componentland
+Website: https://componentland.com/
+Description: A directory for discovering UI components across various JavaScript frameworks.
+
+GrayGrids UI Components
+Website: https://graygrids.com/
+Description: A source for premium and free Tailwind CSS components and templates.
+
+SupaNexTail
+Website: https://supanextail.com/
+Description: Landing page blocks and components specifically for Next.js and Tailwind CSS.
+
+Tailwind CSS Components
+Website: https://tailwindcomponents.com/
+Description: A repository of community-contributed components for Tailwind CSS.
+
+Tailwind Toolbox
+Website: https://www.tailwindtoolbox.com/
+Description: Open-source starter templates and components designed for Tailwind CSS projects.
+
+UI Lib Picker
+Website: https://uilibpicker.com/
+Description: A tool for finding the right UI library based on specific framework requirements.
+
+UI Verse
+Website: https://uiverse.io/
+Description: An open-source library of UI elements created and shared by the design community.
+
+### UI/UX Learning Platforms
+
+Awwwards Academy
+Website: https://www.awwwards.com/academy
+Description: Online courses taught by industry leaders in web design, creative coding, and UX.
+
+Coursera / Udemy / Domestika
+Website: https://www.coursera.org
+Description: Major online learning platforms offering a wide range of design and development courses.
+
+DesignCode
+Website: https://designcode.io
+Description: A learning platform focused on modern UI/UX design, SwiftUI, and frontend development.
+
+Egghead
+Website: https://egghead.io
+Description: A platform providing concise, high-quality video lessons for developers and designers.
+
+Frontend Masters
+Website: https://frontendmasters.com
+Description: Deep-dive training for frontend developers, covering everything from core JavaScript to advanced UI.
+
+Interaction Design Foundation (IxDF)
+Website: https://www.interaction-design.org
+Description: A premier educational resource providing industry-recognized UX design courses and certifications.
+
+Laws of UX
+Website: https://lawsofux.com
+Description: A collection of psychology principles that designers can use to build more intuitive user interfaces.
+
+Learn UI Design
+Website: https://www.learnui.design
+Description: Erik Kennedy's comprehensive online course for mastering professional UI design.
+
+Refactoring UI
+Website: https://refactoringui.com
+Description: A practical guide and resource for developers to learn how to design beautiful user interfaces.
+
+UI/UX Open (by Canva)
+Website: https://www.canva.com/designschool
+Description: A free resource provided by Canva offering guides and tutorials on design fundamentals.
+
+UX Design Institute
+Website: https://www.uxdesigninstitute.com
+Description: A globally recognized and university-accredited online training provider for UX professionals.
+
+Uxcel
+Website: https://uxcel.com
+Description: An interactive platform for learning UX design through gamified lessons and skill assessments.
+
+### UX Research & Testing
+
+Maze
+Website: https://maze.co/
+Description: A continuous discovery platform for user testing and product research.
+
+Useberry
+Website: https://www.useberry.com/
+Description: A tool for user testing designs and prototypes to gather actionable insights.
+
+UXCam
+Website: https://uxcam.com/
+Description: A mobile app analytics platform for understanding user behavior through session replays.
+
+### Web UI Frameworks & Kits
+
+Creative Tim
+Website: https://www.creative-tim.com
+Description: A provider of high-quality UI kits and templates for Bootstrap, Tailwind CSS, React, and more.
+
+Cruip
+Website: https://cruip.com
+Description: A library of beautifully designed, fully responsive landing page templates built with Tailwind CSS.
+
+HTML5 UP
+Website: https://html5up.net
+Description: A collection of free, fully responsive HTML5 and CSS3 templates with a focus on clean design.
+
+Landing Page Hot
+Website: https://landingpage.hot
+Description: A repository of free, high-quality landing page templates for various industries and use cases.
+
+Templatemo
+Website: https://templatemo.com
+Description: A provider of free CSS templates and website layouts for personal and commercial projects.
+
+ThemeSelection (by Pixinvent)
+Website: https://themeselection.com
+Description: A collection of premium admin dashboards, UI kits, and landing page templates for developers.
+
+### Website Builders & CMS
+
+Brizy
+Website: https://www.brizy.io
+Description: An intuitive and powerful website builder for WordPress and cloud, designed for speed and ease of use.
+
+Divi
+Website: https://www.elegantthemes.com/gallery/divi/
+Description: A versatile WordPress theme and visual page builder for creating sophisticated websites.
+
+Editor X
+Website: https://www.editorx.com
+Description: A professional web design platform with an advanced CSS grid builder and responsive design tools.
+
+Elementor
+Website: https://elementor.com
+Description: The most popular page builder for WordPress, enabling professional web design with a visual interface.
+
+Oxygen
+Website: https://oxygenbuilder.com
+Description: A visual site builder for WordPress that prioritizes clean code and performance.
+
+Pinegrow
+Website: https://pinegrow.com
+Description: A desktop web editor that allows for professional, multi-page website design and development.
+
+### Wireframing & User Flows
+
+Balsamiq
+Website: https://balsamiq.com
+Description: A low-fidelity wireframing tool that mimics the experience of sketching on a whiteboard.
+
+FlowMapp
+Website: https://www.flowmapp.com
+Description: A professional tool for creating sitemaps, user flows, and wireframes for web and mobile app design.
+
+MockFlow
+Website: https://mockflow.com
+Description: A comprehensive wireframing and product design tool for planning websites and mobile apps.
+
+Moqups
+Website: https://moqups.com
+Description: A web-based platform for creating wireframes, mockups, and prototypes with dedicated mobile templates.
+
+Octopus.do
+Website: https://octopus.do
+Description: A lightning-fast visual sitemap and wireframe generator for website and app planning.
+
+Overflow
+Website: https://overflow.io
+Description: A tool for creating interactive user flow diagrams that help visualize mobile app journeys and experiences.
+
+Relume
+Website: https://www.relume.io
+Description: An AI-powered tool for site mapping, wireframing, and accessing a library of Webflow components.
+
+Slickplan
+Website: https://slickplan.com
+Description: A comprehensive website planning suite for creating sitemaps, user flows, and content plans.
+
+Visily
+Website: https://www.visily.ai
+Description: An AI-powered wireframing tool that helps teams create professional designs from sketches and screenshots.
+
+Wireframe.cc
+Website: https://wireframe.cc
+Description: A minimal, distraction-free web-based wireframing tool for quick mobile and web layouts.
+
+Wirify
+Website: https://www.wirify.com
+Description: A bookmarklet that lets you turn any live web page into a wireframe with a single click.
