@@ -19,13 +19,45 @@
 </p>
 
 <p align="center">
+  7 applications · 3 shared packages · 9 specialist agents · 495 curated resources · 38 tests
+</p>
+
+<p align="center">
   <a href="#quick-start">Quick start</a> ·
-  <a href="#interfaces">Interfaces</a> ·
+  <a href="#features">Features</a> ·
+  <a href="#search-and-browse">Search</a> ·
   <a href="#cli">CLI</a> ·
   <a href="#mcp-server">MCP</a> ·
   <a href="#architecture">Architecture</a> ·
+  <a href="#faq">FAQ</a> ·
   <a href="#documentation">Docs</a>
 </p>
+
+<details>
+<summary><strong>Contents</strong></summary>
+
+- [Why UI Architect AI](#why-ui-architect-ai)
+- [Screenshots](#screenshots)
+- [Features](#features)
+- [How it works](#how-it-works)
+- [Quick start](#quick-start)
+- [Interfaces](#interfaces)
+- [Search and browse](#search-and-browse)
+- [CLI](#cli)
+- [MCP server](#mcp-server)
+- [Web dashboard](#web-dashboard)
+- [VS Code extension](#vs-code-extension)
+- [Architecture](#architecture)
+- [Recommendation engine](#recommendation-engine)
+- [Resource data](#resource-data)
+- [Testing](#testing)
+- [FAQ](#faq)
+- [Contributing](#contributing)
+- [Documentation](#documentation)
+- [Security](#security)
+- [License](#license)
+
+</details>
 
 ---
 
@@ -34,15 +66,79 @@
 - **Explainable recommendations** — every result includes a score breakdown, confidence, and human-readable reasons.
 - **Nine specialist agents** — components, animation, typography, color, icons, mobile UI, inspiration, trends, and broad research, merged by an orchestrator.
 - **Four interfaces** — CLI, MCP server for AI coding agents, Next.js dashboard, and a VS Code extension.
+- **Search that fits the workflow** — full-text resource search, category filters, and per-category tools.
 - **Curated data** — 495 deduplicated resources with a canonical taxonomy; new additions are HTTP-verified before merge.
 - **Deterministic** — the same prompt against the same knowledge base produces the same ranking.
 - **Optional database** — runs from JSON out of the box; Prisma/PostgreSQL is available when you need it.
+
+| Metric | Value |
+| --- | --- |
+| Applications | 7 |
+| Shared packages | 3 |
+| Specialist agents | 9 |
+| Curated resources | 495 |
+| HTTP-verified additions | 120 |
+| Canonical categories | 30 (28 covered) |
+| Tests | 38 |
+
+---
+
+## Screenshots
+
+### Dashboard
 
 <div align="center">
   <img src="photos/overview/overview-1.png" width="32%" alt="Dashboard overview" />
   <img src="photos/overview/overview-2.png" width="32%" alt="Recommendation results" />
   <img src="photos/overview/overview-3.png" width="32%" alt="Resource browsing" />
 </div>
+
+### Terminal CLI
+
+<table width="100%">
+  <tr>
+    <td width="33%"><img src="photos/cli/cli-1.png" width="100%" alt="CLI recommendation output"></td>
+    <td width="33%"><img src="photos/cli/cli-2.png" width="100%" alt="CLI category output"></td>
+    <td width="33%"><img src="photos/cli/cli-3.png" width="100%" alt="CLI search output"></td>
+  </tr>
+</table>
+
+### MCP in Cursor
+
+<table width="100%">
+  <tr>
+    <td width="33%"><img src="photos/mcp/mcp-1.png" width="100%" alt="MCP tool call"></td>
+    <td width="33%"><img src="photos/mcp/mcp-2.png" width="100%" alt="MCP recommendation response"></td>
+    <td width="33%"><img src="photos/mcp/mcp-3.png" width="100%" alt="MCP component search"></td>
+  </tr>
+</table>
+
+---
+
+## Features
+
+| Area | What you get |
+| --- | --- |
+| **Recommendation engine** | Weighted intent, quality, popularity, and accessibility scoring with confidence, reasons, and per-component breakdowns. |
+| **Specialist agents** | Nine domain agents plus a `DesignArchitectAgent` orchestrator that routes categories and deduplicates merged results. |
+| **MCP server** | Four validated tools over Stdio JSON-RPC 2.0 for Claude Code, Cursor, Gemini CLI, Roo Code, and Cline. |
+| **CLI** | `recommend`, `search`, `find`, `resources`, `prompt`, and `analyze` with text or `--json` output. |
+| **Dashboard** | Next.js 16 interface for prompt-driven recommendations and browsing resources by category. |
+| **Search** | Full-text matching across name, description, and category, with category filters and limits. |
+| **VS Code extension** | Sidebar webview and command-palette recommendations with sandboxed webviews and CSP. |
+| **Research agent** | Discovery scans with URL/name deduplication and four Markdown reports. |
+| **Auto discovery** | Daily, weekly, and monthly cron maintenance with link-health checks. |
+| **Design review** | Provider-backed visual review; returns an explicit `unavailable` state instead of fabricated scores. |
+| **Data tooling** | Lint, inventory, link health, and merge scripts backed by a canonical taxonomy. |
+| **Developer levels** | Beginner, intermediate, and advanced ranking adjustments. |
+
+---
+
+## How it works
+
+1. **Describe the design** — send a prompt from the CLI, dashboard, or an AI coding agent through MCP.
+2. **Rank the knowledge base** — nine agents score every relevant resource and add domain bonuses.
+3. **Get an explainable stack** — results are routed into components, libraries, animations, icons, typography, colors, mobile UI, and inspiration, with reasons for each pick.
 
 ---
 
@@ -89,6 +185,32 @@ npx prisma studio
 | **Research agent** | `npm run dev --workspace=@ui-architect/research-agent` | Discovering and reporting new resources |
 | **Auto discovery** | `npx tsx apps/auto-discovery/src/index.ts start` | Scheduled scans and link health |
 | **Design review** | `npm run dev --workspace=@ui-architect/design-review-ai` | Accessibility checklist and provider-backed review |
+
+---
+
+## Search and browse
+
+Search is available everywhere the engine runs:
+
+| Surface | How to search |
+| --- | --- |
+| CLI | `uia search "glassmorphism"` or `uia resources "dashboard" --category "UI Components"` |
+| Dashboard | `/search`, `/components`, `/animations`, `/typography`, `/colors`, `/inspiration` |
+| MCP | `find_components` with `{ "query": "data table" }` |
+| Library | `getResources(query)` and `getCategories()` server actions |
+
+```bash
+# Full-text search across every category
+npx tsx apps/cli/src/index.ts search "glassmorphism UI kit"
+
+# Filter the knowledge base by category and limit results
+npx tsx apps/cli/src/index.ts resources "dashboard" --category "UI Components" --limit 10
+
+# Machine-readable output for scripts
+npx tsx apps/cli/src/index.ts resources "charts" --json
+```
+
+Search matches the resource name, description, and category. The dashboard adds loading, empty, and error states, and the CLI reports when nothing matches.
 
 ---
 
@@ -148,6 +270,33 @@ npx tsx apps/mcp-server/src/test-client.ts
 ```
 
 See the [MCP guide](docs/guides/mcp.md) and [tool specification](docs/guides/tools.md).
+
+---
+
+## Web dashboard
+
+```bash
+npm run dev --workspace=dashboard
+```
+
+Open `http://localhost:3000`.
+
+- Prompt-driven recommendations with a responsive card grid
+- Search and category pages: `/search`, `/components`, `/animations`, `/typography`, `/colors`, `/inspiration`
+- Prompt generator at `/prompt`
+- Dark mode, sidebar navigation, and accessible loading/empty/error states
+- Server actions backed by the same recommendation engine
+
+---
+
+## VS Code extension
+
+```bash
+cd apps/vscode-extension
+npm run watch
+```
+
+Open VS Code → **Run Extension** → use the `UI Architect` sidebar or run `UI Architect: Recommend` from the command palette.
 
 ---
 
@@ -217,6 +366,8 @@ ui-architect-ai/
 | Scheduling | node-cron |
 | Testing | Vitest |
 
+See [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) for the full system design.
+
 ---
 
 ## Recommendation engine
@@ -254,7 +405,7 @@ npm run resources:health      # Link health (use -- --limit 50 for a sample)
 npm run resources:merge       # Dry-run merging curated additions
 ```
 
-New entries are HTTP-verified before merge and keep `verifiedAt` / `verification` metadata.
+New entries keep `verifiedAt` / `verification` metadata. See the [inventory report](reports/resource-inventory.md).
 
 ---
 
@@ -266,6 +417,52 @@ npm run typecheck                           # TypeScript across every workspace
 npm run lint                                # ESLint where configured
 npx tsx apps/mcp-server/src/test-client.ts  # MCP handshake and validation
 ```
+
+---
+
+## FAQ
+
+<details>
+<summary><strong>Do I need PostgreSQL?</strong></summary>
+
+No. The runtime reads `data/knowledge-base.json`. Prisma/PostgreSQL is optional and only needed if you want the relational schema or seed data.
+</details>
+
+<details>
+<summary><strong>How are resources verified?</strong></summary>
+
+New additions are checked over HTTP before merge and store `verifiedAt` and `verification` metadata. `npm run resources:health` can re-check links at any time.
+</details>
+
+<details>
+<summary><strong>Can it analyze screenshots or URLs?</strong></summary>
+
+Only with a registered `VisionProvider`. Without one, `analyze_design` returns an explicit `unavailable` result with a null score set and an accessibility checklist. It never fabricates visual scores.
+</details>
+
+<details>
+<summary><strong>How do I add a resource?</strong></summary>
+
+Add it to `data/curated-additions.json`, run `npm run resources:merge`, then `npm run resources:lint` and `npm test`.
+</details>
+
+<details>
+<summary><strong>Is it free to use?</strong></summary>
+
+Yes. The project is MIT licensed.
+</details>
+
+---
+
+## Contributing
+
+1. Fork the repository and create a feature branch.
+2. Run `npm install` and `npm run build`.
+3. Make the change and add tests where behavior changes.
+4. Run `npm test`, `npm run typecheck`, and `npm run resources:lint`.
+5. Open a pull request using the repository template.
+
+Issues and feature requests are welcome. For security reports, follow the [security policy](docs/REFERENCE.md#security).
 
 ---
 
@@ -282,6 +479,7 @@ npx tsx apps/mcp-server/src/test-client.ts  # MCP handshake and validation
 | [Database design](docs/architecture/database-design.md) | Normalization and schema decisions |
 | [Network map](docs/NETWORK_MAP.md) | Component relationships |
 | [Completed phases](docs/COMPLETED_PHASES.md) | Delivery history |
+| [Resource inventory](reports/resource-inventory.md) | Category coverage report |
 
 ---
 
