@@ -1,29 +1,51 @@
-# Testing Specification: MCP Validation
+# Testing Guide
 
-This document outlines the testing strategies, validation scripts, and error recovery test coverage for the **UI Architect AI** MCP server.
-
----
-
-## 1. Automated Integration Verification
-
-We verify the MCP connection protocol using a dedicated mock client script `apps/mcp-server/src/test-client.ts`. It executes the following checks:
-
-1.  **Handshake Validation:** Establishes standard I/O pipes and executes the initialization negotiation.
-2.  **Tool Listing Registration:** Queries `ListToolsRequestSchema` to verify all 7 tools are listed.
-3.  **Invalid Schema Handling:** Asserts that invoking `recommend_design` with empty or missing prompt params triggers a structured error message (`isError: true`).
-4.  **Data Schema Assertion:** Validates that the payload structure returned by `recommend_design` contains exactly the expected properties.
+This document covers the automated test suites, MCP validation, and resource data checks for **UI Architect AI**.
 
 ---
 
-## 2. Manual CLI Verification
-
-To test the server manually in standard I/O mode, you can pipe JSON-RPC requests directly to stdin:
+## 1. Automated tests
 
 ```bash
-# Execute recommend_design manually
+npm test                                    # Vitest: 6 files, 38 tests
+npm run typecheck                           # TypeScript across every workspace
+npm run resources:lint                      # Resource schema, URL, duplicate, taxonomy checks
+```
+
+The root Vitest suite covers:
+
+- Recommendation scoring, confidence, reasons, and determinism
+- Orchestrator routing and category deduplication
+- MCP tool input validation
+- Design-review `unavailable` behavior and provider registration
+- Research agent output
+- Resource data integrity and taxonomy mapping
+
+---
+
+## 2. MCP integration verification
+
+`apps/mcp-server/src/test-client.ts` starts the server over stdio and checks:
+
+1. **Handshake validation:** initialization negotiation over standard I/O.
+2. **Tool listing:** all four tools are registered (`recommend_design`, `analyze_design`, `find_components`, `get_latest_audit`).
+3. **Invalid input handling:** missing or empty arguments return a structured error (`isError: true`).
+4. **Payload shape:** `recommend_design` returns the expected recommendation buckets.
+
+```bash
+npx tsx apps/mcp-server/src/test-client.ts
+```
+
+---
+
+## 3. Manual JSON-RPC check
+
+```bash
 node apps/mcp-server/dist/index.js
 ```
-Then paste the following JSON payload into the terminal:
+
+Then paste:
+
 ```json
 {
   "jsonrpc": "2.0",
@@ -31,10 +53,22 @@ Then paste the following JSON payload into the terminal:
   "params": {
     "name": "recommend_design",
     "arguments": {
-      "prompt": "Create premium SaaS dashboard"
+      "prompt": "Create a premium SaaS dashboard"
     }
   },
   "id": 1
 }
 ```
-You should see a formatted response printed to stdout containing the recommended components, animations, typography, icons, and colors.
+
+You should receive a response containing components, animations, typography, icons, and colors.
+
+---
+
+## 4. Resource link health
+
+```bash
+npm run resources:health                    # All resources
+npm run resources:health -- --limit 50      # Sample
+```
+
+The health check uses concurrent HTTP requests, follows redirects, and writes `reports/resource-health.md`.
