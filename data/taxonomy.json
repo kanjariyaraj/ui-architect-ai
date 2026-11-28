@@ -1,0 +1,204 @@
+{
+  "version": 1,
+  "description": "Canonical resource taxonomy for UI Architect AI. Maps the historical free-form categories onto a stable set of buckets used for search, filtering, and recommendation routing.",
+  "canonicalCategories": [
+    {
+      "name": "UI Components",
+      "description": "Component libraries, UI kits, and frameworks across React, Vue, Svelte, Angular, Solid, and vanilla stacks.",
+      "aliases": [
+        "UI Component Libraries",
+        "UI Component Libraries (React & Next.js)",
+        "UI Component Libraries (Tailwind CSS)",
+        "UI Component Libraries (Vue & Nuxt)",
+        "Web UI Frameworks & Kits"
+      ],
+      "patterns": ["component", "ui kit", "web ui framework"]
+    },
+    {
+      "name": "Design Systems",
+      "description": "Public design systems, style guides, tokens, and component guidelines.",
+      "aliases": ["Design Systems & Style Guides"],
+      "patterns": ["design system", "style guide"]
+    },
+    {
+      "name": "Templates & Starters",
+      "description": "Application templates, boilerplates, and starter kits.",
+      "aliases": [],
+      "patterns": ["template", "starter", "boilerplate"]
+    },
+    {
+      "name": "Inspiration & UX Research",
+      "description": "Interface galleries, UX case studies, usability research, and interaction references.",
+      "aliases": [
+        "Design Inspiration & Galleries",
+        "UX Research & Testing"
+      ],
+      "patterns": ["inspiration", "galler", "ux research", "usability", "case study"]
+    },
+    {
+      "name": "Icons",
+      "description": "SVG icon sets, icon fonts, and icon tooling.",
+      "aliases": ["Icon Libraries"],
+      "patterns": ["icon"]
+    },
+    {
+      "name": "Typography",
+      "description": "Fonts, variable fonts, type scales, and typography tooling.",
+      "aliases": ["Typography & Fonts"],
+      "patterns": ["typograph", "font", "typeface"]
+    },
+    {
+      "name": "Color & Theming",
+      "description": "Palette generators, contrast tools, theming, and design tokens for color.",
+      "aliases": ["Color & Gradient Tools"],
+      "patterns": ["color", "gradient", "palette", "theme"]
+    },
+    {
+      "name": "Animation & Motion",
+      "description": "CSS/JS animation libraries, motion design, and micro-interaction tooling.",
+      "aliases": [
+        "Animation & Motion",
+        "Animation & Motion Libraries",
+        "Motion & Animation Design"
+      ],
+      "patterns": ["animation", "motion"]
+    },
+    {
+      "name": "Accessibility",
+      "description": "WCAG guidance, auditing tools, ARIA references, and inclusive design resources.",
+      "aliases": ["Accessibility Tools"],
+      "patterns": ["accessib", "a11y", "wcag", "aria"]
+    },
+    {
+      "name": "Responsive & Layout",
+      "description": "Responsive patterns, grid systems, container queries, and device testing.",
+      "aliases": [],
+      "patterns": ["responsive", "layout", "grid", "container quer"]
+    },
+    {
+      "name": "CSS & Styling",
+      "description": "CSS frameworks, methodologies, preprocessors, and styling tooling.",
+      "aliases": ["CSS & Layout Tools", "CSS Libraries & Effects"],
+      "patterns": ["css", "styling", "postcss", "sass"]
+    },
+    {
+      "name": "Developer Tools",
+      "description": "Build tools, bundlers, debuggers, and front-end productivity tools.",
+      "aliases": [],
+      "patterns": ["developer tool", "build tool", "bundler", "debug"]
+    },
+    {
+      "name": "AI Design & Development",
+      "description": "AI UI generation, design assistants, and AI-assisted development tools.",
+      "aliases": ["AI Design & Development Tools", "AI-Powered Development"],
+      "patterns": ["ai design", "ai-powered", "ai tool", "generative"]
+    },
+    {
+      "name": "3D & WebGL",
+      "description": "Three.js, WebGL/WebGPU, and interactive 3D interface resources.",
+      "aliases": ["3D & WebGL Resources"],
+      "patterns": ["3d", "webgl", "webgpu", "three"]
+    },
+    {
+      "name": "Figma & Design Tools",
+      "description": "Figma plugins, design-to-code, prototyping, and collaboration tools.",
+      "aliases": [],
+      "patterns": ["figma", "design tool", "prototyp", "sketch"]
+    },
+    {
+      "name": "Testing & Visual Quality",
+      "description": "Visual regression, component testing, browser automation, and accessibility testing.",
+      "aliases": [],
+      "patterns": ["testing", "visual regression", "playwright", "screenshot"]
+    },
+    {
+      "name": "Web Performance",
+      "description": "Core Web Vitals, performance monitoring, image optimization, and bundle analysis.",
+      "aliases": ["Performance & SEO Checkers"],
+      "patterns": ["performance", "seo", "web vitals", "bundle"]
+    },
+    {
+      "name": "UX Patterns",
+      "description": "Reusable interaction and UX patterns such as forms, navigation, empty states, and onboarding.",
+      "aliases": [],
+      "patterns": ["ux pattern", "interaction pattern"]
+    },
+    {
+      "name": "Data Visualization",
+      "description": "Charting, graphing, and accessible data visualization libraries.",
+      "aliases": [],
+      "patterns": ["chart", "data visualization", "dataviz", "graph"]
+    },
+    {
+      "name": "Web Platform & Standards",
+      "description": "HTML/CSS/JS standards, browser APIs, web components, and platform documentation.",
+      "aliases": [],
+      "patterns": ["web platform", "standards", "web component", "browser api"]
+    },
+    {
+      "name": "Learning & Documentation",
+      "description": "Official docs, tutorials, guides, and educational material.",
+      "aliases": ["UI/UX Learning Platforms", "Design Education"],
+      "patterns": ["learning", "education", "documentation", "tutorial"]
+    },
+    {
+      "name": "Resources & Marketplaces",
+      "description": "Curated directories, marketplaces, communities, and asset hubs.",
+      "aliases": [
+        "UI Resources & Marketplaces",
+        "Design Resource Directories",
+        "Design Assets & Community",
+        "Design Resource Hubs"
+      ],
+      "patterns": ["marketplace", "directory", "resource hub", "community"]
+    },
+    {
+      "name": "No-Code & Visual Builders",
+      "description": "Visual site builders and no-code application platforms.",
+      "aliases": ["No-Code & Visual Builders"],
+      "patterns": ["no-code", "visual builder"]
+    },
+    {
+      "name": "Website Builders & CMS",
+      "description": "Website builders, headless CMS, and content platforms.",
+      "aliases": ["Website Builders & CMS"],
+      "patterns": ["website builder", "cms", "content management"]
+    },
+    {
+      "name": "Prototyping & Wireframing",
+      "description": "Wireframing, user-flow, and prototyping tools.",
+      "aliases": ["Prototyping & Wireframing", "Wireframing & User Flows"],
+      "patterns": ["wirefram", "user flow", "prototyping"]
+    },
+    {
+      "name": "Device Mockups",
+      "description": "Device mockups and rendering tools for presenting interfaces.",
+      "aliases": ["Device Mockups & Rendering"],
+      "patterns": ["mockup", "device render"]
+    },
+    {
+      "name": "Design Utilities",
+      "description": "Small utilities that support design and development workflows.",
+      "aliases": ["Design Utilities"],
+      "patterns": ["design util"]
+    },
+    {
+      "name": "Illustrations & Assets",
+      "description": "Illustrations, vector assets, and asset generation tools.",
+      "aliases": ["Illustrations & Vector Assets", "Asset Generation & Publishing"],
+      "patterns": ["illustration", "vector", "asset"]
+    },
+    {
+      "name": "Handoff & Inspection",
+      "description": "Design-to-code handoff, inspection, and specification tools.",
+      "aliases": ["Handoff & Inspection", "Design-to-Code Handoff"],
+      "patterns": ["handoff", "inspection", "design-to-code"]
+    },
+    {
+      "name": "Mobile UI",
+      "description": "Mobile UI kits, platform guidelines, and mobile patterns.",
+      "aliases": ["Mobile App Design"],
+      "patterns": ["mobile", "ios", "android", "react native", "flutter"]
+    }
+  ]
+}
