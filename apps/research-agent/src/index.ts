@@ -113,20 +113,20 @@ export class ResearchAgent {
 
   private generateReports() {
     // 1. research-report.md
-    const researchReport = `# Research Report\\n\\n## Summary\\n- Existing Resources: ${this.existingResources.length}\\n- Internet Discoveries: ${this.internetDiscoveries.length}\\n- New Resources Added: ${this.newResources.length}\\n- Duplicates Ignored: ${this.duplicates.length}\\n`;
+    const researchReport = `# Research Report\n\n## Summary\n- Existing Resources: ${this.existingResources.length}\n- Internet Discoveries: ${this.internetDiscoveries.length}\n- New Resources Added: ${this.newResources.length}\n- Duplicates Ignored: ${this.duplicates.length}\n`;
     fs.writeFileSync(path.join(this.outputDir, 'research-report.md'), researchReport);
 
     // 2. new-resources.md
-    let newResMd = `# New Resources\\n\\n`;
+    let newResMd = `# New Resources\n\n`;
     this.newResources.forEach(r => {
-      newResMd += `### ${r.name}\\n- **URL:** ${r.website}\\n- **Category:** ${r.category}\\n- **Description:** ${r.description}\\n\\n`;
+      newResMd += `### ${r.name}\n- **URL:** ${r.website}\n- **Category:** ${r.category}\n- **Description:** ${r.description}\n\n`;
     });
     fs.writeFileSync(path.join(this.outputDir, 'new-resources.md'), newResMd);
 
     // 3. duplicate-report.md
-    let dupMd = `# Duplicate Report\\n\\n`;
+    let dupMd = `# Duplicate Report\n\n`;
     this.duplicates.forEach(d => {
-      dupMd += `### ${d.resource.name}\\n- **Reason:** ${d.reason}\\n- **URL:** ${d.resource.website}\\n\\n`;
+      dupMd += `### ${d.resource.name}\n- **Reason:** ${d.reason}\n- **URL:** ${d.resource.website}\n\n`;
     });
     fs.writeFileSync(path.join(this.outputDir, 'duplicate-report.md'), dupMd);
 
@@ -137,17 +137,17 @@ export class ResearchAgent {
       categoryCount[r.category] = (categoryCount[r.category] || 0) + 1;
     });
 
-    let gapMd = `# Gap Analysis\\n\\n## Category Coverage\\n`;
+    let gapMd = `# Gap Analysis\n\n## Category Coverage\n`;
     Object.entries(categoryCount).forEach(([cat, count]) => {
-      gapMd += `- **${cat}:** ${count} resources\\n`;
+      gapMd += `- **${cat}:** ${count} resources\n`;
     });
     
-    gapMd += `\\n## Missing Areas\\n`;
+    gapMd += `\n## Missing Areas\n`;
     const requiredCategories = ['Mobile UI', 'AI Design', '3D & WebGL', 'Animation'];
     requiredCategories.forEach(req => {
       const found = Object.keys(categoryCount).some(k => k.includes(req));
       if (!found) {
-        gapMd += `- ⚠️ **${req}** is underrepresented.\\n`;
+        gapMd += `- ⚠️ **${req}** is underrepresented.\n`;
       }
     });
 
@@ -157,7 +157,7 @@ export class ResearchAgent {
 }
 
 // If run directly
-if (require.main === module) {
+if (typeof require !== 'undefined' && require.main === module) {
   const rootDir = path.resolve(__dirname, '../../..');
   const dbPath = path.join(rootDir, 'data/knowledge-base.json');
   const finalDesignPath = path.join(rootDir, 'docs/finaldesign.txt');

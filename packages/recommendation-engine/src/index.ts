@@ -35,6 +35,7 @@ export class RecommendationEngine {
   }
 }
 export { Resource, RecommendationStack };
+export * from './scoring';
 export * from './agents/DesignArchitectAgent';
 export * from './agents';
 

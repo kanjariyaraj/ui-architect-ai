@@ -2,7 +2,7 @@
 
 import { useState } from 'react';
 import { getRecommendations } from '@/actions/recommend';
-import type { RecommendationStack } from '@ui-architect/core';
+import type { RecommendationStack, RecommendationResult } from '@ui-architect/core';
 import { Sparkles, ArrowRight, Layers, Palette, Zap, Code, Type } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
 
@@ -10,19 +10,33 @@ export default function Home() {
   const [prompt, setPrompt] = useState('');
   const [loading, setLoading] = useState(false);
   const [results, setResults] = useState<RecommendationStack | null>(null);
+  const [error, setError] = useState<string | null>(null);
+  const [copied, setCopied] = useState(false);
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     if (!prompt.trim()) return;
-    
+
     setLoading(true);
+    setError(null);
+    setCopied(false);
     try {
       const res = await getRecommendations(prompt);
       setResults(res);
     } catch (err) {
-      console.error(err);
+      setError(err instanceof Error ? err.message : 'Failed to generate recommendations.');
     } finally {
       setLoading(false);
+    }
+  };
+
+  const handleCopy = async () => {
+    if (!results) return;
+    try {
+      await navigator.clipboard.writeText(JSON.stringify(results, null, 2));
+      setCopied(true);
+    } catch {
+      setError('Could not copy to clipboard.');
     }
   };
 
@@ -43,8 +57,12 @@ export default function Home() {
             From idea to a world-class, production-ready design stack in seconds. Powered by our multi-agent intelligence system.
           </p>
           
-          <form onSubmit={handleSubmit} className="relative mt-8 max-w-xl mx-auto">
+          <form onSubmit={handleSubmit} className="relative mt-8 max-w-xl mx-auto" role="search">
+            <label htmlFor="design-prompt" className="sr-only">
+              Describe your design needs
+            </label>
             <input
+              id="design-prompt"
               type="text"
               value={prompt}
               onChange={(e) => setPrompt(e.target.value)}
@@ -57,10 +75,13 @@ export default function Home() {
               className="absolute right-2 top-2 bottom-2 px-6 bg-blue-600 hover:bg-blue-700 text-white rounded-lg font-medium transition-colors disabled:opacity-50 flex items-center gap-2"
             >
               {loading ? 'Thinking...' : (
-                <>Generate <ArrowRight className="w-4 h-4" /></>
+                <>Generate <ArrowRight className="w-4 h-4" aria-hidden="true" /></>
               )}
             </button>
           </form>
+          <div aria-live="polite" className="min-h-5 text-sm">
+            {error && <span className="text-red-400">{error}</span>}
+          </div>
           
           <div className="flex flex-wrap items-center justify-center gap-2 mt-4 text-xs text-muted-foreground">
             <span>Popular:</span>
@@ -81,8 +102,12 @@ export default function Home() {
           >
             <div className="flex items-center justify-between">
               <h2 className="text-2xl font-bold">Your Recommended Stack</h2>
-              <button className="text-sm font-medium text-blue-400 hover:text-blue-300 transition-colors">
-                Export to Cursor
+              <button
+                type="button"
+                onClick={handleCopy}
+                className="text-sm font-medium text-blue-400 hover:text-blue-300 transition-colors"
+              >
+                {copied ? 'Copied!' : 'Copy stack as JSON'}
               </button>
             </div>
 
@@ -131,7 +156,7 @@ export default function Home() {
   );
 }
 
-function CategoryCard({ title, icon, items }: { title: string, icon: React.ReactNode, items: any[] }) {
+function CategoryCard({ title, icon, items }: { title: string, icon: React.ReactNode, items: RecommendationResult[] }) {
   if (!items || items.length === 0) return null;
   
   return (

@@ -54,10 +54,10 @@ async function runTests() {
   }
 
   if (hasErrors) {
-    console.error("\\n❌ Test Suite Completed with Failures.");
+    console.error("\n❌ Test Suite Completed with Failures.");
     process.exit(1);
   } else {
-    console.log("\\n🚀 Research Agent Tests Completed Successfully!");
+    console.log("\n🚀 Research Agent Tests Completed Successfully!");
     process.exit(0);
   }
 }
