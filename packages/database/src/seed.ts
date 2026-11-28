@@ -38,7 +38,8 @@ async function main() {
         },
       });
     } catch (err) {
-      console.error(`Error seeding resource ${res.name}:`, err.message);
+      const message = err instanceof Error ? err.message : String(err);
+      console.error(`Error seeding resource ${res.name}:`, message);
     }
   }
 

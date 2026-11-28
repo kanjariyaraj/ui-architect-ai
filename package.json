@@ -6,15 +6,26 @@
     "packages/*"
   ],
   "scripts": {
-    "build": "npm run build --workspaces --if-present",
-    "test": "npm run test --workspaces --if-present",
+    "build": "npm run build:prisma && npm run build:packages && npm run build:apps",
+    "build:prisma": "npm run prisma:generate --workspace @ui-architect/database",
+    "build:packages": "npm run build --workspace @ui-architect/core && npm run build --workspace @ui-architect/database && npm run build --workspace @ui-architect/recommendation-engine",
+    "build:apps": "npm run build --workspace @ui-architect/research-agent && npm run build --workspace @ui-architect/auto-discovery && npm run build --workspace @ui-architect/design-review-ai && npm run build --workspace @ui-architect/mcp-server && npm run build --workspace @ui-architect/cli && npm run build --workspace dashboard",
+    "typecheck": "npm run typecheck --workspaces --if-present",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:scripts": "npm run test --workspaces --if-present",
     "lint": "npm run lint --workspaces --if-present",
+    "resources:lint": "node scripts/resource-lint.mjs",
+    "resources:inventory": "node scripts/resource-inventory.mjs",
+    "resources:health": "node scripts/resource-health.mjs",
+    "resources:merge": "node scripts/resource-merge.mjs",
     "clean": "./scripts/clean.sh",
     "bootstrap": "./scripts/bootstrap.sh"
   },
   "devDependencies": {
     "@types/node": "^25.9.3",
     "tsx": "^4.7.0",
-    "typescript": "^5.3.0"
+    "typescript": "^5.3.0",
+    "vitest": "^3.2.4"
   }
 }
