@@ -5,10 +5,8 @@
 </p>
 
 <p align="center">
-  Not a <strong>Website Builder.</strong><br>
-  Not a <strong>Code Generator.</strong><br>
-  Not a Design Tool.<br>
-  <strong>A Living Design Intelligence System.</strong>
+  <sub>NOT A WEBSITE BUILDER&nbsp;&nbsp;·&nbsp;&nbsp;NOT A CODE GENERATOR&nbsp;&nbsp;·&nbsp;&nbsp;NOT A DESIGN TOOL</sub><br>
+  <strong>A Living Design Intelligence System</strong>
 </p>
 
 <p align="center">
