@@ -1,0 +1,962 @@
+[
+  {
+    "name": "React Aria",
+    "website": "https://react-spectrum.adobe.com/react-aria/",
+    "description": "Unstyled, accessible React hooks and components from Adobe for building robust design systems.",
+    "category": "UI Component Libraries (React & Next.js)",
+    "verifiedAt": "2026-11-28",
+    "verification": "http"
+  },
+  {
+    "name": "Ark UI",
+    "website": "https://ark-ui.com/",
+    "description": "Headless, accessible UI components for React, Vue, Svelte, and Solid.",
+    "category": "UI Component Libraries (React & Next.js)",
+    "verifiedAt": "2026-11-28",
+    "verification": "http"
+  },
+  {
+    "name": "Park UI",
+    "website": "https://park-ui.com/",
+    "description": "Copy-and-paste component library built on Ark UI and Panda CSS.",
+    "category": "UI Component Libraries (React & Next.js)",
+    "verifiedAt": "2026-11-28",
+    "verification": "http"
+  },
+  {
+    "name": "Base UI",
+    "website": "https://base-ui.com/",
+    "description": "Unstyled, accessible React components from the creators of Radix and MUI.",
+    "category": "UI Component Libraries (React & Next.js)",
+    "verifiedAt": "2026-11-28",
+    "verification": "http"
+  },
+  {
+    "name": "HeroUI",
+    "website": "https://www.heroui.com/",
+    "description": "A modern React UI library built on Tailwind CSS with accessible components.",
+    "category": "UI Component Libraries (React & Next.js)",
+    "verifiedAt": "2026-11-28",
+    "verification": "http"
+  },
+  {
+    "name": "Kibo UI",
+    "website": "https://www.kibo-ui.com/",
+    "description": "Open-source shadcn/ui-compatible components for complex interface patterns.",
+    "category": "UI Component Libraries (React & Next.js)",
+    "verifiedAt": "2026-11-28",
+    "verification": "http"
+  },
+  {
+    "name": "Nuxt UI",
+    "website": "https://ui.nuxt.com/",
+    "description": "A comprehensive Vue and Nuxt component library built on Tailwind CSS.",
+    "category": "UI Component Libraries (Vue & Nuxt)",
+    "verifiedAt": "2026-11-28",
+    "verification": "http"
+  },
+  {
+    "name": "Arco Design",
+    "website": "https://arco.design/",
+    "description": "A comprehensive design system and Vue/React component library from ByteDance.",
+    "category": "UI Component Libraries",
+    "verifiedAt": "2026-11-28",
+    "verification": "http"
+  },
+  {
+    "name": "shadcn-vue",
+    "website": "https://www.shadcn-vue.com/",
+    "description": "Vue port of shadcn/ui components built on Reka UI and Tailwind CSS.",
+    "category": "UI Component Libraries (Vue & Nuxt)",
+    "verifiedAt": "2026-11-28",
+    "verification": "http"
+  },
+  {
+    "name": "shadcn-svelte",
+    "website": "https://www.shadcn-svelte.com/",
+    "description": "Svelte port of shadcn/ui components built on Bits UI and Tailwind CSS.",
+    "category": "UI Component Libraries",
+    "verifiedAt": "2026-11-28",
+    "verification": "http"
+  },
+  {
+    "name": "Reka UI",
+    "website": "https://reka-ui.com/",
+    "description": "Headless, accessible Vue components, formerly Radix Vue.",
+    "category": "UI Component Libraries (Vue & Nuxt)",
+    "verifiedAt": "2026-11-28",
+    "verification": "http"
+  },
+  {
+    "name": "Bits UI",
+    "website": "https://bits-ui.com/",
+    "description": "Headless, accessible Svelte components.",
+    "category": "UI Component Libraries",
+    "verifiedAt": "2026-11-28",
+    "verification": "http"
+  },
+  {
+    "name": "Skeleton",
+    "website": "https://www.skeleton.dev/",
+    "description": "A UI toolkit for Svelte and Tailwind CSS.",
+    "category": "UI Component Libraries",
+    "verifiedAt": "2026-11-28",
+    "verification": "http"
+  },
+  {
+    "name": "GOV.UK Design System",
+    "website": "https://design-system.service.gov.uk/",
+    "description": "The UK government accessible design system with patterns, components, and styles.",
+    "category": "Design Systems & Style Guides",
+    "verifiedAt": "2026-11-28",
+    "verification": "http"
+  },
+  {
+    "name": "shadcn Taxonomy",
+    "website": "https://github.com/shadcn-ui/taxonomy",
+    "description": "An open-source Next.js app demonstrating shadcn/ui patterns.",
+    "category": "Templates & Starters",
+    "verifiedAt": "2026-11-28",
+    "verification": "http"
+  },
+  {
+    "name": "Astro Themes",
+    "website": "https://astro.build/themes/",
+    "description": "Official and community themes for Astro.",
+    "category": "Templates & Starters",
+    "verifiedAt": "2026-11-28",
+    "verification": "http"
+  },
+  {
+    "name": "Bootstrap Icons",
+    "website": "https://icons.getbootstrap.com/",
+    "description": "Official open-source SVG icon library for Bootstrap.",
+    "category": "Icon Libraries",
+    "verifiedAt": "2026-11-28",
+    "verification": "http"
+  },
+  {
+    "name": "Simple Icons",
+    "website": "https://simpleicons.org/",
+    "description": "Free SVG icons for popular brands.",
+    "category": "Icon Libraries",
+    "verifiedAt": "2026-11-28",
+    "verification": "http"
+  },
+  {
+    "name": "Iconoir",
+    "website": "https://iconoir.com/",
+    "description": "An open-source library of clean SVG icons.",
+    "category": "Icon Libraries",
+    "verifiedAt": "2026-11-28",
+    "verification": "http"
+  },
+  {
+    "name": "Eva Icons",
+    "website": "https://akveo.github.io/eva-icons/",
+    "description": "An open-source set of beautifully crafted icons.",
+    "category": "Icon Libraries",
+    "verifiedAt": "2026-11-28",
+    "verification": "http"
+  },
+  {
+    "name": "css.gg",
+    "website": "https://css.gg/",
+    "description": "Open-source icons rendered with pure CSS.",
+    "category": "Icon Libraries",
+    "verifiedAt": "2026-11-28",
+    "verification": "http"
+  },
+  {
+    "name": "Variable Fonts",
+    "website": "https://v-fonts.com/",
+    "description": "A resource for discovering and testing variable fonts.",
+    "category": "Typography & Fonts",
+    "verifiedAt": "2026-11-28",
+    "verification": "http"
+  },
+  {
+    "name": "Wakamai Fondue",
+    "website": "https://wakamaifondue.com/",
+    "description": "Inspect a font file to see what it can do.",
+    "category": "Typography & Fonts",
+    "verifiedAt": "2026-11-28",
+    "verification": "http"
+  },
+  {
+    "name": "Fonts In Use",
+    "website": "https://fontsinuse.com/",
+    "description": "An archive of typography in real-world design.",
+    "category": "Typography & Fonts",
+    "verifiedAt": "2026-11-28",
+    "verification": "http"
+  },
+  {
+    "name": "Practical Typography",
+    "website": "https://practicaltypography.com/",
+    "description": "Butterick practical guide to typography.",
+    "category": "Typography & Fonts",
+    "verifiedAt": "2026-11-28",
+    "verification": "http"
+  },
+  {
+    "name": "Radix Colors",
+    "website": "https://www.radix-ui.com/colors",
+    "description": "Accessible color scales designed for UI.",
+    "category": "Color & Gradient Tools",
+    "verifiedAt": "2026-11-28",
+    "verification": "http"
+  },
+  {
+    "name": "Open Color",
+    "website": "https://yeun.github.io/open-color/",
+    "description": "An open-source color scheme optimized for UI.",
+    "category": "Color & Gradient Tools",
+    "verifiedAt": "2026-11-28",
+    "verification": "http"
+  },
+  {
+    "name": "Leonardo",
+    "website": "https://leonardocolor.io/",
+    "description": "Adobe color contrast and palette generation tool.",
+    "category": "Color & Gradient Tools",
+    "verifiedAt": "2026-11-28",
+    "verification": "http"
+  },
+  {
+    "name": "Happy Hues",
+    "website": "https://www.happyhues.co/",
+    "description": "Curated color palettes with context for real UI.",
+    "category": "Color & Gradient Tools",
+    "verifiedAt": "2026-11-28",
+    "verification": "http"
+  },
+  {
+    "name": "Colorable",
+    "website": "https://colorable.jxnblk.com/",
+    "description": "A contrast checker for color combinations.",
+    "category": "Color & Gradient Tools",
+    "verifiedAt": "2026-11-28",
+    "verification": "http"
+  },
+  {
+    "name": "Poline",
+    "website": "https://meodai.github.io/poline/",
+    "description": "A palette generator based on perceptually uniform color spaces.",
+    "category": "Color & Gradient Tools",
+    "verifiedAt": "2026-11-28",
+    "verification": "http"
+  },
+  {
+    "name": "Contrast Ratio",
+    "website": "https://contrast-ratio.com/",
+    "description": "A WCAG contrast ratio calculator.",
+    "category": "Accessibility Tools",
+    "verifiedAt": "2026-11-28",
+    "verification": "http"
+  },
+  {
+    "name": "react-spring",
+    "website": "https://www.react-spring.dev/",
+    "description": "A spring-physics-based animation library for React.",
+    "category": "Animation & Motion Libraries",
+    "verifiedAt": "2026-11-28",
+    "verification": "http"
+  },
+  {
+    "name": "use-gesture",
+    "website": "https://use-gesture.netlify.app/",
+    "description": "A gesture library for React, Vue, and vanilla JS.",
+    "category": "Animation & Motion Libraries",
+    "verifiedAt": "2026-11-28",
+    "verification": "http"
+  },
+  {
+    "name": "ScrollReveal",
+    "website": "https://scrollrevealjs.org/",
+    "description": "An easy library for revealing elements on scroll.",
+    "category": "Animation & Motion Libraries",
+    "verifiedAt": "2026-11-28",
+    "verification": "http"
+  },
+  {
+    "name": "Mo.js",
+    "website": "https://mojs.github.io/",
+    "description": "A motion graphics toolbelt for the web.",
+    "category": "Animation & Motion Libraries",
+    "verifiedAt": "2026-11-28",
+    "verification": "http"
+  },
+  {
+    "name": "WAI-ARIA Authoring Practices",
+    "website": "https://www.w3.org/WAI/ARIA/apg/",
+    "description": "The W3C ARIA Authoring Practices Guide with accessible widget patterns.",
+    "category": "Accessibility Tools",
+    "verifiedAt": "2026-11-28",
+    "verification": "http"
+  },
+  {
+    "name": "WCAG 2.2",
+    "website": "https://www.w3.org/TR/WCAG22/",
+    "description": "The official Web Content Accessibility Guidelines 2.2.",
+    "category": "Accessibility Tools",
+    "verifiedAt": "2026-11-28",
+    "verification": "http"
+  },
+  {
+    "name": "axe-core",
+    "website": "https://github.com/dequelabs/axe-core",
+    "description": "An accessibility engine for automated testing.",
+    "category": "Accessibility Tools",
+    "verifiedAt": "2026-11-28",
+    "verification": "http"
+  },
+  {
+    "name": "WebAIM",
+    "website": "https://webaim.org/",
+    "description": "Accessibility training, tools, and resources.",
+    "category": "Accessibility Tools",
+    "verifiedAt": "2026-11-28",
+    "verification": "http"
+  },
+  {
+    "name": "The A11Y Project",
+    "website": "https://www.a11yproject.com/",
+    "description": "A community-driven accessibility resource and checklist.",
+    "category": "Accessibility Tools",
+    "verifiedAt": "2026-11-28",
+    "verification": "http"
+  },
+  {
+    "name": "Inclusive Components",
+    "website": "https://inclusive-components.design/",
+    "description": "A pattern library for accessible UI components.",
+    "category": "Accessibility Tools",
+    "verifiedAt": "2026-11-28",
+    "verification": "http"
+  },
+  {
+    "name": "Playwright",
+    "website": "https://playwright.dev/",
+    "description": "A framework for reliable end-to-end and browser testing.",
+    "category": "Testing & Visual Quality",
+    "verifiedAt": "2026-11-28",
+    "verification": "http"
+  },
+  {
+    "name": "Storybook",
+    "website": "https://storybook.js.org/",
+    "description": "A front-end workshop for building and testing UI components in isolation.",
+    "category": "Testing & Visual Quality",
+    "verifiedAt": "2026-11-28",
+    "verification": "http"
+  },
+  {
+    "name": "Vitest",
+    "website": "https://vitest.dev/",
+    "description": "A fast unit-test framework powered by Vite.",
+    "category": "Testing & Visual Quality",
+    "verifiedAt": "2026-11-28",
+    "verification": "http"
+  },
+  {
+    "name": "Testing Library",
+    "website": "https://testing-library.com/",
+    "description": "Simple, user-centric testing utilities for DOM and framework components.",
+    "category": "Testing & Visual Quality",
+    "verifiedAt": "2026-11-28",
+    "verification": "http"
+  },
+  {
+    "name": "BackstopJS",
+    "website": "https://garris.github.io/BackstopJS/",
+    "description": "Visual regression testing for web apps.",
+    "category": "Testing & Visual Quality",
+    "verifiedAt": "2026-11-28",
+    "verification": "http"
+  },
+  {
+    "name": "Chromatic",
+    "website": "https://www.chromatic.com/",
+    "description": "Visual and interaction testing for Storybook.",
+    "category": "Testing & Visual Quality",
+    "verifiedAt": "2026-11-28",
+    "verification": "http"
+  },
+  {
+    "name": "Every Layout",
+    "website": "https://every-layout.dev/",
+    "description": "A set of composable CSS layout primitives.",
+    "category": "Responsive & Layout",
+    "verifiedAt": "2026-11-28",
+    "verification": "http"
+  },
+  {
+    "name": "Grid Garden",
+    "website": "https://cssgridgarden.com/",
+    "description": "A game for learning CSS Grid.",
+    "category": "Responsive & Layout",
+    "verifiedAt": "2026-11-28",
+    "verification": "http"
+  },
+  {
+    "name": "D3.js",
+    "website": "https://d3js.org/",
+    "description": "The standard library for data-driven documents and visualizations.",
+    "category": "Data Visualization",
+    "verifiedAt": "2026-11-28",
+    "verification": "http"
+  },
+  {
+    "name": "Recharts",
+    "website": "https://recharts.org/",
+    "description": "A composable charting library built on React and D3.",
+    "category": "Data Visualization",
+    "verifiedAt": "2026-11-28",
+    "verification": "http"
+  },
+  {
+    "name": "Chart.js",
+    "website": "https://www.chartjs.org/",
+    "description": "Simple, flexible canvas-based charts.",
+    "category": "Data Visualization",
+    "verifiedAt": "2026-11-28",
+    "verification": "http"
+  },
+  {
+    "name": "Apache ECharts",
+    "website": "https://echarts.apache.org/",
+    "description": "A powerful interactive charting and visualization library.",
+    "category": "Data Visualization",
+    "verifiedAt": "2026-11-28",
+    "verification": "http"
+  },
+  {
+    "name": "Visx",
+    "website": "https://airbnb.io/visx/",
+    "description": "Low-level visualization primitives for React from Airbnb.",
+    "category": "Data Visualization",
+    "verifiedAt": "2026-11-28",
+    "verification": "http"
+  },
+  {
+    "name": "Nivo",
+    "website": "https://nivo.rocks/",
+    "description": "Rich data visualization components for React.",
+    "category": "Data Visualization",
+    "verifiedAt": "2026-11-28",
+    "verification": "http"
+  },
+  {
+    "name": "Victory",
+    "website": "https://commerce.nearform.com/open-source/victory/",
+    "description": "Modular React charting components.",
+    "category": "Data Visualization",
+    "verifiedAt": "2026-11-28",
+    "verification": "http"
+  },
+  {
+    "name": "Observable Plot",
+    "website": "https://observablehq.com/plot/",
+    "description": "A concise grammar-of-graphics charting library.",
+    "category": "Data Visualization",
+    "verifiedAt": "2026-11-28",
+    "verification": "http"
+  },
+  {
+    "name": "uPlot",
+    "website": "https://github.com/leeoniya/uPlot",
+    "description": "A fast, tiny time-series chart library.",
+    "category": "Data Visualization",
+    "verifiedAt": "2026-11-28",
+    "verification": "http"
+  },
+  {
+    "name": "ApexCharts",
+    "website": "https://apexcharts.com/",
+    "description": "Interactive SVG charts for web apps.",
+    "category": "Data Visualization",
+    "verifiedAt": "2026-11-28",
+    "verification": "http"
+  },
+  {
+    "name": "Vega-Lite",
+    "website": "https://vega.github.io/vega-lite/",
+    "description": "A high-level grammar for interactive graphics.",
+    "category": "Data Visualization",
+    "verifiedAt": "2026-11-28",
+    "verification": "http"
+  },
+  {
+    "name": "web.dev",
+    "website": "https://web.dev/",
+    "description": "Google guidance for modern web development and performance.",
+    "category": "Performance & SEO Checkers",
+    "verifiedAt": "2026-11-28",
+    "verification": "http"
+  },
+  {
+    "name": "Core Web Vitals",
+    "website": "https://web.dev/vitals/",
+    "description": "Google guidance on Core Web Vitals.",
+    "category": "Performance & SEO Checkers",
+    "verifiedAt": "2026-11-28",
+    "verification": "http"
+  },
+  {
+    "name": "Unlighthouse",
+    "website": "https://unlighthouse.dev/",
+    "description": "Scan an entire site with Lighthouse.",
+    "category": "Performance & SEO Checkers",
+    "verifiedAt": "2026-11-28",
+    "verification": "http"
+  },
+  {
+    "name": "Squoosh",
+    "website": "https://squoosh.app/",
+    "description": "Compress and compare images in the browser.",
+    "category": "Performance & SEO Checkers",
+    "verifiedAt": "2026-11-28",
+    "verification": "http"
+  },
+  {
+    "name": "SVGO",
+    "website": "https://svgo.dev/",
+    "description": "Node.js tool that minifies and optimizes SVG files.",
+    "category": "Performance & SEO Checkers",
+    "verifiedAt": "2026-11-28",
+    "verification": "http"
+  },
+  {
+    "name": "MDN Web Docs",
+    "website": "https://developer.mozilla.org/",
+    "description": "The reference for web platform APIs and standards.",
+    "category": "Web Platform & Standards",
+    "verifiedAt": "2026-11-28",
+    "verification": "http"
+  },
+  {
+    "name": "TypeScript",
+    "website": "https://www.typescriptlang.org/",
+    "description": "A typed superset of JavaScript.",
+    "category": "Web Platform & Standards",
+    "verifiedAt": "2026-11-28",
+    "verification": "http"
+  },
+  {
+    "name": "Lit",
+    "website": "https://lit.dev/",
+    "description": "A library for building fast, lightweight web components.",
+    "category": "Web Platform & Standards",
+    "verifiedAt": "2026-11-28",
+    "verification": "http"
+  },
+  {
+    "name": "Shoelace",
+    "website": "https://shoelace.style/",
+    "description": "A forward-thinking library of web components.",
+    "category": "Web Platform & Standards",
+    "verifiedAt": "2026-11-28",
+    "verification": "http"
+  },
+  {
+    "name": "Open UI",
+    "website": "https://open-ui.org/",
+    "description": "Community research on UI component standards.",
+    "category": "Web Platform & Standards",
+    "verifiedAt": "2026-11-28",
+    "verification": "http"
+  },
+  {
+    "name": "Web Components",
+    "website": "https://www.webcomponents.org/",
+    "description": "A community site for web components.",
+    "category": "Web Platform & Standards",
+    "verifiedAt": "2026-11-28",
+    "verification": "http"
+  },
+  {
+    "name": "Panda CSS",
+    "website": "https://panda-css.com/",
+    "description": "A CSS-in-JS engine that generates atomic CSS at build time.",
+    "category": "CSS & Layout Tools",
+    "verifiedAt": "2026-11-28",
+    "verification": "http"
+  },
+  {
+    "name": "Vanilla Extract",
+    "website": "https://vanilla-extract.style/",
+    "description": "Type-safe CSS-in-TypeScript with zero runtime.",
+    "category": "CSS & Layout Tools",
+    "verifiedAt": "2026-11-28",
+    "verification": "http"
+  },
+  {
+    "name": "PostCSS",
+    "website": "https://postcss.org/",
+    "description": "A tool for transforming CSS with JavaScript.",
+    "category": "CSS & Layout Tools",
+    "verifiedAt": "2026-11-28",
+    "verification": "http"
+  },
+  {
+    "name": "Sass",
+    "website": "https://sass-lang.com/",
+    "description": "The mature CSS preprocessor.",
+    "category": "CSS & Layout Tools",
+    "verifiedAt": "2026-11-28",
+    "verification": "http"
+  },
+  {
+    "name": "Lightning CSS",
+    "website": "https://lightningcss.dev/",
+    "description": "A fast CSS parser, transformer, and minifier.",
+    "category": "CSS & Layout Tools",
+    "verifiedAt": "2026-11-28",
+    "verification": "http"
+  },
+  {
+    "name": "UnoCSS",
+    "website": "https://unocss.dev/",
+    "description": "An instant, on-demand atomic CSS engine.",
+    "category": "CSS & Layout Tools",
+    "verifiedAt": "2026-11-28",
+    "verification": "http"
+  },
+  {
+    "name": "Bootstrap",
+    "website": "https://getbootstrap.com/",
+    "description": "A popular responsive CSS framework.",
+    "category": "CSS & Layout Tools",
+    "verifiedAt": "2026-11-28",
+    "verification": "http"
+  },
+  {
+    "name": "Bulma",
+    "website": "https://bulma.io/",
+    "description": "A modern CSS framework based on Flexbox.",
+    "category": "CSS & Layout Tools",
+    "verifiedAt": "2026-11-28",
+    "verification": "http"
+  },
+  {
+    "name": "Pico CSS",
+    "website": "https://picocss.com/",
+    "description": "A minimal CSS framework for semantic HTML.",
+    "category": "CSS & Layout Tools",
+    "verifiedAt": "2026-11-28",
+    "verification": "http"
+  },
+  {
+    "name": "Open Props",
+    "website": "https://open-props.style/",
+    "description": "Supercharged CSS variables for design tokens.",
+    "category": "CSS & Layout Tools",
+    "verifiedAt": "2026-11-28",
+    "verification": "http"
+  },
+  {
+    "name": "Modern CSS",
+    "website": "https://modern-css.com/",
+    "description": "A collection of modern CSS solutions to common problems.",
+    "category": "CSS & Layout Tools",
+    "verifiedAt": "2026-11-28",
+    "verification": "http"
+  },
+  {
+    "name": "CSS Container Queries (MDN)",
+    "website": "https://developer.mozilla.org/en-US/docs/Web/CSS/CSS_containment/Container_queries",
+    "description": "MDN guide to CSS container queries.",
+    "category": "Responsive & Layout",
+    "verifiedAt": "2026-11-28",
+    "verification": "http"
+  },
+  {
+    "name": "zeroheight",
+    "website": "https://zeroheight.com/",
+    "description": "A platform for documenting design systems.",
+    "category": "Figma & Design Tools",
+    "verifiedAt": "2026-11-28",
+    "verification": "http"
+  },
+  {
+    "name": "Supernova",
+    "website": "https://supernova.io/",
+    "description": "A design system platform for documentation and code.",
+    "category": "Figma & Design Tools",
+    "verifiedAt": "2026-11-28",
+    "verification": "http"
+  },
+  {
+    "name": "Tokens Studio",
+    "website": "https://tokens.studio/",
+    "description": "A Figma plugin for managing design tokens.",
+    "category": "Figma & Design Tools",
+    "verifiedAt": "2026-11-28",
+    "verification": "http"
+  },
+  {
+    "name": "Style Dictionary",
+    "website": "https://styledictionary.com/",
+    "description": "A build system for design tokens across platforms.",
+    "category": "Figma & Design Tools",
+    "verifiedAt": "2026-11-28",
+    "verification": "http"
+  },
+  {
+    "name": "Drei",
+    "website": "https://github.com/pmndrs/drei",
+    "description": "Useful helpers for React Three Fiber.",
+    "category": "3D & WebGL Resources",
+    "verifiedAt": "2026-11-28",
+    "verification": "http"
+  },
+  {
+    "name": "PlayCanvas",
+    "website": "https://playcanvas.com/",
+    "description": "A web-first 3D game engine and editor.",
+    "category": "3D & WebGL Resources",
+    "verifiedAt": "2026-11-28",
+    "verification": "http"
+  },
+  {
+    "name": "Nielsen Norman Group",
+    "website": "https://www.nngroup.com/",
+    "description": "UX research, training, and articles.",
+    "category": "UX Research & Testing",
+    "verifiedAt": "2026-11-28",
+    "verification": "http"
+  },
+  {
+    "name": "Baymard Institute",
+    "website": "https://baymard.com/",
+    "description": "E-commerce UX research and benchmarks.",
+    "category": "UX Research & Testing",
+    "verifiedAt": "2026-11-28",
+    "verification": "http"
+  },
+  {
+    "name": "Growth.Design",
+    "website": "https://growth.design/",
+    "description": "UX case studies and growth design.",
+    "category": "UX Research & Testing",
+    "verifiedAt": "2026-11-28",
+    "verification": "http"
+  },
+  {
+    "name": "Dovetail",
+    "website": "https://dovetail.com/",
+    "description": "Customer research analysis.",
+    "category": "UX Research & Testing",
+    "verifiedAt": "2026-11-28",
+    "verification": "http"
+  },
+  {
+    "name": "Optimal Workshop",
+    "website": "https://www.optimalworkshop.com/",
+    "description": "Information architecture and usability research tools.",
+    "category": "UX Research & Testing",
+    "verifiedAt": "2026-11-28",
+    "verification": "http"
+  },
+  {
+    "name": "CSS-Tricks",
+    "website": "https://css-tricks.com/",
+    "description": "Articles and guides on CSS and front-end development.",
+    "category": "UI/UX Learning Platforms",
+    "verifiedAt": "2026-11-28",
+    "verification": "http"
+  },
+  {
+    "name": "Smashing Magazine",
+    "website": "https://www.smashingmagazine.com/",
+    "description": "Articles on web design and development.",
+    "category": "UI/UX Learning Platforms",
+    "verifiedAt": "2026-11-28",
+    "verification": "http"
+  },
+  {
+    "name": "Josh Comeau",
+    "website": "https://www.joshwcomeau.com/",
+    "description": "Interactive articles on CSS, React, and animation.",
+    "category": "UI/UX Learning Platforms",
+    "verifiedAt": "2026-11-28",
+    "verification": "http"
+  },
+  {
+    "name": "web.dev Learn",
+    "website": "https://web.dev/learn/",
+    "description": "Structured learning paths for web development.",
+    "category": "UI/UX Learning Platforms",
+    "verifiedAt": "2026-11-28",
+    "verification": "http"
+  },
+  {
+    "name": "MDN Learn",
+    "website": "https://developer.mozilla.org/en-US/docs/Learn",
+    "description": "MDN learning area for web development.",
+    "category": "UI/UX Learning Platforms",
+    "verifiedAt": "2026-11-28",
+    "verification": "http"
+  },
+  {
+    "name": "Practical Accessibility",
+    "website": "https://practical-accessibility.today/",
+    "description": "A course on practical web accessibility (paid).",
+    "category": "Accessibility Tools",
+    "verifiedAt": "2026-11-28",
+    "verification": "http"
+  },
+  {
+    "name": "Semi Design",
+    "website": "https://semi.design/",
+    "description": "A design system and React component library from ByteDance.",
+    "category": "UI Component Libraries (React & Next.js)",
+    "verifiedAt": "2026-11-28",
+    "verification": "http"
+  },
+  {
+    "name": "Melt UI",
+    "website": "https://melt-ui.com/",
+    "description": "Headless, accessible Svelte component builders.",
+    "category": "UI Component Libraries",
+    "verifiedAt": "2026-11-28",
+    "verification": "http"
+  },
+  {
+    "name": "Kobalte",
+    "website": "https://kobalte.dev/",
+    "description": "Accessible, unstyled UI primitives for SolidJS.",
+    "category": "UI Component Libraries",
+    "verifiedAt": "2026-11-28",
+    "verification": "http"
+  },
+  {
+    "name": "U.S. Web Design System",
+    "website": "https://designsystem.digital.gov/",
+    "description": "Accessible, mobile-friendly government design patterns and components.",
+    "category": "Design Systems & Style Guides",
+    "verifiedAt": "2026-11-28",
+    "verification": "http"
+  },
+  {
+    "name": "Adobe Spectrum",
+    "website": "https://spectrum.adobe.com/",
+    "description": "Adobe design system for expressive, scalable enterprise experiences.",
+    "category": "Design Systems & Style Guides",
+    "verifiedAt": "2026-11-28",
+    "verification": "http"
+  },
+  {
+    "name": "GitHub Primer",
+    "website": "https://primer.style/",
+    "description": "GitHub design system, including React components and design guidelines.",
+    "category": "Design Systems & Style Guides",
+    "verifiedAt": "2026-11-28",
+    "verification": "http"
+  },
+  {
+    "name": "Gestalt",
+    "website": "https://gestalt.pinterest.systems/",
+    "description": "Pinterest design system for building consistent, accessible UIs.",
+    "category": "Design Systems & Style Guides",
+    "verifiedAt": "2026-11-28",
+    "verification": "http"
+  },
+  {
+    "name": "Backpack",
+    "website": "https://www.skyscanner.design/",
+    "description": "Skyscanner design system with foundations, components, and patterns.",
+    "category": "Design Systems & Style Guides",
+    "verifiedAt": "2026-11-28",
+    "verification": "http"
+  },
+  {
+    "name": "Clarity",
+    "website": "https://clarity.design/",
+    "description": "VMware Clarity design system and Angular/React components.",
+    "category": "Design Systems & Style Guides",
+    "verifiedAt": "2026-11-28",
+    "verification": "http"
+  },
+  {
+    "name": "Pajamas",
+    "website": "https://design.gitlab.com/",
+    "description": "GitLab design system and component library.",
+    "category": "Design Systems & Style Guides",
+    "verifiedAt": "2026-11-28",
+    "verification": "http"
+  },
+  {
+    "name": "Vercel Templates",
+    "website": "https://vercel.com/templates",
+    "description": "Official templates for Next.js and other frameworks.",
+    "category": "Templates & Starters",
+    "verifiedAt": "2026-11-28",
+    "verification": "http"
+  },
+  {
+    "name": "Create T3 App",
+    "website": "https://create.t3.gg/",
+    "description": "A starter for type-safe Next.js apps with Tailwind and Prisma.",
+    "category": "Templates & Starters",
+    "verifiedAt": "2026-11-28",
+    "verification": "http"
+  },
+  {
+    "name": "Next.js SaaS Starter",
+    "website": "https://github.com/leerob/next-saas-starter",
+    "description": "A Next.js SaaS starter with auth, Stripe, and a dashboard.",
+    "category": "Templates & Starters",
+    "verifiedAt": "2026-11-28",
+    "verification": "http"
+  },
+  {
+    "name": "Nuxt Templates",
+    "website": "https://nuxt.com/templates",
+    "description": "Official Nuxt application templates.",
+    "category": "Templates & Starters",
+    "verifiedAt": "2026-11-28",
+    "verification": "http"
+  },
+  {
+    "name": "Feather Icons",
+    "website": "https://feathericons.com/",
+    "description": "A collection of simply beautiful open-source SVG icons.",
+    "category": "Icon Libraries",
+    "verifiedAt": "2026-11-28",
+    "verification": "http"
+  },
+  {
+    "name": "Iconify",
+    "website": "https://iconify.design/",
+    "description": "A unified framework for using thousands of icon sets.",
+    "category": "Icon Libraries",
+    "verifiedAt": "2026-11-28",
+    "verification": "http"
+  },
+  {
+    "name": "Modular Scale",
+    "website": "https://www.modularscale.com/",
+    "description": "A calculator for building harmonious type scales.",
+    "category": "Typography & Fonts",
+    "verifiedAt": "2026-11-28",
+    "verification": "http"
+  },
+  {
+    "name": "Fontpair",
+    "website": "https://www.fontpair.co/",
+    "description": "Font pairing suggestions for Google Fonts.",
+    "category": "Typography & Fonts",
+    "verifiedAt": "2026-11-28",
+    "verification": "http"
+  },
+  {
+    "name": "reg-suit",
+    "website": "https://github.com/reg-viz/reg-suit",
+    "description": "Visual regression testing with Git-based workflows.",
+    "category": "Testing & Visual Quality",
+    "verifiedAt": "2026-11-28",
+    "verification": "http"
+  }
+]

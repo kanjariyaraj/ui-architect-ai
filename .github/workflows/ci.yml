@@ -6,17 +6,45 @@ on:
   pull_request:
     branches: [ main ]
 
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
 jobs:
   build:
     runs-on: ubuntu-latest
+    timeout-minutes: 20
 
     steps:
     - uses: actions/checkout@v4
+
     - name: Use Node.js
       uses: actions/setup-node@v4
       with:
         node-version: '22'
         cache: 'npm'
-    - run: npm ci
-    - run: npm run build
-    - run: npm test
+
+    - name: Install dependencies
+      run: npm ci
+
+    - name: Build (prisma generate + packages + apps)
+      run: npm run build
+
+    - name: Type check
+      run: npm run typecheck
+
+    - name: Unit tests
+      run: npm test
+
+    - name: Validate resource data
+      run: npm run resources:lint
+
+    - name: Lint
+      run: npm run lint
+
+    - name: Dependency audit (non-blocking)
+      run: npm audit --audit-level=high
+      continue-on-error: true

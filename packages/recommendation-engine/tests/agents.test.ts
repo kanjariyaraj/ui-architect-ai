@@ -25,7 +25,7 @@ function runTests() {
   
   // Test case 1: Premium SaaS Dashboard prompt
   const prompt1 = "Create premium SaaS dashboard with animations and Tailwind CSS";
-  console.log(`\\nTesting Prompt: "${prompt1}"`);
+  console.log(`\nTesting Prompt: "${prompt1}"`);
   
   const recommendations = orchestrator.execute(prompt1, resources);
   
@@ -44,7 +44,7 @@ function runTests() {
   
   for (const cat of categoriesToCheck) {
     const list = (recommendations as any)[cat.key];
-    console.log(`\\n[Category: ${cat.label}] (Top ${list.length}):`);
+    console.log(`\n[Category: ${cat.label}] (Top ${list.length}):`);
     if (list.length === 0) {
       console.error(`❌ FAIL: No recommendations returned for ${cat.label}`);
       hasErrors = true;
@@ -56,7 +56,7 @@ function runTests() {
   }
 
   // Specific assertions
-  console.log('\\n--- Specific Assertions ---');
+  console.log('\n--- Specific Assertions ---');
   
   const componentNames = recommendations.components.map(c => c.name.toLowerCase());
   const hasTailwind = componentNames.some(name => name.includes('tailwind') || name.includes('shadcn') || name.includes('magic'));
@@ -76,7 +76,7 @@ function runTests() {
   }
 
   // Stress Testing
-  console.log('\\n--- Stress Testing ---');
+  console.log('\n--- Stress Testing ---');
   const iterations = 100;
   const start = Date.now();
   for (let i = 0; i < iterations; i++) {
@@ -94,10 +94,10 @@ function runTests() {
   }
 
   if (hasErrors) {
-    console.error("\\n❌ Test Suite Completed with Failures.");
+    console.error("\n❌ Test Suite Completed with Failures.");
     process.exit(1);
   } else {
-    console.log("\\n🚀 Multi-Agent Tests Completed Successfully!");
+    console.log("\n🚀 Multi-Agent Tests Completed Successfully!");
     process.exit(0);
   }
 }

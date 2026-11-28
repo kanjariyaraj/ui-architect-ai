@@ -50,7 +50,8 @@ server.setRequestHandler(ListToolsRequestSchema, async () => {
       },
       {
         name: "analyze_design",
-        description: "Analyzes a website URL or screenshot and provides design/accessibility feedback.",
+        description:
+          "Reviews a website URL or screenshot for design/accessibility concerns. Visual analysis requires a configured vision provider; without one, a structured 'unavailable' result with a checklist is returned instead of fabricated scores.",
         inputSchema: {
           type: "object",
           properties: {

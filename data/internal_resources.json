@@ -294,16 +294,16 @@
     "category": "Accessibility Tools"
   },
   {
-    "name": "Lighthouse Accessibility Audit",
-    "website": "https://developers.google.com/web/tools/lighthouse#accessibility",
-    "description": "An automated accessibility auditing tool integrated into Google Lighthouse.",
-    "category": "Accessibility Tools"
+    "name": "Lighthouse",
+    "website": "https://developer.chrome.com/docs/lighthouse/overview/",
+    "description": "An open-source, automated tool for improving web page quality, including performance, SEO, best practices, and accessibility audits.",
+    "category": "Performance & SEO Checkers"
   },
   {
     "name": "Lookback",
     "website": "https://lookback.com",
     "description": "A tool for recording and analyzing mobile usability sessions and gathering user feedback.",
-    "category": "Accessibility Tools"
+    "category": "UX Research & Testing"
   },
   {
     "name": "Pa11y",
@@ -321,7 +321,7 @@
     "name": "UserTesting",
     "website": "https://www.usertesting.com",
     "description": "A platform for conducting remote user research and usability testing on mobile apps and websites.",
-    "category": "Accessibility Tools"
+    "category": "UX Research & Testing"
   },
   {
     "name": "WAVE",
@@ -969,13 +969,13 @@
     "name": "Dribbble Resources",
     "website": "https://dribbble.com/resources",
     "description": "A curated collection of high-quality mobile UI templates and design assets from the Dribbble community.",
-    "category": "Design Systems & Style Guides"
+    "category": "Design Resource Directories"
   },
   {
     "name": "Envato Elements",
     "website": "https://elements.envato.com",
     "description": "A vast subscription-based library of professional UI kits, mobile templates, and creative assets.",
-    "category": "Design Systems & Style Guides"
+    "category": "UI Resources & Marketplaces"
   },
   {
     "name": "Fluent Design",
@@ -1011,13 +1011,13 @@
     "name": "Nowa",
     "website": "https://nowa.dev",
     "description": "A mobile-focused design and development platform that streamlines the transition from Figma to Flutter.",
-    "category": "Design Systems & Style Guides"
+    "category": "Prototyping & Wireframing"
   },
   {
     "name": "Pixsellz Material X",
     "website": "https://pixsellz.io",
     "description": "Premium UI kits for Flutter and React, designed to accelerate the development of high-quality mobile applications.",
-    "category": "Design Systems & Style Guides"
+    "category": "UI Resources & Marketplaces"
   },
   {
     "name": "Polaris (Shopify)",
@@ -1041,13 +1041,13 @@
     "name": "UI Prep",
     "website": "https://www.uiprep.com",
     "description": "Real-world UI kits and design systems built for Figma to help designers work faster and more efficiently.",
-    "category": "Design Systems & Style Guides"
+    "category": "UI Resources & Marketplaces"
   },
   {
     "name": "UpLabs",
     "website": "https://www.uplabs.com",
     "description": "A marketplace for designers and developers to find and share high-quality, free mobile UI kits and resources.",
-    "category": "Design Systems & Style Guides"
+    "category": "UI Resources & Marketplaces"
   },
   {
     "name": "Blobmaker",
@@ -1173,13 +1173,13 @@
     "name": "Background Generators",
     "website": "https://heropatterns.com/",
     "description": "A collection of repeatable SVG background patterns for web projects.",
-    "category": "Icon Libraries"
+    "category": "Illustrations & Vector Assets"
   },
   {
     "name": "BGJar",
     "website": "https://bgjar.com/",
     "description": "A free SVG background generator for websites and applications.",
-    "category": "Icon Libraries"
+    "category": "Illustrations & Vector Assets"
   },
   {
     "name": "Boxicons",
@@ -1191,13 +1191,13 @@
     "name": "Designership",
     "website": "https://www.designership.com/",
     "description": "A platform offering premium Figma templates and design systems.",
-    "category": "Icon Libraries"
+    "category": "UI Resources & Marketplaces"
   },
   {
     "name": "Figma Templates",
     "website": "https://www.figma.com/community/",
     "description": "A platform for the Figma community to share templates, plugins, and widgets.",
-    "category": "Icon Libraries"
+    "category": "Figma & Design Tools"
   },
   {
     "name": "Flaticon",
@@ -1257,7 +1257,7 @@
     "name": "Mesh Gradient",
     "website": "https://meshgradient.com/",
     "description": "A tool for creating and generating beautiful mesh gradients.",
-    "category": "Icon Libraries"
+    "category": "Color & Gradient Tools"
   },
   {
     "name": "Phosphor Icons",
@@ -1287,7 +1287,7 @@
     "name": "UI8",
     "website": "https://ui8.net/",
     "description": "A marketplace for high-quality UI kits, wireframe kits, and design assets.",
-    "category": "Icon Libraries"
+    "category": "UI Resources & Marketplaces"
   },
   {
     "name": "Absurd Design",
@@ -1560,18 +1560,6 @@
     "category": "Performance & SEO Checkers"
   },
   {
-    "name": "Lighthouse",
-    "website": "https://developer.chrome.com/docs/lighthouse/overview",
-    "description": "An open-source, automated tool for improving the quality of web pages through performance audits.",
-    "category": "Performance & SEO Checkers"
-  },
-  {
-    "name": "Lighthouse (in DevTools)",
-    "website": "https://developers.google.com/web/tools/lighthouse",
-    "description": "An open-source, automated tool for improving the quality of web pages.",
-    "category": "Performance & SEO Checkers"
-  },
-  {
     "name": "PageSpeed Insights",
     "website": "https://pagespeed.web.dev",
     "description": "Google's official tool to analyze the performance and core web vitals of your website.",
@@ -1713,7 +1701,7 @@
     "name": "Color Systems",
     "website": "https://coolors.co/",
     "description": "A comprehensive suite of tools for creating and managing color palettes.",
-    "category": "Typography & Fonts"
+    "category": "Color & Gradient Tools"
   },
   {
     "name": "Fluid Type Scale Calculator",

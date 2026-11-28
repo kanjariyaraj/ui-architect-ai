@@ -21,7 +21,7 @@
 </p>
 
 <p align="center">
-  7 applications · 3 shared packages · 9 specialist agents · 2200+ curated resources
+  7 applications · 3 shared packages · 9 specialist agents · 495 verified resources
 </p>
 
 <p align="center">
@@ -121,7 +121,7 @@ graph TD
   <tr>
     <td width="33%" align="center">
       <h3>Multi-Agent Intelligence</h3>
-      <p>9 specialized agents rank resources by project intent using a weighted scoring formula — 50% intent match, 30% quality heuristics, 20% popularity.</p>
+      <p>9 specialized agents rank resources by project intent using a weighted scoring formula — 50% intent match, 25% quality heuristics, 15% popularity, 10% accessibility, with developer-level adjustments.</p>
     </td>
     <td width="33%" align="center">
       <h3>MCP Server v2.0</h3>
@@ -214,8 +214,10 @@ ui-architect-ai/
 │       └── src/agents/               <em># Orchestrator + 9 specialist agents</em>
 │
 ├── <strong>data/</strong>                              <em># Centralized intelligence data</em>
-│   ├── knowledge-base.json           <em># Primary DB (~2264 resources)</em>
-│   └── internal_resources.json       <em># Secondary DB (~2240 resources)</em>
+│   ├── knowledge-base.json           <em># Authoritative DB (495 verified resources)</em>
+│   ├── curated-additions.json        <em># Verified additions awaiting merge</em>
+│   ├── taxonomy.json                 <em># Canonical categories + aliases</em>
+│   └── internal_resources.json       <em># Legacy snapshot (371 entries, not authoritative)</em>
 │
 ├── <strong>docs/</strong>                              <em># Documentation</em>
 │   ├── architecture/                 <em># DB design, schema, ER diagram</em>
@@ -968,11 +970,21 @@ npx tsx packages/database/src/seed.ts
 <h3>Testing</h3>
 
 ```bash
-npm test                                    # All workspace tests
-npx tsx packages/recommendation-engine/tests/agents.test.ts   # Agent logic
-npx tsx apps/mcp-server/src/test-client.ts                     # MCP handshake
-npx tsx apps/research-agent/tests/research.test.ts             # Research agent
+npm test                                    # Vitest: unit + integration (38 tests)
+npm run typecheck                           # TypeScript across every workspace
+npx tsx apps/mcp-server/src/test-client.ts  # MCP handshake + input validation
 ```
+
+<h3>Resource Data Maintenance</h3>
+
+```bash
+npm run resources:lint        # Validate schema, URLs, duplicates, and taxonomy mapping
+npm run resources:inventory   # Regenerate reports/resource-inventory.md
+npm run resources:health      # Check link health (add -- --limit 50 for a sample)
+npm run resources:merge       # Dry-run merging data/curated-additions.json into the knowledge base
+```
+
+New resources are verified over HTTP before merge and keep `verifiedAt` / `verification` metadata.
 
 <br>
 

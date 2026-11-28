@@ -1,8 +1,11 @@
+import { ResourceBrowser } from '@/components/resources/ResourceBrowser';
+
 export default function Page() {
   return (
-    <div className="flex flex-col items-center justify-center h-[70vh] text-center space-y-4">
-      <h1 className="text-4xl font-bold">Colors</h1>
-      <p className="text-muted-foreground">This section is coming soon in a future update.</p>
-    </div>
+    <ResourceBrowser
+      title="Colors"
+      description="Browse palette generators, contrast tools, and color systems."
+      defaultCategory="Color"
+    />
   );
 }

@@ -5,12 +5,25 @@ export interface Resource {
   category: string;
 }
 
+export interface ScoreBreakdown {
+  intent: number;
+  quality: number;
+  popularity: number;
+  accessibility: number;
+}
+
 export interface RecommendationResult {
   category: string;
   name: string;
   url: string;
   description: string;
   score: number;
+  /** 0-100 heuristic confidence in this recommendation. */
+  confidence?: number;
+  /** Human-readable signals that contributed to the score. */
+  reasons?: string[];
+  /** Normalized component scores (0-100) for explainability. */
+  breakdown?: ScoreBreakdown;
 }
 
 export interface RecommendationStack {
