@@ -5,6 +5,13 @@
 </p>
 
 <p align="center">
+  Not a <strong>Website Builder.</strong><br>
+  Not a <strong>Code Generator.</strong><br>
+  Not a Design Tool.<br>
+  <strong>A Living Design Intelligence System.</strong>
+</p>
+
+<p align="center">
   A design intelligence system that recommends components, animations, libraries, icons,<br>
   typography, colors, mobile UI patterns, and inspiration for any web or mobile project.
 </p>
